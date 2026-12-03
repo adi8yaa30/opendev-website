@@ -17,6 +17,8 @@ export const clip = (s, max) => {
   if (s.length <= max) return s;
   return s.slice(0, max - 1).replace(/[\s,;:—-]+\S*$/, "") + "…";
 };
+// Statements that read fine but need your confirmation: listed in the TODO report, not shown on the page.
+export const confirm = (label) => { todos.add("confirm: " + label); return ""; };
 export const abs = (path) => SITE + "/" + path.replace(/^\//, "");
 export const pad = (n) => String(n).padStart(2, "0");
 
