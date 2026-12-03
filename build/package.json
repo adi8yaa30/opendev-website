@@ -1,0 +1,13 @@
+{
+  "name": "opendev-site-build",
+  "private": true,
+  "type": "module",
+  "description": "Static build for opendev.agency. The site itself has no runtime dependencies.",
+  "scripts": {
+    "build": "node build.mjs",
+    "og": "node og.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1"
+  }
+}

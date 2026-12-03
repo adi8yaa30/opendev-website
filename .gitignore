@@ -13,3 +13,6 @@ opendev-videos.zip
 site-checks/
 # StatDoctor audit (local research, not part of the website)
 statdoctor-audit/
+# OG-image renderer dependency (build only)
+build/node_modules/
+build/package-lock.json
