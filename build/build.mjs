@@ -3,12 +3,13 @@
 // Writes pre-rendered HTML for every generated page (the homepage index.html is hand-written),
 // plus sitemap.xml, robots.txt, llms.txt and llms-full.txt. Generated files are committed, so
 // Netlify keeps deploying the repo as-is with no build step.
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { layout, todos } from "./lib.mjs";
 import { workPage, casePages } from "./pages/work.mjs";
 import { extraPages, extraFiles } from "./pages/index.mjs";
+import { homeSections, homeJsonLd } from "./pages/home.mjs";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const write = (rel, content) => {
@@ -26,6 +27,17 @@ for (const p of pages) {
 }
 
 for (const [rel, content] of extraFiles(pages)) write(rel, content);
+
+// Homepage: hand-written index.html; the build fills the marked regions
+const inject = (html, name, content) => {
+  const re = new RegExp(`(<!-- build:${name} -->)[\\s\\S]*?(\\s*<!-- /build:${name} -->)`);
+  if (!re.test(html)) throw new Error(`index.html is missing the build:${name} markers`);
+  return html.replace(re, `$1\n${content}$2`);
+};
+let home = readFileSync(join(ROOT, "index.html"), "utf8");
+home = inject(home, "jsonld", "    " + homeJsonLd());
+home = inject(home, "home", homeSections());
+writeFileSync(join(ROOT, "index.html"), home);
 
 console.log(`built ${pages.length} pages`);
 if (todos.size) {

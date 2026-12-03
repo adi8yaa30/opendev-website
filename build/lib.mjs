@@ -57,7 +57,7 @@ export function orgNode() {
     address,
     areaServed: [{ "@type": "Country", name: "India" }, { "@type": "Place", name: "Worldwide" }],
     knowsAbout: ["Website development", "UI/UX design", "SaaS development", "AI automation", "AI agents", "Mobile app development", "Custom software development", "Web animation", "Technical SEO"],
-    contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: ORG.email, telephone: ORG.phone, availableLanguage: ["English", "Hindi", "Assamese"] }],
+    contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: ORG.email, telephone: ORG.phone, availableLanguage: ["English"] }],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "OpenDev services",

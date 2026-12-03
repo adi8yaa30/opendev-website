@@ -133,6 +133,12 @@
     loadingBar.appendChild(frag);
   };
 
+  // The film only preloads metadata (fast first paint); start buffering it properly while the
+  // loader runs on a first visit, so ENTER EXPERIENCE plays without a stall.
+  const warmVideo = () => {
+    try { if (video.preload !== "auto") video.preload = "auto"; } catch (_) {}
+  };
+
   const runLoader = () =>
     new Promise((resolve) => {
       const pips = loadingBar ? loadingBar.querySelectorAll(".loader-pip") : [];
@@ -300,17 +306,24 @@
       initCharSplit();
 
       // Drive an in-view reveal for sections (text fade-up + page chrome toggle)
+      // Every content section (About and the answer sections after it) gates the page chrome:
+      // frame + back-to-top on, top bar off. The frame label follows the section in view.
+      const inView = new Set();
+      const frameLabel = document.querySelector(".vf-label-tr");
       const io = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
             if (entry.isIntersecting) {
               entry.target.classList.add("is-in-view");
-            }
-            // The About section also gates the page-chrome (frame + nav hide)
-            if (entry.target.id === "about") {
-              document.body.classList.toggle("in-about", entry.isIntersecting);
+              inView.add(entry.target);
+              const idx = entry.target.querySelector(".section-index");
+              const n = idx && idx.textContent.trim().match(/^\d+/);
+              if (frameLabel && n) frameLabel.textContent = "SECTION · " + n[0];
+            } else {
+              inView.delete(entry.target);
             }
           });
+          document.body.classList.toggle("in-about", inView.size > 0);
         },
         { threshold: 0.18 }
       );
@@ -497,6 +510,7 @@
       }, 150);
     }
   } else {
+    warmVideo();
     runLoader().then(() => {
       enterBtn.disabled = false;
       enterBtn.classList.add("is-ready");
