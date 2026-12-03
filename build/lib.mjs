@@ -1,5 +1,5 @@
 // Shared HTML shell, components and JSON-LD helpers for the static build.
-import { SITE, ORG, SERVICES, PRICES, BUILD_DATE } from "./site.mjs";
+import { SITE, ORG, SERVICES, BUILD_DATE } from "./site.mjs";
 
 export const esc = (s = "") =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -22,11 +22,6 @@ export const confirm = (label) => { todos.add("confirm: " + label); return ""; }
 export const abs = (path) => SITE + "/" + path.replace(/^\//, "");
 export const pad = (n) => String(n).padStart(2, "0");
 
-export const price = (slug, cur = "inr") => {
-  const p = PRICES[slug] && PRICES[slug][cur];
-  const svc = SERVICES.find((s) => s.slug === slug);
-  return p ? esc(p) : todo(`${cur.toUpperCase()} starting price for ${svc ? svc.name : slug}`);
-};
 
 // ---------- Schema ----------
 export const ORG_ID = SITE + "/#organization";

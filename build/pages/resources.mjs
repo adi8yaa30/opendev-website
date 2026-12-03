@@ -1,6 +1,6 @@
 // /resources/ guides — honest, practical, quotable. No invented statistics.
 import { SITE, ORG, BUILD_DATE } from "../site.mjs";
-import { esc, block, answer, linkCards, table, faqHTML, faqNode, hero, cta, price, todo, ORG_ID } from "../lib.mjs";
+import { esc, block, answer, linkCards, table, faqHTML, faqNode, hero, cta, ORG_ID } from "../lib.mjs";
 
 const article = (path, headline, description) => ({
   "@type": "Article",
@@ -98,21 +98,20 @@ export function resourcePages() {
   }));
 
   // ---------------- Website cost ----------------
-  const R = (label) => todo(`typical India price range — ${label}`);
   pages.push(guide({
     path: "resources/website-cost-india/",
     title: "Website Cost in India 2026: Pricing Breakdown",
-    description: "What a website costs in India in 2026: price drivers by site type, yearly running costs, where it's safe to save, and OpenDev's starting prices.",
+    description: "What a website costs in India in 2026: price drivers by site type, yearly running costs, where it's safe to save, and how to compare quotes.",
     headline: "Website cost in India (2026): a pricing breakdown",
     h1: 'Website cost in <span class="title-accent">India</span> (2026)',
     lead: "What drives the price, what you'll pay every year after launch, and where it's safe to save.",
     ans: `<strong>A website's cost in India depends mainly on five things:</strong> the type of site (landing page, business site, e-commerce or web app), the number of unique page templates, custom design versus a theme, integrations such as payments or bookings, and whether content is ready. Expect recurring costs too: domain, hosting, maintenance and any paid plugins or APIs.`,
     blocks: (up) => [
-      ["BY TYPE", "What different websites include", `${table(["Type", "What it usually includes", "Typical price range in India"], [
-        ["Landing page", "One page, one goal: a launch, a campaign, a single product. Contact form or WhatsApp link.", R("landing page")],
-        ["Business website", "5–10 pages: home, services, about, work, contact; CMS for updates; basic SEO.", R("business website")],
-        ["E-commerce store", "Catalogue, cart, payments, shipping and order management.", R("e-commerce")],
-        ["Custom web app / SaaS", "Accounts, dashboards, databases, integrations, admin panel.", R("web app / SaaS")],
+      ["BY TYPE", "What different websites include", `${table(["Type", "What it usually includes", "Relative cost"], [
+        ["Landing page", "One page, one goal: a launch, a campaign, a single product. Contact form or WhatsApp link.", "Lowest"],
+        ["Business website", "5–10 pages: home, services, about, work, contact; CMS for updates; basic SEO.", "Moderate"],
+        ["E-commerce store", "Catalogue, cart, payments, shipping and order management.", "Higher"],
+        ["Custom web app / SaaS", "Accounts, dashboards, databases, integrations, admin panel.", "Highest"],
       ])}`],
       ["PRICE DRIVERS", "What makes a website cost more", `<ul>
           <li><strong>Unique templates, not page count.</strong> Ten pages that share one layout cost less than five pages that are all different.</li>
@@ -137,7 +136,7 @@ export function resourcePages() {
           <li><strong>Pick static hosting where possible.</strong> A fast static site is cheap to host and hard to break.</li>
         </ul>
         <p>Don't save on: mobile performance, accessibility, technical SEO, or owning your accounts.</p>`],
-      ["OPENDEV PRICING", "What OpenDev charges", `<p>Websites start from ${price("web-development")} (${price("web-development", "usd")} for international clients), SaaS projects from ${price("saas-development")}, and AI automation from ${price("ai-automation")}. Every project gets a fixed written quote after a short call. See <a href="${up}services/web-development/">website development</a> or <a href="${up}resources/choose-web-development-agency-india/">how to compare quotes</a>.</p>`],
+      ["OPENDEV PRICING", "What OpenDev charges", `<p>Pricing is on request. Every project gets a fixed written quote, in INR or USD, after a short call about what you need, so you're comparing a price for your scope rather than a generic package. See <a href="${up}services/web-development/">website development</a> or <a href="${up}resources/choose-web-development-agency-india/">how to compare quotes</a>.</p>`],
     ],
     faqs: (up) => [
       ["Why do website quotes in India vary so much?", "Because quotes rarely describe the same thing. One may be a theme with your logo; another a custom design with a CMS, SEO setup and support. Line them up item by item (templates, design, integrations, content, SEO, revisions, support, ownership) before comparing totals."],

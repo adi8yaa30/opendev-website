@@ -39,16 +39,7 @@ export const ORG = {
 };
 
 
-// Starting prices. null = shown as "TODO" in the preview so nothing goes live unconfirmed.
-// Use whatever format you want visitors to read, e.g. "₹45,000" or "$900".
-export const PRICES = {
-  "web-development": { inr: null, usd: null }, // TODO
-  "ui-ux-design": { inr: null, usd: null }, // TODO
-  "saas-development": { inr: null, usd: null }, // TODO
-  "ai-automation": { inr: null, usd: null }, // TODO
-  "mobile-apps": { inr: null, usd: null }, // TODO
-  "custom-software": { inr: null, usd: null }, // TODO
-};
+// Pricing is shown as "on request" everywhere; every project gets a fixed written quote.
 
 // Typical timelines. These are reasonable defaults — TODO: confirm they match how you actually work.
 export const TIMELINES = {

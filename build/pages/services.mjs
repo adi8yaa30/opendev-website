@@ -1,6 +1,6 @@
 // /services/ and the four service pages.
 import { SITE, ORG, SERVICES, TIMELINES } from "../site.mjs";
-import { esc, block, answer, linkCards, steps, table, chips, faqHTML, faqNode, serviceNode, hero, cta, price, todo, confirm } from "../lib.mjs";
+import { esc, block, answer, linkCards, steps, table, chips, faqHTML, faqNode, serviceNode, hero, cta, todo, confirm } from "../lib.mjs";
 import { FAQ, timelineNote } from "./faqs.mjs";
 import { projects } from "./work.mjs";
 
@@ -23,7 +23,7 @@ const related = (up, keys) => {
   };
   return linkCards(keys.map((k) => all[k]), up);
 };
-const priceLine = (slug) => `<p><strong>Starting price:</strong> ${price(slug, "inr")} in India · ${price(slug, "usd")} for international clients. Every project gets a fixed written quote after a short discovery call.</p>`;
+const priceLine = () => `<p><strong>Pricing:</strong> on request. Every project gets a fixed written quote, in INR or USD, after a short discovery call.</p>`;
 
 function servicePage({ slug, title, description, h1, lead, ans, sections, faqs, schemaDesc }) {
   const s = svc(slug);
@@ -81,7 +81,7 @@ export function servicePages() {
         ["Landing page", TIMELINES.landing, "A launch, a campaign, a single product"],
         ["Business website (5–10 pages)", TIMELINES.website, "Most companies: services, about, work, contact"],
         ["Web app or portal", "See SaaS development", "Logins, dashboards, data"],
-      ])}${priceLine("web-development")}<p>What moves the price most: number of unique page templates, custom animation or 3D, integrations (payments, bookings, CRM) and whether content is ready. Our <a href="${up}resources/website-cost-india/">website cost guide</a> explains each.</p>`],
+      ])}${priceLine()}<p>What moves the price most: number of unique page templates, custom animation or 3D, integrations (payments, bookings, CRM) and whether content is ready. Our <a href="${up}resources/website-cost-india/">website cost guide</a> explains each.</p>`],
       ["STACK", "Technology", `<p>We choose the stack per project rather than forcing one tool onto every site.</p>${chips(["HTML · CSS · JavaScript", "GSAP motion", "3D web", "WordPress (custom themes)", "Supabase", "Netlify"])}${confirm("web development stack chips match what you actually use")}`],
       ["WORK", "Websites we've built", work(up, ["kazi-network", "curreca", "peepal-consulting", "elite-motors", "homeshield", "shree-shyam-group"])],
       ["RELATED", "Keep reading", related(up, ["uiux", "cost", "choose", "intl"])],
@@ -123,7 +123,7 @@ export function servicePages() {
         ["Design", "Visual direction on key screens first, then the rest."],
         ["Hand off", "Prototype, components and specs; we stay on for build questions."],
       ])],
-      ["PRICE", "What it costs", `${priceLine("ui-ux-design")}<p>Design is priced by the number of unique screens or templates and how much research is involved. If we also build the product, design is quoted as part of one project.</p>`],
+      ["PRICE", "What it costs", `${priceLine()}<p>Design is priced by the number of unique screens or templates and how much research is involved. If we also build the product, design is quoted as part of one project.</p>`],
       ["WORK", "Design in our work", work(up, ["koh-studio", "shree-shyam-group", "peepal-consulting", "elite-motors"])],
       ["RELATED", "Keep reading", related(up, ["web", "saas", "choose"])],
     ],
@@ -164,7 +164,7 @@ export function servicePages() {
         ["Scope & design", "Requirements, flows, UI for core screens", "2–3 weeks"],
         ["Build", "Core workflow, accounts, dashboard, payments, admin", "5–8 weeks"],
         ["Launch", "Testing, deployment, first users", "1 week"],
-      ])}${confirm("SaaS MVP stage lengths (2–3 / 5–8 / 1 weeks)")}${priceLine("saas-development")}`],
+      ])}${confirm("SaaS MVP stage lengths (2–3 / 5–8 / 1 weeks)")}${priceLine()}`],
       ["STACK", "Technology", `<p>We pick tools that let a small team move fast now and scale later, and we favour managed services so you're not paying for servers you don't need yet.</p>${chips(["Supabase (Postgres, auth)", "JavaScript / TypeScript", "WhatsApp Business API", "LLM APIs", "Netlify"])}${confirm("SaaS stack chips match what you actually use")}`],
       ["RELATED", "Keep reading", related(up, ["uiux", "ai", "compare", "intl"])],
     ],
@@ -172,7 +172,7 @@ export function servicePages() {
       const F = FAQ(up);
       return [
         F.mvpTime,
-        ["How much does it cost to build a SaaS MVP in India?", `It depends mainly on how many workflows the MVP covers, integrations (payments, email, third-party APIs) and design depth. At OpenDev, SaaS projects start from ${price("saas-development", "inr")} (${price("saas-development", "usd")} for international clients). We quote a fixed price for a defined MVP scope.`],
+        ["How much does it cost to build a SaaS MVP in India?", `It depends mainly on how many workflows the MVP covers, integrations (payments, email, third-party APIs) and design depth. At OpenDev, pricing is on request: we quote a fixed price for a defined MVP scope, in INR or USD.`],
         ["Do you work with non-technical founders?", "Yes. We help you turn the idea into a scoped first version, explain trade-offs in plain language, and keep you involved through weekly working builds."],
         ["Who owns the code?", `You do, once the project is paid for. ${todo("confirm your IP / code ownership terms")}`],
       ];
@@ -203,7 +203,7 @@ export function servicePages() {
         ["Harden", "Edge cases, error handling, logging and access controls."],
         ["Scale", "Remove manual checks where the data says it's safe, then the next workflow."],
       ])],
-      ["PRICE", "What it costs", `${priceLine("ai-automation")}<p>Pricing depends on the number of systems involved, data volume and how much human review the workflow needs. Usage costs for AI models are billed to your own account, so you always see them.</p>${confirm("AI model usage is billed to the client's own account")}`],
+      ["PRICE", "What it costs", `${priceLine()}<p>Pricing depends on the number of systems involved, data volume and how much human review the workflow needs. Usage costs for AI models are billed to your own account, so you always see them.</p>${confirm("AI model usage is billed to the client's own account")}`],
       ["RELATED", "Keep reading", related(up, ["saas", "web", "compare"])],
     ],
     faqs: (up) => {
@@ -212,7 +212,7 @@ export function servicePages() {
         F.aiSmb,
         ["Will AI automation replace my team?", "No. It's best at repetitive, rules-heavy work like sorting, drafting, matching and updating, so your team spends its time on conversations and decisions. We design automations with clear hand-off points to people."],
         ["Is my business data safe with AI automation?", "We give each automation access only to the data it needs, keep credentials in your accounts where possible, log what the automation does, and add human approval for anything customer-facing until it has earned trust."],
-        ["How much does AI automation cost?", `It depends on the workflow. At OpenDev, AI automation projects start from ${price("ai-automation", "inr")} (${price("ai-automation", "usd")} for international clients), plus AI model usage billed directly to you.`],
+        ["How much does AI automation cost?", `It depends on the workflow. At OpenDev, pricing is on request: a fixed quote for the build, plus AI model usage billed directly to you.`],
       ];
     },
   }));
@@ -236,9 +236,9 @@ ${hero({ index: "SERVICES", kicker: "What we do", h1: 'Web, app <span class="tit
 ${block(1, "CORE SERVICES", "Core services", linkCards(SERVICES.filter((s) => s.page).map((s) => ({ href: `services/${s.slug}/`, name: s.name, desc: s.short })), up))}
 ${block(2, "ALSO", "Also available", `
         <h3 id="mobile-apps">Mobile apps</h3>
-        <p>${esc(svc("mobile-apps").short)} We usually build mobile apps alongside a web product or SaaS backend, so data, accounts and design stay in one system. Starting price: ${price("mobile-apps", "inr")}.${confirm("you deliver mobile apps (no mobile app case study on the site yet)")}</p>
+        <p>${esc(svc("mobile-apps").short)} We usually build mobile apps alongside a web product or SaaS backend, so data, accounts and design stay in one system. Pricing on request.${confirm("you deliver mobile apps (no mobile app case study on the site yet)")}</p>
         <h3 id="custom-software">Custom software</h3>
-        <p>${esc(svc("custom-software").short)} Typical examples are owner dashboards, booking and order management, and integrations that connect WhatsApp, email, sheets and CRMs. Starting price: ${price("custom-software", "inr")}.${confirm("custom software examples (owner dashboards, booking/order management, WhatsApp/CRM integrations)")}</p>`)}
+        <p>${esc(svc("custom-software").short)} Typical examples are owner dashboards, booking and order management, and integrations that connect WhatsApp, email, sheets and CRMs. Pricing on request.${confirm("custom software examples (owner dashboards, booking/order management, WhatsApp/CRM integrations)")}</p>`)}
 ${block(3, "WHERE", "Where we work", linkCards([
       { href: "web-development-agency-guwahati/", name: "Guwahati & Northeast India", desc: "In-person meetings, local market knowledge." },
       { href: "web-development-agency-india/", name: "Across India", desc: "Remote projects for businesses in every state." },

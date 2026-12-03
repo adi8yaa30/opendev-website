@@ -62,7 +62,7 @@ OpenDev is a web, app and AI development agency based in Guwahati, India. We des
 
 ### How much does a website cost in India?
 
-It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, websites start from on request. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) breaks this down.
+It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, pricing is on request: we send a fixed written quote after a short call. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) breaks this down.
 
 ### How long does a SaaS MVP take?
 
@@ -122,10 +122,10 @@ OpenDev offers website development, UI/UX design, SaaS development, AI automatio
 
 ### Mobile apps
 
-Cross-platform mobile apps for iOS and Android that share one codebase with your web product. We usually build mobile apps alongside a web product or SaaS backend, so data, accounts and design stay in one system. Starting price: on request.
+Cross-platform mobile apps for iOS and Android that share one codebase with your web product. We usually build mobile apps alongside a web product or SaaS backend, so data, accounts and design stay in one system. Pricing on request.
 ### Custom software
 
-Internal tools, portals and integrations built around how your business actually runs. Typical examples are owner dashboards, booking and order management, and integrations that connect WhatsApp, email, sheets and CRMs. Starting price: on request.
+Internal tools, portals and integrations built around how your business actually runs. Typical examples are owner dashboards, booking and order management, and integrations that connect WhatsApp, email, sheets and CRMs. Pricing on request.
 ## Where we work
 
 - [Guwahati & Northeast India In-person meetings, local market knowledge.](https://opendev.agency/web-development-agency-guwahati/)
@@ -195,7 +195,7 @@ Final checks on speed, SEO and devices, then go-live and handover.
 | Business website (5–10 pages) | 3–6 weeks | Most companies: services, about, work, contact |
 | Web app or portal | See SaaS development | Logins, dashboards, data |
 
-Starting price: on request in India · on request for international clients. Every project gets a fixed written quote after a short discovery call.
+Pricing: on request. Every project gets a fixed written quote, in INR or USD, after a short discovery call.
 
 What moves the price most: number of unique page templates, custom animation or 3D, integrations (payments, bookings, CRM) and whether content is ready. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) explains each.
 ## Technology
@@ -219,7 +219,7 @@ We choose the stack per project rather than forcing one tool onto every site. HT
 
 ### How much does a website cost in India?
 
-It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, websites start from on request. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) breaks this down.
+It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, pricing is on request: we send a fixed written quote after a short call. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) breaks this down.
 
 ### How long does it take to build a website?
 
@@ -278,7 +278,7 @@ Visual direction on key screens first, then the rest.
 Prototype, components and specs; we stay on for build questions.
 ## What it costs
 
-Starting price: on request in India · on request for international clients. Every project gets a fixed written quote after a short discovery call.
+Pricing: on request. Every project gets a fixed written quote, in INR or USD, after a short discovery call.
 
 Design is priced by the number of unique screens or templates and how much research is involved. If we also build the product, design is quoted as part of one project.
 ## Design in our work
@@ -356,7 +356,7 @@ Real users, real data, then the next most valuable feature.
 | Build | Core workflow, accounts, dashboard, payments, admin | 5–8 weeks |
 | Launch | Testing, deployment, first users | 1 week |
 
-Starting price: on request in India · on request for international clients. Every project gets a fixed written quote after a short discovery call.
+Pricing: on request. Every project gets a fixed written quote, in INR or USD, after a short discovery call.
 ## Technology
 
 We pick tools that let a small team move fast now and scale later, and we favour managed services so you're not paying for servers you don't need yet. Supabase (Postgres, auth) JavaScript / TypeScript WhatsApp Business API LLM APIs Netlify
@@ -374,7 +374,7 @@ A focused SaaS MVP — sign-up, one core workflow, a dashboard and billing — t
 
 ### How much does it cost to build a SaaS MVP in India?
 
-It depends mainly on how many workflows the MVP covers, integrations (payments, email, third-party APIs) and design depth. At OpenDev, SaaS projects start from on request (on request for international clients). We quote a fixed price for a defined MVP scope.
+It depends mainly on how many workflows the MVP covers, integrations (payments, email, third-party APIs) and design depth. At OpenDev, pricing is on request: we quote a fixed price for a defined MVP scope, in INR or USD.
 
 ### Do you work with non-technical founders?
 
@@ -426,7 +426,7 @@ Edge cases, error handling, logging and access controls.
 Remove manual checks where the data says it's safe, then the next workflow.
 ## What it costs
 
-Starting price: on request in India · on request for international clients. Every project gets a fixed written quote after a short discovery call.
+Pricing: on request. Every project gets a fixed written quote, in INR or USD, after a short discovery call.
 
 Pricing depends on the number of systems involved, data volume and how much human review the workflow needs. Usage costs for AI models are billed to your own account, so you always see them.
 ## Keep reading
@@ -450,7 +450,7 @@ We give each automation access only to the data it needs, keep credentials in yo
 
 ### How much does AI automation cost?
 
-It depends on the workflow. At OpenDev, AI automation projects start from on request (on request for international clients), plus AI model usage billed directly to you.
+It depends on the workflow. At OpenDev, pricing is on request: a fixed quote for the build, plus AI model usage billed directly to you.
 ## Got a project?
 [CHAT ON WHATSAPP ●](https://wa.me/919101443253) [+ EMAIL US](mailto:contact@opendev.agency) [See our work →](https://opendev.agency/work/)
 
@@ -541,7 +541,7 @@ We work in person across Guwahati and travel within Assam when a project needs i
 
 ### How much does a website cost in Guwahati?
 
-The same as anywhere else in India: it depends on pages, design, integrations and content. At OpenDev, websites start from on request. You get a fixed written quote after a short call, in person or online. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) explains what drives the price.
+The same as anywhere else in India: it depends on pages, design, integrations and content. At OpenDev, pricing is on request: you get a fixed written quote after a short call, in person or online. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) explains what drives the price.
 
 ### Can we meet you in person in Guwahati?
 
@@ -596,7 +596,7 @@ A live staging link from the first week, with updates on WhatsApp and email.
 Go-live, handover and support options.
 ## Pricing for Indian businesses
 
-We quote in INR. Websites start from on request, SaaS projects from on request and AI automation from on request. on request
+Pricing is on request. We quote in INR, as a fixed written price for a defined scope, after a short discovery call. on request
 
 Before you compare quotes, read our [2026 checklist for choosing a web agency in India](https://opendev.agency/resources/choose-web-development-agency-india/).
 ## What we build
@@ -609,7 +609,7 @@ Before you compare quotes, read our [2026 checklist for choosing a web agency in
 
 ### How much does a website cost in India?
 
-It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, websites start from on request. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) breaks this down.
+It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, pricing is on request: we send a fixed written quote after a short call. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) breaks this down.
 
 ### Why hire an Indian agency instead of a freelancer?
 
@@ -653,7 +653,7 @@ For US clients the time difference becomes an advantage: you send feedback at th
 - A weekly video call in your overlap window for decisions that need a conversation.
 ## Pricing and payment
 
-We quote in USD. Websites start from on request, UI/UX design from on request, SaaS projects from on request and AI automation from on request. Payment: on request.
+Pricing is on request. We quote in USD, as a fixed written price for a defined scope, after a short call in your overlap window. Payment: on request.
 ## Work you can check
 
 Every case study links to a live site, so you can judge the quality yourself before you talk to us.
@@ -712,7 +712,7 @@ We pick the stack per project. Our work so far includes hand-coded front ends wi
 
 ### How much does a website cost in India?
 
-It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, websites start from on request. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) breaks this down.
+It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, pricing is on request: we send a fixed written quote after a short call. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) breaks this down.
 
 ### How long does it take to build a website?
 
@@ -1218,11 +1218,11 @@ What drives the price, what you'll pay every year after launch, and where it's s
 A website's cost in India depends mainly on five things: the type of site (landing page, business site, e-commerce or web app), the number of unique page templates, custom design versus a theme, integrations such as payments or bookings, and whether content is ready. Expect recurring costs too: domain, hosting, maintenance and any paid plugins or APIs.
 ## What different websites include
 
-| Type | What it usually includes | Typical price range in India |
-| Landing page | One page, one goal: a launch, a campaign, a single product. Contact form or WhatsApp link. | on request |
-| Business website | 5–10 pages: home, services, about, work, contact; CMS for updates; basic SEO. | on request |
-| E-commerce store | Catalogue, cart, payments, shipping and order management. | on request |
-| Custom web app / SaaS | Accounts, dashboards, databases, integrations, admin panel. | on request |
+| Type | What it usually includes | Relative cost |
+| Landing page | One page, one goal: a launch, a campaign, a single product. Contact form or WhatsApp link. | Lowest |
+| Business website | 5–10 pages: home, services, about, work, contact; CMS for updates; basic SEO. | Moderate |
+| E-commerce store | Catalogue, cart, payments, shipping and order management. | Higher |
+| Custom web app / SaaS | Accounts, dashboards, databases, integrations, admin panel. | Highest |
 ## What makes a website cost more
 
 - Unique templates, not page count. Ten pages that share one layout cost less than five pages that are all different.
@@ -1250,7 +1250,7 @@ Ask any agency for an estimate of yearly running costs alongside the build quote
 Don't save on: mobile performance, accessibility, technical SEO, or owning your accounts.
 ## What OpenDev charges
 
-Websites start from on request (on request for international clients), SaaS projects from on request, and AI automation from on request. Every project gets a fixed written quote after a short call. See [website development](https://opendev.agency/services/web-development/) or [how to compare quotes](https://opendev.agency/resources/choose-web-development-agency-india/).
+Pricing is on request. Every project gets a fixed written quote, in INR or USD, after a short call about what you need, so you're comparing a price for your scope rather than a generic package. See [website development](https://opendev.agency/services/web-development/) or [how to compare quotes](https://opendev.agency/resources/choose-web-development-agency-india/).
 ## Questions
 
 ### Why do website quotes in India vary so much?

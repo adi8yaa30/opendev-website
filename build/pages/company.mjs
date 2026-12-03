@@ -1,6 +1,6 @@
 // Location pages, About and FAQ.
 import { SITE, ORG, HOURS } from "../site.mjs";
-import { esc, block, answer, linkCards, steps, table, faqHTML, faqNode, orgNode, hero, cta, price, todo, confirm } from "../lib.mjs";
+import { esc, block, answer, linkCards, steps, table, faqHTML, faqNode, orgNode, hero, cta, todo, confirm } from "../lib.mjs";
 import { FAQ } from "./faqs.mjs";
 import { projects } from "./work.mjs";
 
@@ -57,7 +57,7 @@ export function companyPages() {
       ["SERVICES", "What we build", serviceCards(up)],
     ],
     faqs: (up) => [
-      ["How much does a website cost in Guwahati?", `The same as anywhere else in India: it depends on pages, design, integrations and content. At OpenDev, websites start from ${price("web-development")}. You get a fixed written quote after a short call, in person or online. Our <a href="${up}resources/website-cost-india/">website cost guide</a> explains what drives the price.`],
+      ["How much does a website cost in Guwahati?", `The same as anywhere else in India: it depends on pages, design, integrations and content. At OpenDev, pricing is on request: you get a fixed written quote after a short call, in person or online. Our <a href="${up}resources/website-cost-india/">website cost guide</a> explains what drives the price.`],
       ["Can we meet you in person in Guwahati?", "Yes. We're based in Guwahati and happy to meet for kick-offs, workshops and reviews. Most day-to-day work happens over WhatsApp, email and short calls."],
       ["Do you only work with businesses in the Northeast?", `No. Guwahati is our base, not our limit. We work with clients across India and abroad; see <a href="${up}international-clients/">international clients</a>.`],
       FAQ(up).start,
@@ -90,7 +90,7 @@ export function companyPages() {
         ["Build", "A live staging link from the first week, with updates on WhatsApp and email."],
         ["Launch", "Go-live, handover and support options."],
       ])],
-      ["PRICING", "Pricing for Indian businesses", `<p>We quote in INR. Websites start from ${price("web-development")}, SaaS projects from ${price("saas-development")} and AI automation from ${price("ai-automation")}. ${todo("GST / invoicing details for Indian clients")}</p><p>Before you compare quotes, read our <a href="${up}resources/choose-web-development-agency-india/">2026 checklist for choosing a web agency in India</a>.</p>`],
+      ["PRICING", "Pricing for Indian businesses", `<p>Pricing is on request. We quote in INR, as a fixed written price for a defined scope, after a short discovery call. ${todo("GST / invoicing details for Indian clients")}</p><p>Before you compare quotes, read our <a href="${up}resources/choose-web-development-agency-india/">2026 checklist for choosing a web agency in India</a>.</p>`],
       ["SERVICES", "What we build", serviceCards(up)],
     ],
     faqs: (up) => {
@@ -129,7 +129,7 @@ export function companyPages() {
           <li><strong>A staging link</strong> you can open at any time to see the real thing, not screenshots.</li>
           <li><strong>A weekly video call</strong> in your overlap window for decisions that need a conversation.</li>
         </ul>`],
-      ["PRICING", "Pricing and payment", `<p>We quote in USD. Websites start from ${price("web-development", "usd")}, UI/UX design from ${price("ui-ux-design", "usd")}, SaaS projects from ${price("saas-development", "usd")} and AI automation from ${price("ai-automation", "usd")}. Payment: ${todo("payment methods for international clients (e.g. bank transfer, Wise, PayPal)")}.</p>`],
+      ["PRICING", "Pricing and payment", `<p>Pricing is on request. We quote in USD, as a fixed written price for a defined scope, after a short call in your overlap window. Payment: ${todo("payment methods for international clients (e.g. bank transfer, Wise, PayPal)")}.</p>`],
       ["PROOF", "Work you can check", `<p>Every case study links to a live site, so you can judge the quality yourself before you talk to us.</p>${caseCards(up, ["kazi-network", "shree-shyam-group", "curreca", "peepal-consulting"])}`],
     ],
     faqs: (up) => [

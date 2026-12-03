@@ -1,7 +1,7 @@
 // FAQ bank. Answers lead with the direct answer (quotable), then the detail.
 // Links are written relative to the site root and prefixed per page.
 import { ORG, TIMELINES } from "../site.mjs";
-import { price, todo } from "../lib.mjs";
+import { todo } from "../lib.mjs";
 
 export const timelineNote = () => (TIMELINES.confirmed ? "" : (todo("confirm typical timelines in build/site.mjs"), ""));
 
@@ -16,7 +16,7 @@ export const FAQ = (up) => ({
   ],
   cost: [
     "How much does a website cost in India?",
-    `It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, websites start from ${price("web-development")}. Our <a href="${up}resources/website-cost-india/">website cost guide</a> breaks this down.`,
+    `It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, pricing is on request: we send a fixed written quote after a short call. Our <a href="${up}resources/website-cost-india/">website cost guide</a> breaks this down.`,
   ],
   websiteTime: [
     "How long does it take to build a website?",

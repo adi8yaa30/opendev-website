@@ -41,7 +41,7 @@ OpenDev was founded in December 2025 in Guwahati, Assam, India. It has delivered
 ## Guides
 
 - [How to Choose a Web Agency in India (2026 Checklist)](https://opendev.agency/resources/choose-web-development-agency-india/): A 2026 checklist for choosing a web development agency in India: what to verify, questions to ask, red flags, and how to compare quotes fairly.
-- [Website Cost in India 2026: Pricing Breakdown](https://opendev.agency/resources/website-cost-india/): What a website costs in India in 2026: price drivers by site type, yearly running costs, where it's safe to save, and OpenDev's starting prices.
+- [Website Cost in India 2026: Pricing Breakdown](https://opendev.agency/resources/website-cost-india/): What a website costs in India in 2026: price drivers by site type, yearly running costs, where it's safe to save, and how to compare quotes.
 - [Agency vs Freelancer vs In-House Developer (2026)](https://opendev.agency/resources/agency-vs-freelancer-vs-in-house/): Agency, freelancer or in-house developer? An honest comparison of cost, speed, skills, accountability and continuity, and when each is the right choice.
 
 ## Company
