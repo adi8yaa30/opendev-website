@@ -1,0 +1,353 @@
+// Shared HTML shell, components and JSON-LD helpers for the static build.
+import { SITE, ORG, FOUNDERS, SERVICES, PRICES, BUILD_DATE } from "./site.mjs";
+
+export const esc = (s = "") =>
+  String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+// ---------- TODO tracking: every placeholder that renders is recorded and reported ----------
+export const todos = new Set();
+export const todo = (label) => {
+  todos.add(label);
+  return `<span class="todo" title="TODO">TODO: ${esc(label)}</span>`;
+};
+
+// Trim to a limit at a word boundary (for titles / meta descriptions)
+export const clip = (s, max) => {
+  s = String(s).replace(/\s+/g, " ").trim();
+  if (s.length <= max) return s;
+  return s.slice(0, max - 1).replace(/[\s,;:—-]+\S*$/, "") + "…";
+};
+export const abs = (path) => SITE + "/" + path.replace(/^\//, "");
+export const pad = (n) => String(n).padStart(2, "0");
+
+export const price = (slug, cur = "inr") => {
+  const p = PRICES[slug] && PRICES[slug][cur];
+  const svc = SERVICES.find((s) => s.slug === slug);
+  return p ? esc(p) : todo(`${cur.toUpperCase()} starting price for ${svc ? svc.name : slug}`);
+};
+
+// ---------- Schema ----------
+export const ORG_ID = SITE + "/#organization";
+export const WEBSITE_ID = SITE + "/#website";
+export const personId = (f) => `${SITE}/about/#${f.id}`;
+
+export const sameAs = () =>
+  [ORG.instagram, ...Object.values(ORG.profiles)].filter(Boolean);
+
+export function orgNode() {
+  const founders = FOUNDERS.filter((f) => f.name).map((f) => ({ "@id": personId(f) }));
+  const address = { "@type": "PostalAddress", addressLocality: ORG.city, addressRegion: ORG.region, addressCountry: ORG.countryCode };
+  if (ORG.streetAddress) address.streetAddress = ORG.streetAddress;
+  if (ORG.postalCode) address.postalCode = ORG.postalCode;
+  const node = {
+    "@type": ["Organization", "ProfessionalService"],
+    "@id": ORG_ID,
+    name: ORG.name,
+    url: SITE + "/",
+    logo: { "@type": "ImageObject", url: SITE + "/logo.png", width: 1024, height: 1024 },
+    image: SITE + "/logo.png",
+    description: ORG.entity,
+    slogan: "Beyond Development",
+    email: ORG.email,
+    telephone: ORG.phone,
+    foundingDate: ORG.founded,
+    foundingLocation: { "@type": "Place", name: `${ORG.city}, ${ORG.region}, ${ORG.country}` },
+    founder: founders,
+    numberOfEmployees: { "@type": "QuantitativeValue", minValue: ORG.cofounders },
+    address,
+    areaServed: [{ "@type": "Country", name: "India" }, { "@type": "Place", name: "Worldwide" }],
+    knowsAbout: ["Website development", "UI/UX design", "SaaS development", "AI automation", "AI agents", "Mobile app development", "Custom software development", "Web animation", "Technical SEO"],
+    contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: ORG.email, telephone: ORG.phone, availableLanguage: ["English", "Hindi", "Assamese"] }],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "OpenDev services",
+      itemListElement: SERVICES.map((s) => ({ "@type": "Offer", itemOffered: { "@id": serviceId(s) } })),
+    },
+    sameAs: sameAs(),
+  };
+  if (ORG.legalName) node.legalName = ORG.legalName;
+  return node;
+}
+
+export const serviceId = (s) => `${SITE}/services/${s.page ? s.slug + "/" : ""}#${s.slug}`;
+export function serviceNode(s, description) {
+  return {
+    "@type": "Service",
+    "@id": serviceId(s),
+    name: s.name,
+    serviceType: s.name,
+    description: description || s.short,
+    url: s.page ? `${SITE}/services/${s.slug}/` : `${SITE}/services/#${s.slug}`,
+    provider: { "@id": ORG_ID },
+    areaServed: [{ "@type": "Country", name: "India" }, { "@type": "Place", name: "Worldwide" }],
+  };
+}
+
+export function personNode(f) {
+  const n = {
+    "@type": "Person",
+    "@id": personId(f),
+    name: f.name,
+    jobTitle: f.role,
+    worksFor: { "@id": ORG_ID },
+    homeLocation: { "@type": "Place", name: `${ORG.city}, ${ORG.region}, ${ORG.country}` },
+    url: `${SITE}/about/`,
+  };
+  if (f.linkedin) n.sameAs = [f.linkedin];
+  return n;
+}
+
+export function faqNode(faqs, url) {
+  return {
+    "@type": "FAQPage",
+    "@id": url + "#faq",
+    mainEntity: faqs.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: stripTags(a) } })),
+  };
+}
+
+export function breadcrumbNode(crumbs, url) {
+  return {
+    "@type": "BreadcrumbList",
+    "@id": url + "#breadcrumb",
+    itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: abs(c.path) })),
+  };
+}
+
+export const stripTags = (s) => String(s).replace(/<span class="todo"[^>]*>.*?<\/span>/g, "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+
+// ---------- Components ----------
+export const faqHTML = (faqs, open = 0) =>
+  `<div class="c-faq">${faqs
+    .map(([q, a], i) => `<details class="c-faq-item"${i < open ? " open" : ""}><summary><h3>${esc(q)}</h3><span class="c-faq-icon" aria-hidden="true">+</span></summary><div class="c-faq-a"><p>${a}</p></div></details>`)
+    .join("")}</div>`;
+
+export const block = (n, label, heading, inner, id = "") => `
+    <section class="c-block w-wrap"${id ? ` id="${id}"` : ""}>
+      <div class="section-index">${pad(n)} / ${esc(label)}</div>
+      <div class="c-prose">
+        ${heading ? `<h2>${heading}</h2>` : ""}
+        ${inner}
+      </div>
+    </section>`;
+
+export const answer = (html) => `<p class="c-answer">${html}</p>`;
+
+export const linkCards = (items, up) =>
+  `<ul class="c-links">${items
+    .map((i) => `<li><a class="c-link fx-target" href="${up}${i.href}"><span class="c-link-name">${esc(i.name)}</span><span class="c-link-desc">${esc(i.desc)}</span><span class="c-link-arrow" aria-hidden="true">→</span></a></li>`)
+    .join("")}</ul>`;
+
+export const steps = (items) =>
+  `<ol class="c-steps">${items.map(([t, d], i) => `<li><span class="c-step-n">${pad(i + 1)}</span><h3>${esc(t)}</h3><p>${d}</p></li>`).join("")}</ol>`;
+
+export const table = (head, rows) =>
+  `<div class="c-table-wrap"><table class="c-table"><thead><tr>${head.map((h) => `<th scope="col">${h}</th>`).join("")}</tr></thead><tbody>${rows
+    .map((r) => `<tr>${r.map((c, i) => (i === 0 ? `<th scope="row">${c}</th>` : `<td>${c}</td>`)).join("")}</tr>`)
+    .join("")}</tbody></table></div>`;
+
+export const chips = (list) => `<div class="c-stack">${list.map((s) => `<span class="chip">${esc(s)}</span>`).join("")}</div>`;
+
+// ---------- Navigation ----------
+const NAV = [
+  ["home", "", "HOME"],
+  ["about", "about/", "ABOUT"],
+  ["services", "services/", "SERVICES"],
+  ["work", "work/", "WORK"],
+];
+
+export const FOOTER_COLS = [
+  ["Services", [
+    ["services/web-development/", "Website development"],
+    ["services/ui-ux-design/", "UI/UX design"],
+    ["services/saas-development/", "SaaS development"],
+    ["services/ai-automation/", "AI automation & agents"],
+    ["services/", "All services"],
+  ]],
+  ["Studio", [
+    ["about/", "About OpenDev"],
+    ["work/", "Work & case studies"],
+    ["faq/", "FAQ"],
+    ["resources/", "Guides & resources"],
+  ]],
+  ["Where we work", [
+    ["web-development-agency-guwahati/", "Web development agency in Guwahati"],
+    ["web-development-agency-india/", "Web development agency in India"],
+    ["international-clients/", "For US, UK & Australian clients"],
+  ]],
+];
+
+function crumbsHTML(crumbs, up) {
+  if (!crumbs || crumbs.length < 2) return "";
+  return `<nav class="c-crumbs" aria-label="Breadcrumb"><ol>${crumbs
+    .map((c, i) => (i === crumbs.length - 1 ? `<li aria-current="page">${esc(c.name)}</li>` : `<li><a class="fx-target" href="${up}${c.path}">${esc(c.name)}</a></li>`))
+    .join("")}</ol></nav>`;
+}
+
+// ---------- Page shell ----------
+export function layout(p) {
+  const up = "../".repeat(p.path.split("/").filter(Boolean).length);
+  const url = abs(p.path);
+  const ogImage = abs(p.ogImage || `assets/og/${(p.path.replace(/\/$/, "") || "home").replace(/\//g, "-")}.jpg`);
+  const graph = [...(p.jsonld || [])];
+  if (p.crumbs) graph.push(breadcrumbNode(p.crumbs, url));
+  graph.push({
+    "@type": p.pageType || "WebPage",
+    "@id": url + "#webpage",
+    url,
+    name: p.title,
+    description: p.description,
+    isPartOf: { "@id": WEBSITE_ID },
+    about: { "@id": ORG_ID },
+    inLanguage: "en",
+    dateModified: BUILD_DATE,
+    ...(p.crumbs ? { breadcrumb: { "@id": url + "#breadcrumb" } } : {}),
+    primaryImageOfPage: { "@type": "ImageObject", url: ogImage },
+  });
+  // Every page carries a light reference to the organisation; the full node lives on / and /about/
+  if (!graph.some((n) => n["@id"] === ORG_ID)) graph.push({ "@type": "Organization", "@id": ORG_ID, name: ORG.name, url: SITE + "/" });
+
+  const isWork = p.kind === "work" || p.kind === "case";
+  const nav = NAV.map(([key, href, label]) => `<a href="${up}${href}" class="nav-link fx-target${p.nav === key ? " active" : ""}"${p.nav === key ? ' aria-current="page"' : ""}><span class="nav-dot"></span>${label}</a>`).join("\n        ");
+
+  return `<!doctype html>
+<html lang="en-IN" class="is-explorable">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>${esc(p.title)}</title>
+    <meta name="description" content="${esc(p.description)}" />
+    <meta name="author" content="OpenDev" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="theme-color" content="#02060f" />
+    <link rel="canonical" href="${url}" />
+    <link rel="icon" type="image/png" href="${up}favicon.png?v=2" />
+    <link rel="apple-touch-icon" href="${up}apple-touch-icon.png?v=2" />
+    <meta property="og:type" content="${p.ogType || "website"}" />
+    <meta property="og:site_name" content="OpenDev" />
+    <meta property="og:title" content="${esc(p.ogTitle || p.title)}" />
+    <meta property="og:description" content="${esc(p.description)}" />
+    <meta property="og:url" content="${url}" />
+    <meta property="og:image" content="${ogImage}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="${esc(p.ogAlt || p.title)}" />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="${esc(p.ogTitle || p.title)}" />
+    <meta name="twitter:description" content="${esc(p.description)}" />
+    <meta name="twitter:image" content="${ogImage}" />
+    <script>
+      // Relative paths need the trailing slash: /about → /about/
+      if (!/\\/$|\\.html$/.test(location.pathname)) location.replace(location.pathname + "/" + location.search + location.hash);
+      (function () {
+        var d = document.documentElement;
+        d.classList.add("js");${isWork ? `
+        try { if (!sessionStorage.getItem("od-booted")) d.classList.add("show-boot"); } catch (e) {}` : ""}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />${p.kind === "work" ? `
+    <link rel="preload" href="${up}projects.json" as="fetch" crossorigin />` : ""}
+    <link rel="stylesheet" href="${up}styles.css" />
+    <link rel="stylesheet" href="${up}work/work.css" />
+    <script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": graph })}</script>
+  </head>
+  <body class="is-explorable work-page" data-page="${p.kind || "content"}">
+    <a class="skip-link" href="#main">Skip to content</a>${isWork ? `
+    <div class="boot" id="boot" aria-hidden="true">
+      <div class="loader">
+        <div class="loader-percent"><span id="bootPercent">0</span>%</div>
+        <div class="loader-bar" id="bootBar"></div>
+        <div class="loader-label">${esc(p.bootLabel || "LOADING ARCHIVE")}</div>
+      </div>
+    </div>` : ""}
+    <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span class="cursor-label">VIEW</span></div>
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+    <div class="page-transition" aria-hidden="true">
+      <span class="pt-bar pt-bar-1"></span><span class="pt-bar pt-bar-2"></span><span class="pt-bar pt-bar-3"></span>
+      <div class="pt-readout"><span class="pt-readout-prefix">&gt; </span><span class="pt-readout-text" id="ptReadoutText">TRANSMITTING</span><span class="pt-readout-cursor">_</span></div>
+      <div class="pt-grid"></div>
+    </div>
+
+    <header class="topbar work-topbar">
+      <a href="${up}" class="brand fx-target" aria-label="OpenDev home">
+        <img src="${up}logo.png" alt="OpenDev logo" width="36" height="36" />
+      </a>
+      <button class="nav-toggle fx-target" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="topNav">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav class="top-nav" id="topNav" aria-label="Main">
+        ${nav}
+        <a href="${ORG.instagram}?igsh=MTFzNWdjcGdoYXk1bw==" class="btn-clip btn-ghost nav-cta fx-target" target="_blank" rel="noopener noreferrer" aria-label="Open OpenDev Instagram">
+          <span class="btn-icon">+</span> CONNECT NOW
+        </a>
+      </nav>
+    </header>
+
+    <main id="main">
+${p.crumbs ? `      <div class="w-wrap c-crumbs-wrap">${crumbsHTML(p.crumbs, up)}</div>\n` : ""}${p.body}
+    </main>
+
+    <footer class="w-footer">
+      <div class="w-footer-top w-wrap">
+        <div class="w-footer-brand">
+          <a href="${up}" class="brand fx-target" aria-label="OpenDev home">
+            <img src="${up}logo.png" alt="OpenDev logo" width="36" height="36" loading="lazy" />
+          </a>
+          <p class="w-footer-entity">${esc(ORG.entity)}</p>
+          <a class="meta-email fx-target" href="mailto:${ORG.email}">${ORG.email}</a>
+        </div>
+        <div class="w-footer-cols">
+          ${FOOTER_COLS.map(([h, links]) => `<nav aria-label="${esc(h)}"><h2 class="w-footer-h">${esc(h)}</h2><ul>${links.map(([href, label]) => `<li><a class="fx-target" href="${up}${href}">${esc(label)}</a></li>`).join("")}</ul></nav>`).join("\n          ")}
+          <nav aria-label="Contact"><h2 class="w-footer-h">Contact</h2><ul>
+            <li><a class="fx-target" href="mailto:${ORG.email}">Email</a></li>
+            <li><a class="fx-target" href="${ORG.whatsapp}" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+            <li><a class="fx-target" href="${ORG.instagram}" target="_blank" rel="noopener noreferrer">Instagram</a></li>${Object.entries(ORG.profiles).filter(([, v]) => v).map(([k, v]) => `
+            <li><a class="fx-target" href="${v}" target="_blank" rel="noopener noreferrer">${k[0].toUpperCase() + k.slice(1)}</a></li>`).join("")}
+          </ul></nav>
+        </div>
+      </div>
+      <div class="bottombar">
+        <div class="meta-tag">EST. 2025 · ${esc(ORG.city.toUpperCase())} / INDIA</div>
+        <a href="${ORG.whatsapp}" class="chat-btn fx-target" target="_blank" rel="noopener noreferrer" aria-label="Chat with OpenDev on WhatsApp">CHAT WITH US <span class="chat-dot">●</span></a>
+      </div>
+    </footer>
+${isWork ? `
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>` : ""}
+    <script defer src="${up}work/work.js"></script>
+  </body>
+</html>
+`;
+}
+
+// Standard hero for content pages
+export function hero({ index, kicker, h1, lead, meta }) {
+  return `
+      <section class="c-hero w-wrap">
+        <div class="c-hero-top">
+          <div class="section-index" data-type>${esc(index)}</div>
+          ${meta ? `<div class="meta-tag">${esc(meta)}</div>` : ""}
+        </div>
+        ${kicker ? `<p class="kicker-line"><span class="kicker-dot"></span>${esc(kicker)}</p>` : ""}
+        <h1 class="c-title is-long"><span class="w-line"><span class="w-line-inner">${h1}</span></span></h1>
+        ${lead ? `<p class="c-client c-lead">${lead}</p>` : ""}
+      </section>`;
+}
+
+export function cta(up, heading = 'Got a <span class="title-accent">project?</span>') {
+  return `
+      <section class="w-cta w-wrap" aria-labelledby="ctaTitle">
+        <div class="section-index">CONTACT</div>
+        <h2 class="w-cta-title" id="ctaTitle">${heading}</h2>
+        <p class="terminal terminal-lg"><span class="terminal-prefix">&gt; </span><span data-type>START TRANSMISSION</span><span class="terminal-cursor">_</span></p>
+        <div class="w-cta-actions">
+          <a href="${ORG.whatsapp}" class="btn-clip btn-primary fx-target" target="_blank" rel="noopener noreferrer">CHAT ON WHATSAPP <span class="chat-dot">●</span></a>
+          <a href="mailto:${ORG.email}" class="btn-clip btn-outline fx-target"><span class="btn-icon">+</span> EMAIL US</a>
+          <a class="meta-email fx-target" href="${up}work/">See our work →</a>
+        </div>
+      </section>`;
+}

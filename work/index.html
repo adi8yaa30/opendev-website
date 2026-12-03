@@ -1,71 +1,49 @@
 <!doctype html>
-<html lang="en" class="is-explorable">
+<html lang="en-IN" class="is-explorable">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-    <title>Work — OpenDev | Web, App & AI Agency in India</title>
-    <meta
-      name="description"
-      content="Selected work from OpenDev: websites, 3D web experiences, SaaS dashboards and AI systems built from Guwahati, India, for brands that want to be remembered."
-    />
+    <title>Work &amp; Case Studies — OpenDev | Web, App &amp; AI Agency</title>
+    <meta name="description" content="Case studies from OpenDev, a Guwahati web &amp; AI agency: 9 websites, 3D experiences, SaaS and AI projects for brands across India." />
     <meta name="author" content="OpenDev" />
-    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="theme-color" content="#02060f" />
     <link rel="canonical" href="https://opendev.agency/work/" />
-
     <link rel="icon" type="image/png" href="../favicon.png?v=2" />
     <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2" />
-
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="OpenDev" />
-    <meta property="og:title" content="Work — OpenDev | Web, App & AI Agency in India" />
-    <meta
-      property="og:description"
-      content="Websites, 3D experiences & AI systems built from Guwahati for brands that want to be remembered."
-    />
+    <meta property="og:title" content="Work that Shipped — OpenDev case studies" />
+    <meta property="og:description" content="Case studies from OpenDev, a Guwahati web &amp; AI agency: 9 websites, 3D experiences, SaaS and AI projects for brands across India." />
     <meta property="og:url" content="https://opendev.agency/work/" />
-    <meta property="og:image" content="https://opendev.agency/assets/work/og-work.jpg" />
-    <meta property="og:image:alt" content="OpenDev — selected work" />
-    <meta property="og:locale" content="en_US" />
+    <meta property="og:image" content="https://opendev.agency/assets/og/work.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Work &amp; Case Studies — OpenDev | Web, App &amp; AI Agency" />
+    <meta property="og:locale" content="en_IN" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Work — OpenDev | Web, App & AI Agency in India" />
-    <meta
-      name="twitter:description"
-      content="Websites, 3D experiences & AI systems built from Guwahati for brands that want to be remembered."
-    />
-    <meta name="twitter:image" content="https://opendev.agency/assets/work/og-work.jpg" />
-
-    <!-- Relative paths need the trailing slash: /work → /work/ -->
+    <meta name="twitter:title" content="Work that Shipped — OpenDev case studies" />
+    <meta name="twitter:description" content="Case studies from OpenDev, a Guwahati web &amp; AI agency: 9 websites, 3D experiences, SaaS and AI projects for brands across India." />
+    <meta name="twitter:image" content="https://opendev.agency/assets/og/work.jpg" />
     <script>
-      if (/\/work$/.test(location.pathname)) location.replace(location.pathname + "/" + location.search + location.hash);
-    </script>
-
-    <!-- Boot loader runs once per session; set the flag before first paint so there's no flash -->
-    <script>
+      // Relative paths need the trailing slash: /about → /about/
+      if (!/\/$|\.html$/.test(location.pathname)) location.replace(location.pathname + "/" + location.search + location.hash);
       (function () {
         var d = document.documentElement;
         d.classList.add("js");
-        try {
-          if (!sessionStorage.getItem("od-booted")) d.classList.add("show-boot");
-        } catch (e) {}
+        try { if (!sessionStorage.getItem("od-booted")) d.classList.add("show-boot"); } catch (e) {}
       })();
     </script>
-
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
     <link rel="preload" href="../projects.json" as="fetch" crossorigin />
     <link rel="stylesheet" href="../styles.css" />
-    <link rel="stylesheet" href="work.css" />
+    <link rel="stylesheet" href="../work/work.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ItemList","@id":"https://opendev.agency/work/#list","name":"OpenDev case studies","numberOfItems":9,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://opendev.agency/work/kazi-network/","name":"Kazi Network"},{"@type":"ListItem","position":2,"url":"https://opendev.agency/work/shree-shyam-group/","name":"Shree Shyam Group"},{"@type":"ListItem","position":3,"url":"https://opendev.agency/work/peepal-consulting/","name":"Peepal Consulting"},{"@type":"ListItem","position":4,"url":"https://opendev.agency/work/curreca/","name":"Curreca Pharma"},{"@type":"ListItem","position":5,"url":"https://opendev.agency/work/elite-motors/","name":"Elite Motors"},{"@type":"ListItem","position":6,"url":"https://opendev.agency/work/homeshield/","name":"Home Shield"},{"@type":"ListItem","position":7,"url":"https://opendev.agency/work/koh-studio/","name":"KŌH Studio"},{"@type":"ListItem","position":8,"url":"https://opendev.agency/work/canopy-northeast/","name":"Canopy Northeast"},{"@type":"ListItem","position":9,"url":"https://opendev.agency/work/opendev-lead-agent/","name":"OpenDev Lead Agent"}]},{"@type":"CreativeWork","@id":"https://opendev.agency/work/kazi-network/#work","name":"Kazi Network","url":"https://opendev.agency/work/kazi-network/","description":"Sharper positioning and a bold site to say it out loud.","image":"https://opendev.agency/assets/work/kazi-network.webp","dateCreated":"2026","keywords":"WEB, BRANDING","about":"Creative collective · Guwahati","creator":{"@id":"https://opendev.agency/#organization"},"genre":"Brand positioning · Website","sameAs":"https://kazinetwork.in/"},{"@type":"CreativeWork","@id":"https://opendev.agency/work/shree-shyam-group/#work","name":"Shree Shyam Group","url":"https://opendev.agency/work/shree-shyam-group/","description":"A 3D solar showroom you walk into before you ever read a spec sheet.","image":"https://opendev.agency/assets/work/shree-shyam-group.webp","dateCreated":"2026","keywords":"WEB, 3D","about":"Solar street lighting & infrastructure","creator":{"@id":"https://opendev.agency/#organization"},"genre":"Website · 3D experience","sameAs":"https://ssgofficial.com/"},{"@type":"CreativeWork","@id":"https://opendev.agency/work/peepal-consulting/#work","name":"Peepal Consulting","url":"https://opendev.agency/work/peepal-consulting/","description":"A neon-editorial site the team can run and publish to themselves.","image":"https://opendev.agency/assets/work/peepal-consulting.webp","dateCreated":"2026","keywords":"WEB, CMS","about":"Executive search firm","creator":{"@id":"https://opendev.agency/#organization"},"genre":"Website · Custom theme · CMS","sameAs":"https://peepalconsulting.com/"},{"@type":"CreativeWork","@id":"https://opendev.agency/work/curreca/#work","name":"Curreca Pharma","url":"https://opendev.agency/work/curreca/","description":"A modern corporate website that communicates innovation, strengthens credibility and simplifies access to healthcare solutions.","image":"https://opendev.agency/assets/work/curreca.webp","dateCreated":"2026","keywords":"WEB","about":"Pharmaceuticals · Healthcare","creator":{"@id":"https://opendev.agency/#organization"},"genre":"Corporate website","sameAs":"https://curreca.com/"},{"@type":"CreativeWork","@id":"https://opendev.agency/work/elite-motors/#work","name":"Elite Motors","url":"https://opendev.agency/work/elite-motors/","description":"One studio behind the website, the social feed and the shoots.","image":"https://opendev.agency/assets/work/elite-motors.webp","dateCreated":"2026","keywords":"WEB, BRANDING","about":"Elite Group · Pre-owned luxury cars","creator":{"@id":"https://opendev.agency/#organization"},"genre":"Website · Social creatives · Shoots","sameAs":"https://elitemotors.co.in/"},{"@type":"CreativeWork","@id":"https://opendev.agency/work/homeshield/#work","name":"Home Shield","url":"https://opendev.agency/work/homeshield/","description":"A product site that sells durability with numbers, not adjectives.","image":"https://opendev.agency/assets/work/homeshield.webp","dateCreated":"2026","keywords":"WEB","about":"uPVC windows & doors · Guwahati","creator":{"@id":"https://opendev.agency/#organization"},"genre":"Website","sameAs":"https://homeshieldofficial.in/"},{"@type":"CreativeWork","@id":"https://opendev.agency/work/koh-studio/#work","name":"KŌH Studio","url":"https://opendev.agency/work/koh-studio/","description":"A self-initiated GSAP site built to make slow fashion feel cinematic.","image":"https://opendev.agency/assets/work/koh-studio.webp","dateCreated":"2025","keywords":"WEB, MOTION","about":"Slow-fashion label · Assam","creator":{"@id":"https://opendev.agency/#organization"},"genre":"Self-initiated · Motion site","sameAs":"https://adi8yaa30.github.io/KOH-STUDIO/"},{"@type":"CreativeWork","@id":"https://opendev.agency/work/canopy-northeast/#work","name":"Canopy Northeast","url":"https://opendev.agency/work/canopy-northeast/","description":"An animated landing page redesign built to move bookings.","image":"https://opendev.agency/assets/work/canopy-northeast.webp","dateCreated":"2026","keywords":"WEB","about":"Car, bike & scooter rentals","creator":{"@id":"https://opendev.agency/#organization"},"genre":"Landing page redesign","sameAs":"https://adi8yaa30.github.io/canopy-northeast/"},{"@type":"CreativeWork","@id":"https://opendev.agency/work/opendev-lead-agent/#work","name":"OpenDev Lead Agent","url":"https://opendev.agency/work/opendev-lead-agent/","description":"An AI agent that scores leads against our ICP and runs email and Instagram outreach.","image":"https://opendev.agency/assets/work/opendev-lead-agent.svg","dateCreated":"2026","keywords":"AI","about":"In-house · AI system","creator":{"@id":"https://opendev.agency/#organization"},"genre":"AI agent · Automation"},{"@type":"BreadcrumbList","@id":"https://opendev.agency/work/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://opendev.agency/"},{"@type":"ListItem","position":2,"name":"Work","item":"https://opendev.agency/work/"}]},{"@type":"CollectionPage","@id":"https://opendev.agency/work/#webpage","url":"https://opendev.agency/work/","name":"Work & Case Studies — OpenDev | Web, App & AI Agency","description":"Case studies from OpenDev, a Guwahati web & AI agency: 9 websites, 3D experiences, SaaS and AI projects for brands across India.","isPartOf":{"@id":"https://opendev.agency/#website"},"about":{"@id":"https://opendev.agency/#organization"},"inLanguage":"en","dateModified":"2026-12-04","breadcrumb":{"@id":"https://opendev.agency/work/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://opendev.agency/assets/og/work.jpg"}},{"@type":"Organization","@id":"https://opendev.agency/#organization","name":"OpenDev","url":"https://opendev.agency/"}]}</script>
   </head>
   <body class="is-explorable work-page" data-page="work">
     <a class="skip-link" href="#main">Skip to content</a>
-
-    <!-- Boot loader: same pip bar + % counter as the homepage, no ENTER gate -->
     <div class="boot" id="boot" aria-hidden="true">
       <div class="loader">
         <div class="loader-percent"><span id="bootPercent">0</span>%</div>
@@ -73,67 +51,50 @@
         <div class="loader-label">LOADING ARCHIVE</div>
       </div>
     </div>
-
     <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span class="cursor-label">VIEW</span></div>
     <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
-
     <div class="page-transition" aria-hidden="true">
-      <span class="pt-bar pt-bar-1"></span>
-      <span class="pt-bar pt-bar-2"></span>
-      <span class="pt-bar pt-bar-3"></span>
-      <div class="pt-readout">
-        <span class="pt-readout-prefix">&gt; </span>
-        <span class="pt-readout-text" id="ptReadoutText">TRANSMITTING</span>
-        <span class="pt-readout-cursor">_</span>
-      </div>
+      <span class="pt-bar pt-bar-1"></span><span class="pt-bar pt-bar-2"></span><span class="pt-bar pt-bar-3"></span>
+      <div class="pt-readout"><span class="pt-readout-prefix">&gt; </span><span class="pt-readout-text" id="ptReadoutText">TRANSMITTING</span><span class="pt-readout-cursor">_</span></div>
       <div class="pt-grid"></div>
     </div>
 
     <header class="topbar work-topbar">
       <a href="../" class="brand fx-target" aria-label="OpenDev home">
-        <img src="../logo.png" alt="OpenDev" width="36" height="36" />
+        <img src="../logo.png" alt="OpenDev logo" width="36" height="36" />
       </a>
-      <button
-        class="nav-toggle fx-target"
-        id="navToggle"
-        aria-label="Open menu"
-        aria-expanded="false"
-        aria-controls="topNav"
-      >
+      <button class="nav-toggle fx-target" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="topNav">
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
       </button>
       <nav class="top-nav" id="topNav" aria-label="Main">
         <a href="../" class="nav-link fx-target"><span class="nav-dot"></span>HOME</a>
-        <a href="../#about" class="nav-link fx-target"><span class="nav-dot"></span>ABOUT US</a>
-        <a href="./" class="nav-link fx-target active" aria-current="page"><span class="nav-dot"></span>WORK</a>
-        <a
-          href="https://www.instagram.com/opendev.co?igsh=MTFzNWdjcGdoYXk1bw=="
-          class="btn-clip btn-ghost nav-cta fx-target"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Open OpenDev Instagram"
-        >
+        <a href="../about/" class="nav-link fx-target"><span class="nav-dot"></span>ABOUT</a>
+        <a href="../services/" class="nav-link fx-target"><span class="nav-dot"></span>SERVICES</a>
+        <a href="../work/" class="nav-link fx-target active" aria-current="page"><span class="nav-dot"></span>WORK</a>
+        <a href="https://www.instagram.com/opendev.co?igsh=MTFzNWdjcGdoYXk1bw==" class="btn-clip btn-ghost nav-cta fx-target" target="_blank" rel="noopener noreferrer" aria-label="Open OpenDev Instagram">
           <span class="btn-icon">+</span> CONNECT NOW
         </a>
       </nav>
     </header>
 
     <main id="main">
+      <div class="w-wrap c-crumbs-wrap"><nav class="c-crumbs" aria-label="Breadcrumb"><ol><li><a class="fx-target" href="../">Home</a></li><li aria-current="page">Work</li></ol></nav></div>
+
       <!-- HERO -->
       <section class="w-hero w-wrap" aria-labelledby="workTitle">
         <div class="w-hero-top">
           <div class="section-index" data-type>02 / WORK</div>
-          <div class="meta-tag">8+ PROJECTS · 2025—2026 / INDIA</div>
+          <div class="meta-tag">9+ PROJECTS · 2025—2026 / INDIA</div>
         </div>
         <h1 class="w-hero-title" id="workTitle">
           <span class="w-line"><span class="w-line-inner">Work that</span></span>
           <span class="w-line"><span class="w-line-inner title-accent">Shipped</span></span>
+          <span class="sr-only"> — web, app and AI projects by OpenDev</span>
         </h1>
         <div class="w-hero-foot">
           <p class="w-hero-sub">
-            Websites, 3D experiences &amp; AI systems built from Guwahati for brands that want to be
-            remembered.
+            Websites, 3D experiences &amp; AI systems built from Guwahati for brands that want to be remembered.
           </p>
           <p class="terminal" aria-label="Loading archive">
             <span class="terminal-prefix">&gt; </span><span data-type>LOADING ARCHIVE</span><span class="terminal-cursor">_</span>
@@ -141,22 +102,218 @@
         </div>
       </section>
 
-      <!-- FILTERS -->
-      <section class="w-filters-wrap w-wrap" aria-label="Filter projects">
-        <div class="w-filters" role="group" aria-label="Filter by category" id="filters"></div>
-        <p class="w-count" id="workCount" aria-live="polite"></p>
+      <section class="w-wrap c-intro">
+        <p class="c-answer">OpenDev's portfolio covers 9 live and in-progress projects across healthcare, recruitment, automotive, solar infrastructure, building materials, fashion, travel and creative media: corporate websites, immersive 3D and motion sites, product launch pages and an in-house AI sales agent. Each one links to a case study with the brief, approach, build and outcome.</p>
       </section>
 
-      <!-- FEATURED + GRID (rendered from /projects.json) -->
-      <section class="w-wrap" aria-label="Featured project" id="featured"></section>
+      <!-- FILTERS -->
+      <section class="w-filters-wrap w-wrap" aria-label="Filter projects">
+        <div class="w-filters" role="group" aria-label="Filter by category" id="filters"><button type="button" class="chip fx-target" data-filter="all" aria-pressed="true">ALL</button><button type="button" class="chip fx-target" data-filter="web" aria-pressed="false">WEB</button><button type="button" class="chip fx-target" data-filter="3d" aria-pressed="false">3D &amp; MOTION</button><button type="button" class="chip fx-target" data-filter="ai" aria-pressed="false">AI</button><button type="button" class="chip fx-target" data-filter="branding" aria-pressed="false">BRANDING</button></div>
+        <p class="w-count" id="workCount" aria-live="polite">SHOWING 09 / 09</p>
+      </section>
+
+      <!-- FEATURED + GRID (pre-rendered from projects.json) -->
+      <section class="w-wrap" aria-label="Featured project" id="featured">
+    <div class="reveal" data-card data-filters="web branding">
+      <a class="w-featured fx-target" href="../work/kazi-network/" data-cursor="view" data-readout="OPENING CASE FILE">
+        <div class="media" data-placeholder="ASSET PENDING · /assets/work/kazi-network.webp">
+          <div class="media-inner">
+            
+    <img src="../assets/work/kazi-network.webp" alt="Kazi Network homepage: full-bleed film still of a dancer in traditional Assamese dress" width="1600" height="1000"
+      fetchpriority="high" decoding="async"
+      sizes="100vw" />
+            <video muted loop playsinline preload="none" data-src="../assets/work/kazi-network.mp4" aria-hidden="true"></video>
+          </div>
+          <div class="w-featured-kicker">
+            <span class="status status-live">FEATURED CASE</span>
+            <span class="status status-live">LIVE</span>
+          </div>
+          <span class="card-cta" aria-hidden="true">VIEW CASE <span>→</span></span>
+        </div>
+        <div class="w-featured-info">
+          <span class="card-index">01</span>
+          <div>
+            <h2 class="w-featured-name">Kazi Network</h2>
+            <p class="card-client">Creative collective · Guwahati · 2026</p>
+          </div>
+          <div>
+            <p class="card-outcome">Sharper positioning and a bold site to say it out loud.</p>
+            <div class="card-tags"><span class="chip">WEB</span><span class="chip">BRANDING</span></div>
+          </div>
+        </div>
+      </a>
+    </div></section>
       <section class="w-wrap" aria-label="Projects">
-        <ol class="w-grid" id="grid"></ol>
-        <noscript>
-          <p class="w-noscript">
-            This archive needs JavaScript to load. Email
-            <a href="mailto:contact@opendev.agency">contact@opendev.agency</a> for our portfolio.
-          </p>
-        </noscript>
+        <ol class="w-grid" id="grid" data-prerendered="1">
+    <li class="card reveal span-7" data-card data-filters="web 3d">
+      <a class="card-link fx-target" href="../work/shree-shyam-group/" data-cursor="view" data-readout="OPENING CASE FILE">
+        <div class="media" data-placeholder="ASSET PENDING · /assets/work/shree-shyam-group.webp">
+          
+    <img src="../assets/work/shree-shyam-group.webp" alt="Shree Shyam Group website: a 3D solar showroom lit at dusk with an Enter SSG button" width="1600" height="1000"
+      loading="lazy" decoding="async"
+      sizes="(max-width: 760px) 100vw, 60vw" />
+          <video muted loop playsinline preload="none" data-src="../assets/work/shree-shyam-group.mp4" aria-hidden="true"></video>
+          <span class="card-status"><span class="status status-live">LIVE</span></span>
+          <span class="card-cta" aria-hidden="true">VIEW CASE <span>→</span></span>
+        </div>
+        <div class="card-head">
+          <span class="card-index">02</span>
+          <h3 class="card-name">Shree Shyam Group</h3>
+          <span class="card-year">2026</span>
+        </div>
+        <p class="card-client">Solar street lighting &amp; infrastructure</p>
+        <p class="card-outcome">A 3D solar showroom you walk into before you ever read a spec sheet.</p>
+        <div class="card-tags"><span class="chip">WEB</span><span class="chip">3D</span></div>
+      </a>
+    </li>
+    <li class="card reveal span-5 is-offset" data-card data-filters="web">
+      <a class="card-link fx-target" href="../work/peepal-consulting/" data-cursor="view" data-readout="OPENING CASE FILE">
+        <div class="media" data-placeholder="ASSET PENDING · /assets/work/peepal-consulting.webp">
+          
+    <img src="../assets/work/peepal-consulting.webp" alt="Peepal Consulting homepage: serif headline &#39;Build the human capability behind your next breakthrough&#39; beside an enquiry form" width="1600" height="1000"
+      loading="lazy" decoding="async"
+      sizes="(max-width: 760px) 100vw, 60vw" />
+          <video muted loop playsinline preload="none" data-src="../assets/work/peepal-consulting.mp4" aria-hidden="true"></video>
+          <span class="card-status"><span class="status status-live">LIVE</span></span>
+          <span class="card-cta" aria-hidden="true">VIEW CASE <span>→</span></span>
+        </div>
+        <div class="card-head">
+          <span class="card-index">03</span>
+          <h3 class="card-name">Peepal Consulting</h3>
+          <span class="card-year">2026</span>
+        </div>
+        <p class="card-client">Executive search firm</p>
+        <p class="card-outcome">A neon-editorial site the team can run and publish to themselves.</p>
+        <div class="card-tags"><span class="chip">WEB</span><span class="chip">CMS</span></div>
+      </a>
+    </li>
+    <li class="card reveal span-4" data-card data-filters="web">
+      <a class="card-link fx-target" href="../work/curreca/" data-cursor="view" data-readout="OPENING CASE FILE">
+        <div class="media" data-placeholder="ASSET PENDING · /assets/work/curreca.webp">
+          
+    <img src="../assets/work/curreca.webp" alt="Curreca Pharma homepage: &#39;Innovation for a Healthier Tomorrow&#39; over a laboratory scene, with Explore Products and Contact Us buttons" width="1600" height="1000"
+      loading="lazy" decoding="async"
+      sizes="(max-width: 760px) 100vw, 60vw" />
+          <video muted loop playsinline preload="none" data-src="../assets/work/curreca.mp4" aria-hidden="true"></video>
+          <span class="card-status"><span class="status status-live">LIVE</span></span>
+          <span class="card-cta" aria-hidden="true">VIEW CASE <span>→</span></span>
+        </div>
+        <div class="card-head">
+          <span class="card-index">04</span>
+          <h3 class="card-name">Curreca Pharma</h3>
+          <span class="card-year">2026</span>
+        </div>
+        <p class="card-client">Pharmaceuticals · Healthcare</p>
+        <p class="card-outcome">A modern corporate website that communicates innovation, strengthens credibility and simplifies access to healthcare solutions.</p>
+        <div class="card-tags"><span class="chip">WEB</span></div>
+      </a>
+    </li>
+    <li class="card reveal span-4 is-offset" data-card data-filters="web branding">
+      <a class="card-link fx-target" href="../work/elite-motors/" data-cursor="view" data-readout="OPENING CASE FILE">
+        <div class="media" data-placeholder="ASSET PENDING · /assets/work/elite-motors.webp">
+          
+    <img src="../assets/work/elite-motors.webp" alt="Elite Motors website: a white sports car headlight glowing on black beside the line &#39;We are the best when it comes to luxury pre-owned cars&#39;" width="1600" height="1000"
+      loading="lazy" decoding="async"
+      sizes="(max-width: 760px) 100vw, 60vw" />
+          <video muted loop playsinline preload="none" data-src="../assets/work/elite-motors.mp4" aria-hidden="true"></video>
+          <span class="card-status"><span class="status status-live">LIVE</span></span>
+          <span class="card-cta" aria-hidden="true">VIEW CASE <span>→</span></span>
+        </div>
+        <div class="card-head">
+          <span class="card-index">05</span>
+          <h3 class="card-name">Elite Motors</h3>
+          <span class="card-year">2026</span>
+        </div>
+        <p class="card-client">Elite Group · Pre-owned luxury cars</p>
+        <p class="card-outcome">One studio behind the website, the social feed and the shoots.</p>
+        <div class="card-tags"><span class="chip">WEB</span><span class="chip">BRANDING</span></div>
+      </a>
+    </li>
+    <li class="card reveal span-4" data-card data-filters="web">
+      <a class="card-link fx-target" href="../work/homeshield/" data-cursor="view" data-readout="OPENING CASE FILE">
+        <div class="media" data-placeholder="ASSET PENDING · /assets/work/homeshield.webp">
+          
+    <img src="../assets/work/homeshield.webp" alt="Home Shield homepage: sliding uPVC doors onto a garden under the headline &#39;Windows and doors built for a harder world&#39;" width="1600" height="1000"
+      loading="lazy" decoding="async"
+      sizes="(max-width: 760px) 100vw, 60vw" />
+          <video muted loop playsinline preload="none" data-src="../assets/work/homeshield.mp4" aria-hidden="true"></video>
+          <span class="card-status"><span class="status status-live">LIVE</span></span>
+          <span class="card-cta" aria-hidden="true">VIEW CASE <span>→</span></span>
+        </div>
+        <div class="card-head">
+          <span class="card-index">06</span>
+          <h3 class="card-name">Home Shield</h3>
+          <span class="card-year">2026</span>
+        </div>
+        <p class="card-client">uPVC windows &amp; doors · Guwahati</p>
+        <p class="card-outcome">A product site that sells durability with numbers, not adjectives.</p>
+        <div class="card-tags"><span class="chip">WEB</span></div>
+      </a>
+    </li>
+    <li class="card reveal span-5 is-offset" data-card data-filters="web 3d">
+      <a class="card-link fx-target" href="../work/koh-studio/" data-cursor="view" data-readout="OPENING CASE FILE">
+        <div class="media" data-placeholder="ASSET PENDING · /assets/work/koh-studio.webp">
+          
+    <img src="../assets/work/koh-studio.webp" alt="KŌH Studio homepage: models in handmade pieces over an oversized KŌH Studio wordmark" width="1600" height="1000"
+      loading="lazy" decoding="async"
+      sizes="(max-width: 760px) 100vw, 60vw" />
+          <video muted loop playsinline preload="none" data-src="../assets/work/koh-studio.mp4" aria-hidden="true"></video>
+          <span class="card-status"><span class="status status-live">LIVE</span></span>
+          <span class="card-cta" aria-hidden="true">VIEW CASE <span>→</span></span>
+        </div>
+        <div class="card-head">
+          <span class="card-index">07</span>
+          <h3 class="card-name">KŌH Studio</h3>
+          <span class="card-year">2025</span>
+        </div>
+        <p class="card-client">Slow-fashion label · Assam</p>
+        <p class="card-outcome">A self-initiated GSAP site built to make slow fashion feel cinematic.</p>
+        <div class="card-tags"><span class="chip">WEB</span><span class="chip">MOTION</span></div>
+      </a>
+    </li>
+    <li class="card reveal span-7" data-card data-filters="web">
+      <a class="card-link fx-target" href="../work/canopy-northeast/" data-cursor="view" data-readout="OPENING CASE FILE">
+        <div class="media" data-placeholder="ASSET PENDING · /assets/work/canopy-northeast.webp">
+          
+    <img src="../assets/work/canopy-northeast.webp" alt="Canopy Northeast landing page: an SUV over green Northeast hills with the headline &#39;Drive Beyond Ordinary&#39;" width="1600" height="1000"
+      loading="lazy" decoding="async"
+      sizes="(max-width: 760px) 100vw, 60vw" />
+          <video muted loop playsinline preload="none" data-src="../assets/work/canopy-northeast.mp4" aria-hidden="true"></video>
+          <span class="card-status"><span class="status status-progress">IN PROGRESS</span></span>
+          <span class="card-cta" aria-hidden="true">VIEW CASE <span>→</span></span>
+        </div>
+        <div class="card-head">
+          <span class="card-index">08</span>
+          <h3 class="card-name">Canopy Northeast</h3>
+          <span class="card-year">2026</span>
+        </div>
+        <p class="card-client">Car, bike &amp; scooter rentals</p>
+        <p class="card-outcome">An animated landing page redesign built to move bookings.</p>
+        <div class="card-tags"><span class="chip">WEB</span></div>
+      </a>
+    </li>
+    <li class="card reveal span-7" data-card data-filters="ai">
+      <a class="card-link fx-target" href="../work/opendev-lead-agent/" data-cursor="view" data-readout="OPENING CASE FILE">
+        <div class="media" data-placeholder="ASSET PENDING · /assets/work/opendev-lead-agent.svg">
+          
+    <img src="../assets/work/opendev-lead-agent.svg" alt="Illustration of the OpenDev Lead Agent: incoming leads flow into an ICP scoring node, then out to email and Instagram outreach" width="1600" height="1000"
+      loading="lazy" decoding="async"
+      sizes="(max-width: 760px) 100vw, 60vw" />
+          
+          
+          <span class="card-cta" aria-hidden="true">VIEW CASE <span>→</span></span>
+        </div>
+        <div class="card-head">
+          <span class="card-index">09</span>
+          <h3 class="card-name">OpenDev Lead Agent</h3>
+          <span class="card-year">2026</span>
+        </div>
+        <p class="card-client">In-house · AI system</p>
+        <p class="card-outcome">An AI agent that scores leads against our ICP and runs email and Instagram outreach.</p>
+        <div class="card-tags"><span class="chip">AI</span></div>
+      </a>
+    </li>
+        </ol>
       </section>
 
       <!-- CAPABILITIES MARQUEE -->
@@ -178,11 +335,11 @@
 
       <!-- NUMBERS -->
       <section class="w-numbers w-wrap" aria-labelledby="numbersLabel">
-        <div class="section-index" id="numbersLabel" data-type>03 / BY THE NUMBERS</div>
+        <h2 class="section-index" id="numbersLabel" data-type>03 / BY THE NUMBERS</h2>
         <dl class="w-stats">
           <div class="w-stat reveal">
             <dt>Projects shipped</dt>
-            <dd><span data-count="8">8</span><span class="w-stat-suffix">+</span></dd>
+            <dd><span data-count="9">9</span><span class="w-stat-suffix">+</span></dd>
           </div>
           <div class="w-stat reveal">
             <dt>Co-founders</dt>
@@ -207,58 +364,43 @@
           <span class="terminal-prefix">&gt; </span><span data-type>START TRANSMISSION</span><span class="terminal-cursor">_</span>
         </p>
         <div class="w-cta-actions">
-          <a
-            href="https://wa.me/919101443253"
-            class="btn-clip btn-primary fx-target"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Chat with OpenDev on WhatsApp"
-          >
-            CHAT WITH US <span class="chat-dot">●</span>
-          </a>
-          <a
-            href="https://www.instagram.com/opendev.co?igsh=MTFzNWdjcGdoYXk1bw=="
-            class="btn-clip btn-outline fx-target"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Open OpenDev Instagram"
-          >
-            <span class="btn-icon">+</span> INSTAGRAM
-          </a>
-          <a class="meta-email fx-target" href="mailto:contact@opendev.agency">contact@opendev.agency</a>
+          <a href="https://wa.me/919101443253" class="btn-clip btn-primary fx-target" target="_blank" rel="noopener noreferrer" aria-label="Chat with OpenDev on WhatsApp">CHAT WITH US <span class="chat-dot">●</span></a>
+          <a href="https://www.instagram.com/opendev.co?igsh=MTFzNWdjcGdoYXk1bw==" class="btn-clip btn-outline fx-target" target="_blank" rel="noopener noreferrer" aria-label="Open OpenDev Instagram"><span class="btn-icon">+</span> INSTAGRAM</a>
+          <a class="meta-email fx-target" href="../services/">Explore our services →</a>
         </div>
       </section>
     </main>
 
     <footer class="w-footer">
       <div class="w-footer-top w-wrap">
-        <a href="../" class="brand fx-target" aria-label="OpenDev home">
-          <img src="../logo.png" alt="OpenDev" width="36" height="36" loading="lazy" />
-        </a>
-        <nav class="w-footer-nav" aria-label="Footer">
-          <a href="../" class="nav-link fx-target"><span class="nav-dot"></span>HOME</a>
-          <a href="../#about" class="nav-link fx-target"><span class="nav-dot"></span>ABOUT US</a>
-          <a href="./" class="nav-link fx-target active"><span class="nav-dot"></span>WORK</a>
-        </nav>
-        <a class="meta-email fx-target" href="mailto:contact@opendev.agency">contact@opendev.agency</a>
+        <div class="w-footer-brand">
+          <a href="../" class="brand fx-target" aria-label="OpenDev home">
+            <img src="../logo.png" alt="OpenDev logo" width="36" height="36" loading="lazy" />
+          </a>
+          <p class="w-footer-entity">OpenDev is a web, app and AI development agency based in Guwahati, Assam, India, building websites, SaaS products, mobile apps and AI automations for startups and businesses in India and worldwide.</p>
+          <a class="meta-email fx-target" href="mailto:contact@opendev.agency">contact@opendev.agency</a>
+        </div>
+        <div class="w-footer-cols">
+          <nav aria-label="Services"><h2 class="w-footer-h">Services</h2><ul><li><a class="fx-target" href="../services/web-development/">Website development</a></li><li><a class="fx-target" href="../services/ui-ux-design/">UI/UX design</a></li><li><a class="fx-target" href="../services/saas-development/">SaaS development</a></li><li><a class="fx-target" href="../services/ai-automation/">AI automation &amp; agents</a></li><li><a class="fx-target" href="../services/">All services</a></li></ul></nav>
+          <nav aria-label="Studio"><h2 class="w-footer-h">Studio</h2><ul><li><a class="fx-target" href="../about/">About OpenDev</a></li><li><a class="fx-target" href="../work/">Work &amp; case studies</a></li><li><a class="fx-target" href="../faq/">FAQ</a></li><li><a class="fx-target" href="../resources/">Guides &amp; resources</a></li></ul></nav>
+          <nav aria-label="Where we work"><h2 class="w-footer-h">Where we work</h2><ul><li><a class="fx-target" href="../web-development-agency-guwahati/">Web development agency in Guwahati</a></li><li><a class="fx-target" href="../web-development-agency-india/">Web development agency in India</a></li><li><a class="fx-target" href="../international-clients/">For US, UK &amp; Australian clients</a></li></ul></nav>
+          <nav aria-label="Contact"><h2 class="w-footer-h">Contact</h2><ul>
+            <li><a class="fx-target" href="mailto:contact@opendev.agency">Email</a></li>
+            <li><a class="fx-target" href="https://wa.me/919101443253" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+            <li><a class="fx-target" href="https://www.instagram.com/opendev.co" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a class="fx-target" href="https://github.com/adi8yaa30" target="_blank" rel="noopener noreferrer">Github</a></li>
+          </ul></nav>
+        </div>
       </div>
       <div class="bottombar">
-        <div class="meta-tag">EST · 2025 / INDIA</div>
-        <a
-          href="https://wa.me/919101443253"
-          class="chat-btn fx-target"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Chat with OpenDev on WhatsApp"
-        >
-          CHAT WITH US <span class="chat-dot">●</span>
-        </a>
+        <div class="meta-tag">EST. 2025 · GUWAHATI / INDIA</div>
+        <a href="https://wa.me/919101443253" class="chat-btn fx-target" target="_blank" rel="noopener noreferrer" aria-label="Chat with OpenDev on WhatsApp">CHAT WITH US <span class="chat-dot">●</span></a>
       </div>
     </footer>
 
     <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
-    <script defer src="work.js"></script>
+    <script defer src="../work/work.js"></script>
   </body>
 </html>

@@ -158,6 +158,45 @@
       }
     },
     {
+      "slug": "curreca",
+      "name": "Curreca Pharma",
+      "client": "Pharmaceuticals · Healthcare",
+      "year": "2026",
+      "yearConfirmed": false,
+      "role": "Corporate website",
+      "tags": [
+        "WEB"
+      ],
+      "status": "LIVE",
+      "featured": false,
+      "link": "https://curreca.com/",
+      "outcome": "A modern corporate website that communicates innovation, strengthens credibility and simplifies access to healthcare solutions.",
+      "image": "/assets/work/curreca.webp",
+      "video": "/assets/work/curreca.mp4",
+      "alt": "Curreca Pharma homepage: 'Innovation for a Healthier Tomorrow' over a laboratory scene, with Explore Products and Contact Us buttons",
+      "stack": [],
+      "gallery": [
+        {
+          "src": "/assets/work/curreca-01.webp",
+          "alt": "Curreca 'Who We Are' and 'Therapeutic Excellence' sections with therapeutic-area cards"
+        },
+        {
+          "src": "/assets/work/curreca-02.webp",
+          "alt": "Curreca Curroveda Ayurvedic range launch section with product cards"
+        },
+        {
+          "src": "/assets/work/curreca-03.webp",
+          "alt": "Curreca 'Uncompromising Quality' section listing WHO-GMP, ISO and FSSAI certifications"
+        }
+      ],
+      "case": {
+        "brief": "Curreca Pharma is a fast-growing pharmaceutical company in India making WHO-GMP certified formulations. It needed a corporate website that healthcare professionals, distributors and future employees could trust at first glance, and that made a broad product range easy to explore.",
+        "approach": "Lead with credibility, then make the catalogue easy to browse. The homepage states who Curreca is and what it stands for, then routes visitors by need: products by therapeutic area, quality and certifications, manufacturing and research, careers. The new Curroveda Ayurvedic range gets its own launch page so it doesn't get lost in the main catalogue.",
+        "build": "A product catalogue organised across 7 therapeutic areas; quality and certification pages covering WHO-GMP, ISO and FSSAI; a manufacturing and research showcase; a careers section; and a dedicated launch page for Curroveda, the company's Ayurvedic range.",
+        "outcome": "Curreca now has a corporate site that reads as credible to healthcare professionals and makes its full range, and its new Ayurvedic line, easy to find."
+      }
+    },
+    {
       "slug": "elite-motors",
       "name": "Elite Motors",
       "client": "Elite Group · Pre-owned luxury cars",
