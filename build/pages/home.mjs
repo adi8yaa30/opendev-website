@@ -1,7 +1,7 @@
 // Homepage: answer-ready sections + JSON-LD, injected into the hand-written index.html between
 // <!-- build:home --> … <!-- /build:home --> and <!-- build:jsonld --> … <!-- /build:jsonld -->.
-import { SITE, ORG, FOUNDERS, SERVICES, INDUSTRIES } from "../site.mjs";
-import { esc, pad, orgNode, personNode, serviceNode, faqNode, ORG_ID, WEBSITE_ID } from "../lib.mjs";
+import { SITE, ORG, SERVICES, INDUSTRIES } from "../site.mjs";
+import { esc, pad, orgNode, serviceNode, faqNode, ORG_ID, WEBSITE_ID } from "../lib.mjs";
 import { FAQ } from "./faqs.mjs";
 import { projects } from "./work.mjs";
 
@@ -52,7 +52,7 @@ export function homeSections() {
             <dl class="h-stats h-reveal">
               <div><dt>Founded</dt><dd>${esc(ORG.foundedLabel)}</dd></div>
               <div><dt>Projects delivered</dt><dd>${esc(ORG.projectsDelivered)}</dd></div>
-              <div><dt>Co-founders</dt><dd>${ORG.cofounders}</dd></div>
+              <div><dt>Industries served</dt><dd>${INDUSTRIES.length}</dd></div>
               <div><dt>Based in</dt><dd>${esc(ORG.city)}, ${esc(ORG.region)}</dd></div>
               <div><dt>Serving</dt><dd>India &amp; worldwide</dd></div>
             </dl>
@@ -156,7 +156,6 @@ export function homeJsonLd() {
       about: { "@id": ORG_ID },
       inLanguage: "en",
     },
-    ...FOUNDERS.filter((f) => f.name).map(personNode),
     ...SERVICES.map((s) => serviceNode(s)),
     faqNode(homeFaqs(), SITE + "/"),
   ];

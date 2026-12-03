@@ -1,5 +1,5 @@
 // Shared HTML shell, components and JSON-LD helpers for the static build.
-import { SITE, ORG, FOUNDERS, SERVICES, PRICES, BUILD_DATE } from "./site.mjs";
+import { SITE, ORG, SERVICES, PRICES, BUILD_DATE } from "./site.mjs";
 
 export const esc = (s = "") =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -31,13 +31,11 @@ export const price = (slug, cur = "inr") => {
 // ---------- Schema ----------
 export const ORG_ID = SITE + "/#organization";
 export const WEBSITE_ID = SITE + "/#website";
-export const personId = (f) => `${SITE}/about/#${f.id}`;
 
 export const sameAs = () =>
   [ORG.instagram, ...Object.values(ORG.profiles)].filter(Boolean);
 
 export function orgNode() {
-  const founders = FOUNDERS.filter((f) => f.name).map((f) => ({ "@id": personId(f) }));
   const address = { "@type": "PostalAddress", addressLocality: ORG.city, addressRegion: ORG.region, addressCountry: ORG.countryCode };
   if (ORG.streetAddress) address.streetAddress = ORG.streetAddress;
   if (ORG.postalCode) address.postalCode = ORG.postalCode;
@@ -54,8 +52,6 @@ export function orgNode() {
     telephone: ORG.phone,
     foundingDate: ORG.founded,
     foundingLocation: { "@type": "Place", name: `${ORG.city}, ${ORG.region}, ${ORG.country}` },
-    founder: founders,
-    numberOfEmployees: { "@type": "QuantitativeValue", minValue: ORG.cofounders },
     address,
     areaServed: [{ "@type": "Country", name: "India" }, { "@type": "Place", name: "Worldwide" }],
     knowsAbout: ["Website development", "UI/UX design", "SaaS development", "AI automation", "AI agents", "Mobile app development", "Custom software development", "Web animation", "Technical SEO"],
@@ -85,19 +81,6 @@ export function serviceNode(s, description) {
   };
 }
 
-export function personNode(f) {
-  const n = {
-    "@type": "Person",
-    "@id": personId(f),
-    name: f.name,
-    jobTitle: f.role,
-    worksFor: { "@id": ORG_ID },
-    homeLocation: { "@type": "Place", name: `${ORG.city}, ${ORG.region}, ${ORG.country}` },
-    url: `${SITE}/about/`,
-  };
-  if (f.linkedin) n.sameAs = [f.linkedin];
-  return n;
-}
 
 export function faqNode(faqs, url) {
   return {

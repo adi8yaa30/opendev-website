@@ -33,9 +33,9 @@ Startups launching their first product, growing businesses that have outgrown a 
 
 Founded : December 2025
 
-Projects delivered : 9+
+Projects delivered : 10+
 
-Co-founders : 2
+Industries served : 8
 
 Based in : Guwahati, Assam
 
@@ -461,28 +461,14 @@ URL: https://opendev.agency/about/
 The studio
 # Beyond development
 
-A two-founder studio in Guwahati building digital products for businesses in India and worldwide.
+A studio in Guwahati building digital products for businesses in India and worldwide.
 
-OpenDev is a web, app and AI development agency founded in December 2025 in Guwahati, Assam, India, by 2 co-founders. We design and build websites, SaaS products, mobile apps and AI automations for startups and businesses in India and worldwide, and have delivered 9+ projects so far.
+OpenDev is a web, app and AI development agency founded in December 2025 in Guwahati, Assam, India. We design and build websites, SaaS products, mobile apps and AI automations for startups and businesses in India and worldwide, and have delivered 10+ projects so far.
 ## Why OpenDev exists
 
 We don't chase trends or build websites for the sake of having one. We create digital products that solve problems, simplify operations and help businesses grow. Every project is designed with clarity, performance and long-term scalability in mind.
 
 We see the web as more than a platform: it's an evolving digital environment. Our process merges strategy, creativity and engineering to turn ideas into experiences built for the modern internet. That's why our own site is an experience rather than a page.
-## The people
-
-### Aditya Choudhury
-
-Co-founder · Guwahati
-
-Aditya co-founded OpenDev in Guwahati in December 2025. on request
-
-on request
-### on request
-
-Co-founder · Guwahati
-
-on request
 ## How we work
 
 - Design first. Every interface is crafted with purpose.
@@ -768,7 +754,7 @@ AI automation means using AI models and workflow tools to handle repetitive work
 
 URL: https://opendev.agency/work/
 
-9+ PROJECTS · 2025—2026 / INDIA
+10+ PROJECTS · 2025—2026 / INDIA
 # Work that Shipped — web, app and AI projects by OpenDev
 
 Websites, 3D experiences & AI systems built from Guwahati for brands that want to be remembered.
@@ -791,9 +777,9 @@ SHOWING 09 / 09 [FEATURED CASE LIVE VIEW CASE → 01 ## Kazi Network Creative co
 - Motion
 - Brand systems WEBSITES · SAAS · AI AUTOMATIONS · 3D WEB · MOTION · BRAND SYSTEMS · WEBSITES · SAAS · AI AUTOMATIONS · 3D WEB · MOTION · BRAND SYSTEMS ·
 
-Projects shipped : 9 +
+Projects shipped : 10 +
 
-Co-founders : 2
+Industries served : 8
 
 Transmitting since : DEC 2025
 

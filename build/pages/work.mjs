@@ -2,7 +2,7 @@
 // Markup mirrors work/work.js exactly so the JS can adopt it without re-rendering.
 import { readFileSync } from "node:fs";
 import { esc, pad, todo, clip, ORG_ID } from "../lib.mjs";
-import { SITE, ORG } from "../site.mjs";
+import { SITE, ORG, INDUSTRIES } from "../site.mjs";
 
 const data = JSON.parse(readFileSync(new URL("../../projects.json", import.meta.url)));
 export const projects = data.projects.filter((p) => !p.hidden);
@@ -177,8 +177,8 @@ export function workPage() {
             <dd><span data-count="${parseInt(ORG.projectsDelivered, 10)}">${parseInt(ORG.projectsDelivered, 10)}</span><span class="w-stat-suffix">+</span></dd>
           </div>
           <div class="w-stat reveal">
-            <dt>Co-founders</dt>
-            <dd><span data-count="${ORG.cofounders}">${ORG.cofounders}</span></dd>
+            <dt>Industries served</dt>
+            <dd><span data-count="${INDUSTRIES.length}">${INDUSTRIES.length}</span></dd>
           </div>
           <div class="w-stat reveal">
             <dt>Transmitting since</dt>

@@ -35,30 +35,9 @@ export const ORG = {
     clutch: null, // TODO: Clutch profile URL (once listed)
     // (personal GitHub accounts don't belong here — this list is for the company)
   },
-  // TODO: confirm. Counted from the public projects in projects.json.
-  projectsDelivered: "9+",
-  projectsConfirmed: false,
-  cofounders: 2,
+  projectsDelivered: "10+",
 };
 
-export const FOUNDERS = [
-  {
-    id: "aditya-choudhury",
-    name: "Aditya Choudhury",
-    role: "Co-founder",
-    // Only the verifiable fact is filled in.
-    bio: "Aditya co-founded OpenDev in Guwahati in December 2025.",
-    bioMore: null, // TODO: 2–3 sentences in your words — background, what you lead at OpenDev, what you specialise in.
-    linkedin: null, // TODO: Aditya's LinkedIn URL
-  },
-  {
-    id: "cofounder-2",
-    name: null, // TODO: second co-founder's name
-    role: "Co-founder",
-    bio: null, // TODO: second co-founder's bio
-    linkedin: null,
-  },
-];
 
 // Starting prices. null = shown as "TODO" in the preview so nothing goes live unconfirmed.
 // Use whatever format you want visitors to read, e.g. "₹45,000" or "$900".

@@ -1,6 +1,6 @@
 // Location pages, About and FAQ.
-import { SITE, ORG, FOUNDERS, HOURS, BUILD_DATE } from "../site.mjs";
-import { esc, block, answer, linkCards, steps, table, faqHTML, faqNode, orgNode, personNode, hero, cta, price, todo, confirm } from "../lib.mjs";
+import { SITE, ORG, HOURS } from "../site.mjs";
+import { esc, block, answer, linkCards, steps, table, faqHTML, faqNode, orgNode, hero, cta, price, todo, confirm } from "../lib.mjs";
 import { FAQ } from "./faqs.mjs";
 import { projects } from "./work.mjs";
 
@@ -141,32 +141,22 @@ export function companyPages() {
   }));
 
   // ---------------- About ----------------
-  const named = FOUNDERS.filter((f) => f.name);
-  const founderHTML = FOUNDERS.map((f) => `
-        <div class="c-founder">
-          <h3>${f.name ? esc(f.name) : todo("second co-founder's name")}</h3>
-          <p class="c-founder-role">${esc(f.role)} · ${esc(ORG.city)}</p>
-          <p>${f.bio ? esc(f.bio) : todo("second co-founder's bio")}${f.name && !f.bioMore ? " " + todo(`${f.name.split(" ")[0]}'s bio: background, what you lead, specialities`) : f.bioMore ? " " + esc(f.bioMore) : ""}</p>
-          ${f.linkedin ? `<p><a href="${esc(f.linkedin)}" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></p>` : f.name ? `<p>${todo(`${f.name.split(" ")[0]}'s LinkedIn URL`)}</p>` : ""}
-        </div>`).join("");
-
   pages.push(page({
     path: "about/",
     nav: "about",
     title: "About OpenDev — Web & AI Studio in Guwahati, India",
-    description: "OpenDev was founded in Guwahati, India, in December 2025 by two co-founders to build websites, SaaS products and AI automations that matter.",
+    description: "OpenDev is a web, app and AI development studio founded in Guwahati, India, in December 2025, with 10+ projects delivered for businesses in India.",
     index: "ABOUT",
     kicker: "The studio",
     h1: 'Beyond <span class="title-accent">development</span>',
-    lead: "A two-founder studio in Guwahati building digital products for businesses in India and worldwide.",
+    lead: "A studio in Guwahati building digital products for businesses in India and worldwide.",
     crumbs: [{ name: "Home", path: "" }, { name: "About", path: "about/" }],
     pageType: "AboutPage",
-    jsonld: [orgNode(), ...named.map(personNode)],
-    ans: `<strong>OpenDev</strong> is a web, app and AI development agency founded in ${ORG.foundedLabel} in ${ORG.city}, ${ORG.region}, India, by ${ORG.cofounders} co-founders. We design and build websites, SaaS products, mobile apps and AI automations for startups and businesses in India and worldwide, and have delivered ${ORG.projectsDelivered} projects so far.`,
+    jsonld: [orgNode()],
+    ans: `<strong>OpenDev</strong> is a web, app and AI development agency founded in ${ORG.foundedLabel} in ${ORG.city}, ${ORG.region}, India. We design and build websites, SaaS products, mobile apps and AI automations for startups and businesses in India and worldwide, and have delivered ${ORG.projectsDelivered} projects so far.`,
     blocks: (up) => [
       ["STORY", "Why OpenDev exists", `<p>We don't chase trends or build websites for the sake of having one. We create digital products that solve problems, simplify operations and help businesses grow. Every project is designed with clarity, performance and long-term scalability in mind.</p>
         <p>We see the web as more than a platform: it's an evolving digital environment. Our process merges strategy, creativity and engineering to turn ideas into experiences built for the modern internet. That's why our own site is an experience rather than a page.</p>`],
-      ["FOUNDERS", "The people", `<div class="c-founders">${founderHTML}</div>`],
       ["PRINCIPLES", "How we work", `<ul>
           <li><strong>Design first.</strong> Every interface is crafted with purpose.</li>
           <li><strong>Performance always.</strong> Fast experiences rank better and convert more.</li>

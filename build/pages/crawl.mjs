@@ -1,6 +1,6 @@
 // sitemap.xml, robots.txt, llms.txt and llms-full.txt — generated from the same pages and facts.
 import { readFileSync } from "node:fs";
-import { SITE, ORG, FOUNDERS, SERVICES, BUILD_DATE } from "../site.mjs";
+import { SITE, ORG, SERVICES, BUILD_DATE } from "../site.mjs";
 import { homeSections } from "./home.mjs";
 import { projects } from "./work.mjs";
 
@@ -73,14 +73,13 @@ Sitemap: ${SITE}/sitemap.xml
   // ---------- llms.txt ----------
   const byPath = (prefix) => pages.filter((p) => p.path.startsWith(prefix));
   const line = (p, desc) => `- [${p.title.replace(/ — OpenDev$| \| OpenDev$/, "")}](${SITE}/${p.path}): ${desc || p.description}`;
-  const founders = FOUNDERS.filter((f) => f.name).map((f) => `${f.name} (${f.role})`).join(", ");
   const profiles = [ORG.instagram, ...Object.values(ORG.profiles)].filter(Boolean);
 
   const llms = `# OpenDev
 
 > ${ORG.entity}
 
-OpenDev was founded in ${ORG.foundedLabel} in ${ORG.city}, ${ORG.region}, ${ORG.country}${founders ? `, by ${founders} and one more co-founder` : ""}. It has delivered ${ORG.projectsDelivered} projects across healthcare and pharma, recruitment, automotive retail, solar infrastructure, building materials, fashion, travel and creative media. It works in person in Guwahati and remotely with clients across India and abroad.
+OpenDev was founded in ${ORG.foundedLabel} in ${ORG.city}, ${ORG.region}, ${ORG.country}. It has delivered ${ORG.projectsDelivered} projects across healthcare and pharma, recruitment, automotive retail, solar infrastructure, building materials, fashion, travel and creative media. It works in person in Guwahati and remotely with clients across India and abroad.
 
 - Website: ${SITE}/
 - Email: ${ORG.email}

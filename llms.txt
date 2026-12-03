@@ -2,7 +2,7 @@
 
 > OpenDev is a web, app and AI development agency based in Guwahati, Assam, India, building websites, SaaS products, mobile apps and AI automations for startups and businesses in India and worldwide.
 
-OpenDev was founded in December 2025 in Guwahati, Assam, India, by Aditya Choudhury (Co-founder) and one more co-founder. It has delivered 9+ projects across healthcare and pharma, recruitment, automotive retail, solar infrastructure, building materials, fashion, travel and creative media. It works in person in Guwahati and remotely with clients across India and abroad.
+OpenDev was founded in December 2025 in Guwahati, Assam, India. It has delivered 10+ projects across healthcare and pharma, recruitment, automotive retail, solar infrastructure, building materials, fashion, travel and creative media. It works in person in Guwahati and remotely with clients across India and abroad.
 
 - Website: https://opendev.agency/
 - Email: contact@opendev.agency
@@ -46,7 +46,7 @@ OpenDev was founded in December 2025 in Guwahati, Assam, India, by Aditya Choudh
 
 ## Company
 
-- [About OpenDev — Web & AI Studio in Guwahati, India](https://opendev.agency/about/): OpenDev was founded in Guwahati, India, in December 2025 by two co-founders to build websites, SaaS products and AI automations that matter.
+- [About OpenDev — Web & AI Studio in Guwahati, India](https://opendev.agency/about/): OpenDev is a web, app and AI development studio founded in Guwahati, India, in December 2025, with 10+ projects delivered for businesses in India.
 - [FAQ — Website, SaaS & AI Development](https://opendev.agency/faq/): Answers on website cost in India, SaaS MVP timelines, agency vs freelancer, working with US/UK clients and AI automation, from OpenDev in Guwahati.
 - [Work & Case Studies — OpenDev | Web, App & AI Agency](https://opendev.agency/work/): Case studies from OpenDev, a Guwahati web & AI agency: 9 websites, 3D experiences, SaaS and AI projects for brands across India.
 - [Services — Web, App & AI Development](https://opendev.agency/services/): OpenDev services: website development, UI/UX design, SaaS development, AI automation, mobile apps and custom software, from Guwahati, India.
