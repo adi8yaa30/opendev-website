@@ -382,7 +382,7 @@ Yes. We help you turn the idea into a scoped first version, explain trade-offs i
 
 ### Who owns the code?
 
-You do, once the project is paid for. on request
+Ownership of the code, domains and accounts is agreed in writing in your proposal, before any work starts.
 ## Got a project?
 [CHAT ON WHATSAPP ●](https://wa.me/919101443253) [+ EMAIL US](mailto:contact@opendev.agency) [See our work →](https://opendev.agency/work/)
 
@@ -566,7 +566,7 @@ Across India
 
 Remote-first projects for businesses in every state, with the same process whether you're in Guwahati, Delhi, Mumbai or Bengaluru.
 
-OpenDev is an Indian web, app and AI development agency based in Guwahati. We work remotely with businesses across India, from pharma and recruitment to automotive and travel, building custom websites, SaaS products and AI automations with a fixed written quote, a staging link you can check at any time, and code you own.
+OpenDev is an Indian web, app and AI development agency based in Guwahati. We work remotely with businesses across India, from pharma and recruitment to automotive and travel, building custom websites, SaaS products and AI automations with a fixed written quote, a staging link you can check at any time, and ownership agreed in writing up front.
 ## Industries we've built for
 
 | Industry | Client | What we built |
@@ -596,7 +596,7 @@ A live staging link from the first week, with updates on WhatsApp and email.
 Go-live, handover and support options.
 ## Pricing for Indian businesses
 
-Pricing is on request. We quote in INR, as a fixed written price for a defined scope, after a short discovery call. on request
+Pricing is on request. We quote in INR, as a fixed written price for a defined scope, after a short discovery call.
 
 Before you compare quotes, read our [2026 checklist for choosing a web agency in India](https://opendev.agency/resources/choose-web-development-agency-india/).
 ## What we build
@@ -653,7 +653,7 @@ For US clients the time difference becomes an advantage: you send feedback at th
 - A weekly video call in your overlap window for decisions that need a conversation.
 ## Pricing and payment
 
-Pricing is on request. We quote in USD, as a fixed written price for a defined scope, after a short call in your overlap window. Payment: on request.
+Pricing is on request. We quote in USD, as a fixed written price for a defined scope, after a short call in your overlap window. Payment terms and methods are set out in your quote.
 ## Work you can check
 
 Every case study links to a live site, so you can judge the quality yourself before you talk to us.
@@ -677,7 +677,7 @@ Yes. We work from a written scope and are happy to sign your NDA before you shar
 
 ### Who owns the accounts and code?
 
-You do. Domains, hosting, repositories and third-party accounts are set up in your name or transferred to you at handover. on request
+Ownership of the code, domains, hosting and third-party accounts is agreed in writing in your proposal, before any work starts.
 ## Got a project?
 [CHAT ON WHATSAPP ●](https://wa.me/919101443253) [+ EMAIL US](mailto:contact@opendev.agency) [See our work →](https://opendev.agency/work/)
 

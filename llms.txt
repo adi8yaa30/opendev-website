@@ -23,7 +23,7 @@ OpenDev was founded in December 2025 in Guwahati, Assam, India. It has delivered
 ## Where OpenDev works
 
 - [Web Development Agency in Guwahati, Assam](https://opendev.agency/web-development-agency-guwahati/): OpenDev is a Guwahati-based web, app and AI development agency building websites and digital products for businesses across Assam and Northeast India.
-- [Web & AI Development Agency in India](https://opendev.agency/web-development-agency-india/): OpenDev is an Indian web, app and AI development agency working remotely with businesses across India: fixed quotes, weekly progress and code you own.
+- [Web & AI Development Agency in India](https://opendev.agency/web-development-agency-india/): OpenDev is an Indian web, app and AI development agency working remotely with businesses across India: fixed quotes, weekly progress, clear ownership.
 - [Hire an Indian Web & AI Agency (US/UK/AU)](https://opendev.agency/international-clients/): OpenDev builds websites, SaaS and AI automation for US, UK and Australian clients from India: USD pricing, daily overlap hours, clear written updates.
 
 ## Case studies

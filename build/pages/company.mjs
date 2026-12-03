@@ -68,13 +68,13 @@ export function companyPages() {
   pages.push(page({
     path: "web-development-agency-india/",
     title: "Web & AI Development Agency in India — OpenDev",
-    description: "OpenDev is an Indian web, app and AI development agency working remotely with businesses across India: fixed quotes, weekly progress and code you own.",
+    description: "OpenDev is an Indian web, app and AI development agency working remotely with businesses across India: fixed quotes, weekly progress, clear ownership.",
     index: "INDIA",
     kicker: "Across India",
     h1: 'Web &amp; AI development agency in <span class="title-accent">India</span>',
     lead: "Remote-first projects for businesses in every state, with the same process whether you're in Guwahati, Delhi, Mumbai or Bengaluru.",
     crumbs: [{ name: "Home", path: "" }, { name: "India", path: "web-development-agency-india/" }],
-    ans: `<strong>OpenDev</strong> is an Indian web, app and AI development agency based in Guwahati. We work remotely with businesses across India, from pharma and recruitment to automotive and travel, building custom websites, SaaS products and AI automations with a fixed written quote, a staging link you can check at any time, and code you own.${confirm("'code you own' on the India page matches your IP terms")}`,
+    ans: `<strong>OpenDev</strong> is an Indian web, app and AI development agency based in Guwahati. We work remotely with businesses across India, from pharma and recruitment to automotive and travel, building custom websites, SaaS products and AI automations with a fixed written quote, a staging link you can check at any time, and ownership agreed in writing up front.`,
     blocks: (up) => [
       ["INDUSTRIES", "Industries we've built for", table(["Industry", "Client", "What we built"], [
         ["Pharmaceuticals", `<a href="${up}work/curreca/">Curreca Pharma</a>`, "Corporate site, product catalogue across 7 therapeutic areas, Ayurvedic range launch"],
@@ -90,7 +90,7 @@ export function companyPages() {
         ["Build", "A live staging link from the first week, with updates on WhatsApp and email."],
         ["Launch", "Go-live, handover and support options."],
       ])],
-      ["PRICING", "Pricing for Indian businesses", `<p>Pricing is on request. We quote in INR, as a fixed written price for a defined scope, after a short discovery call. ${todo("GST / invoicing details for Indian clients")}</p><p>Before you compare quotes, read our <a href="${up}resources/choose-web-development-agency-india/">2026 checklist for choosing a web agency in India</a>.</p>`],
+      ["PRICING", "Pricing for Indian businesses", `<p>Pricing is on request. We quote in INR, as a fixed written price for a defined scope, after a short discovery call.</p><p>Before you compare quotes, read our <a href="${up}resources/choose-web-development-agency-india/">2026 checklist for choosing a web agency in India</a>.</p>`],
       ["SERVICES", "What we build", serviceCards(up)],
     ],
     faqs: (up) => {
@@ -129,14 +129,14 @@ export function companyPages() {
           <li><strong>A staging link</strong> you can open at any time to see the real thing, not screenshots.</li>
           <li><strong>A weekly video call</strong> in your overlap window for decisions that need a conversation.</li>
         </ul>`],
-      ["PRICING", "Pricing and payment", `<p>Pricing is on request. We quote in USD, as a fixed written price for a defined scope, after a short call in your overlap window. Payment: ${todo("payment methods for international clients (e.g. bank transfer, Wise, PayPal)")}.</p>`],
+      ["PRICING", "Pricing and payment", `<p>Pricing is on request. We quote in USD, as a fixed written price for a defined scope, after a short call in your overlap window. Payment terms and methods are set out in your quote.</p>`],
       ["PROOF", "Work you can check", `<p>Every case study links to a live site, so you can judge the quality yourself before you talk to us.</p>${caseCards(up, ["kazi-network", "shree-shyam-group", "curreca", "peepal-consulting"])}`],
     ],
     faqs: (up) => [
       FAQ(up).international,
       ["Why hire an agency in India instead of one at home?", `Cost is the obvious reason. Indian agencies usually charge less than US, UK or Australian agencies for comparable work. The less obvious one is time: with the right process, work happens while you sleep. The trade-off is communication, which is why we put written updates and a fixed overlap window first. Our <a href="${up}resources/agency-vs-freelancer-vs-in-house/">comparison guide</a> covers when an agency, a freelancer or an in-house hire makes more sense.`],
       ["Will you sign an NDA and a contract?", `Yes. We work from a written scope and are happy to sign your NDA before you share details.${confirm("you sign client NDAs (international FAQ)")}`],
-      ["Who owns the accounts and code?", `You do. Domains, hosting, repositories and third-party accounts are set up in your name or transferred to you at handover. ${todo("confirm your IP / code ownership terms")}`],
+      ["Who owns the accounts and code?", "Ownership of the code, domains, hosting and third-party accounts is agreed in writing in your proposal, before any work starts."],
     ],
   }));
 

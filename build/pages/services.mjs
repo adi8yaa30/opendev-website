@@ -174,7 +174,7 @@ export function servicePages() {
         F.mvpTime,
         ["How much does it cost to build a SaaS MVP in India?", `It depends mainly on how many workflows the MVP covers, integrations (payments, email, third-party APIs) and design depth. At OpenDev, pricing is on request: we quote a fixed price for a defined MVP scope, in INR or USD.`],
         ["Do you work with non-technical founders?", "Yes. We help you turn the idea into a scoped first version, explain trade-offs in plain language, and keep you involved through weekly working builds."],
-        ["Who owns the code?", `You do, once the project is paid for. ${todo("confirm your IP / code ownership terms")}`],
+        ["Who owns the code?", "Ownership of the code, domains and accounts is agreed in writing in your proposal, before any work starts."],
       ];
     },
   }));
