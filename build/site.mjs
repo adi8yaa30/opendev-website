@@ -33,7 +33,7 @@ export const ORG = {
     upwork: null, // TODO: Upwork agency/profile URL
     fiverr: null, // TODO: Fiverr profile URL
     clutch: null, // TODO: Clutch profile URL (once listed)
-    github: "https://github.com/adi8yaa30",
+    // (personal GitHub accounts don't belong here — this list is for the company)
   },
   // TODO: confirm. Counted from the public projects in projects.json.
   projectsDelivered: "9+",

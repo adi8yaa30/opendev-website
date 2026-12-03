@@ -19,6 +19,13 @@
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
 
+# Crawler files (llms.txt, llms-full.txt, robots.txt): plain UTF-8 text, revalidated
+[[headers]]
+  for = "/*.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+    Cache-Control = "public, max-age=3600, must-revalidate"
+
 # CSS / JS: short cache, revalidate so edits show up quickly
 [[headers]]
   for = "/*.css"
