@@ -276,8 +276,6 @@ export function casePages() {
       </div>
       <section class="w-wrap c-intro"><p class="c-answer"><strong>${esc(p.name)}</strong> (${esc(p.client)}): ${esc(p.outcome)} Designed and built by OpenDev, a web, app and AI development agency in Guwahati, India.</p></section>`;
 
-    // Results the user still has to supply: kept visible in preview so they aren't forgotten
-    const metrics = c ? `<p class="c-metrics">${todo(`results/metrics for ${p.name} (e.g. enquiries, load time, conversion) — only real numbers`)}</p>` : "";
 
     let body;
     if (c) {
@@ -286,7 +284,7 @@ export function casePages() {
         block(2, "THE APPROACH", `<p>${esc(c.approach)}</p>`, "The approach") +
         block(3, "THE BUILD", `${p.stack.length ? `<div class="c-stack">${p.stack.map((s) => `<span class="chip">${esc(s)}</span>`).join("")}</div>` : ""}<p>${esc(c.build)}</p>`, "The build") +
         gallerySection(4) +
-        block(gallery ? 5 : 4, "OUTCOME", `<p>${esc(c.outcome)}</p>${metrics}
+        block(gallery ? 5 : 4, "OUTCOME", `<p>${esc(c.outcome)}</p>
           <div class="w-cta-actions" style="margin-top:32px">
             ${p.link ? `<a class="btn-clip btn-primary fx-target" href="${esc(p.link)}" target="_blank" rel="noopener noreferrer"><span class="btn-icon">↗</span> VISIT LIVE SITE</a>` : ""}
             <a class="btn-clip btn-outline fx-target" href="${ORG.whatsapp}" target="_blank" rel="noopener noreferrer">START A PROJECT LIKE THIS <span class="chat-dot">●</span></a>
