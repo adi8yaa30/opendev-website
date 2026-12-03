@@ -1631,3 +1631,83 @@ body.in-about .back-top:hover { transform: translate(-50%, -1px); }
 @media (max-width: 640px) {
   .back-top { top: auto; bottom: max(18px, calc(env(safe-area-inset-bottom) + 12px)); }
 }
+
+/* ============================================================
+   Homepage answer sections (02–06) — generated into index.html
+   by build/pages/home.mjs. Same panel language as About.
+   ============================================================ */
+
+.section-home .section-body { max-width: 860px; }
+.section-home .section-title { max-width: none; }
+
+/* fade-up for blocks that aren't split into characters */
+.h-reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.section.is-in-view .h-reveal { opacity: 1; transform: none; }
+.section.is-in-view .h-reveal:nth-of-type(2) { transition-delay: 0.15s; }
+.section.is-in-view .h-reveal:nth-of-type(3) { transition-delay: 0.3s; }
+@media (prefers-reduced-motion: reduce) { .h-reveal { opacity: 1; transform: none; transition: none; } }
+
+.h-entity { font-size: clamp(18px, 1.5vw, 22px); font-weight: 500; line-height: 1.5; color: var(--ink); max-width: 64ch; margin-bottom: 30px; }
+.h-sub { font-family: var(--font-display); font-weight: 600; font-size: 14px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--ink); margin: 34px 0 12px; }
+.h-text { font-size: 16px; line-height: 1.6; color: var(--ink-dim); max-width: 64ch; }
+.h-text + .h-text { margin-top: 12px; }
+.h-link { color: var(--accent); white-space: nowrap; box-shadow: inset 0 -1px 0 rgba(78, 195, 255, 0.35); }
+.h-link:hover { box-shadow: inset 0 -2px 0 var(--accent); }
+
+.h-services { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.h-svc {
+  --notch: 10px;
+  position: relative; display: grid; grid-template-columns: auto 1fr; column-gap: 14px; row-gap: 6px;
+  padding: 18px 44px 20px 18px; height: 100%;
+  background: rgba(8, 14, 26, 0.58); box-shadow: inset 0 0 0 1px var(--line);
+  clip-path: polygon(var(--notch) 0, 100% 0, 100% calc(100% - var(--notch)), calc(100% - var(--notch)) 100%, 0 100%, 0 var(--notch));
+  transition: background 0.25s ease, box-shadow 0.25s ease;
+}
+.h-svc:hover { background: rgba(78, 195, 255, 0.1); box-shadow: inset 0 0 0 1px rgba(78, 195, 255, 0.4); }
+.h-svc-num { grid-row: span 2; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.2em; color: var(--accent); padding-top: 3px; }
+.h-svc-name { font-family: var(--font-display); font-weight: 600; font-size: 16px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink); }
+.h-svc-line { font-size: 14px; line-height: 1.5; color: var(--ink-dim); }
+.h-svc-arrow { position: absolute; right: 16px; top: 18px; color: var(--accent); transition: transform 0.3s ease; }
+.h-svc:hover .h-svc-arrow { transform: translateX(4px); }
+
+.h-stats { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-bottom: 26px; }
+.h-stats > div { padding: 18px 16px 20px; background: rgba(8, 14, 26, 0.58); box-shadow: inset 0 0 0 1px var(--line); display: flex; flex-direction: column-reverse; gap: 10px; }
+.h-stats dt { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--ink-faint); }
+.h-stats dd { font-family: var(--font-display); font-weight: 600; font-size: clamp(18px, 1.6vw, 24px); line-height: 1.1; color: var(--ink); }
+
+.h-industries { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; margin-bottom: 24px; border-top: 1px solid var(--line-soft); }
+.h-industries li { display: flex; justify-content: space-between; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--line-soft); }
+.h-ind { font-size: 16px; font-weight: 500; color: var(--ink); }
+.h-ind-case { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--ink-dim); white-space: nowrap; transition: color 0.2s ease; }
+a.h-ind-case:hover { color: var(--accent); }
+
+.h-faq { display: grid; gap: 10px; margin-bottom: 20px; }
+.h-faq-item { background: rgba(8, 14, 26, 0.58); box-shadow: inset 0 0 0 1px var(--line); }
+.h-faq-item[open] { box-shadow: inset 0 0 0 1px rgba(78, 195, 255, 0.4); }
+.h-faq-item summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 16px; align-items: center; padding: 16px 18px; }
+.h-faq-item summary::-webkit-details-marker { display: none; }
+.h-faq-item h3 { font-family: var(--font-display); font-weight: 600; font-size: 16px; letter-spacing: 0.02em; color: var(--ink); }
+.h-faq-icon { flex-shrink: 0; font-family: var(--font-mono); font-size: 20px; color: var(--accent); transition: transform 0.25s ease; }
+.h-faq-item[open] .h-faq-icon { transform: rotate(45deg); }
+.h-faq-a { padding: 0 18px 18px; }
+.h-faq-a p { font-size: 15px; line-height: 1.6; color: var(--ink-dim); }
+.h-faq-a a { color: var(--accent); }
+
+.h-explore { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-bottom: 34px; }
+.h-explore h3 { font-family: var(--font-mono); font-weight: 400; font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 12px; }
+.h-explore ul { list-style: none; display: grid; gap: 9px; }
+.h-explore a { font-size: 15px; color: var(--ink-dim); transition: color 0.2s ease; }
+.h-explore a:hover { color: var(--accent); }
+.h-cta { display: flex; flex-wrap: wrap; gap: 14px; }
+
+/* .todo marker (also defined in work.css) for unfilled facts in the preview */
+.todo { display: inline-block; font-family: var(--font-mono); font-size: 0.8em; color: #ffd27a; background: rgba(255, 196, 77, 0.12); box-shadow: inset 0 0 0 1px rgba(255, 196, 77, 0.55); padding: 1px 7px; }
+
+@media (max-width: 1100px) {
+  .h-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .h-services, .h-industries { grid-template-columns: 1fr; }
+  .h-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .h-explore { grid-template-columns: 1fr; gap: 20px; }
+}

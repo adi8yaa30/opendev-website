@@ -1,3 +1,18 @@
 .DS_Store
 # Local preview tooling (machine-specific paths)
 .claude/
+exports/
+# Fiverr portfolio build (not part of the website)
+portfolio/
+screenshots/
+OpenDev-Portfolio.pdf
+OpenDev-Portfolio-dark.pdf
+videos/
+opendev-videos.zip
+# Cold-email site checks (local research, not part of the website)
+site-checks/
+# StatDoctor audit (local research, not part of the website)
+statdoctor-audit/
+# OG-image renderer dependency (build only)
+build/node_modules/
+build/package-lock.json

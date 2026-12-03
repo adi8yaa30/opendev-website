@@ -13,10 +13,9 @@
   const ROOT_URL = new URL("../", SCRIPT_URL).href; // site root
   const DATA_URL = new URL("projects.json", ROOT_URL).href;
   const asset = (path = "") => (/^https?:/.test(path) ? path : new URL(path.replace(/^\//, ""), ROOT_URL).href);
-  // Pretty /work/<slug> URLs need a server rewrite (Netlify, local serve.js). Elsewhere use the template + ?p=
-  const PRETTY = /(^|\.)opendev\.agency$|\.netlify\.app$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
-  const caseHref = (slug) => (PRETTY ? WORK_URL + encodeURIComponent(slug) : WORK_URL + "case.html?p=" + encodeURIComponent(slug));
-  const page = document.body.dataset.page; // "work" | "case"
+  // Every case study is pre-rendered to /work/<slug>/index.html, so it works on any static host
+  const caseHref = (slug) => WORK_URL + encodeURIComponent(slug) + "/";
+  const page = document.body.dataset.page; // "work" | "case" | "content"
 
   const gsap = window.gsap;
   const ScrollTrigger = window.ScrollTrigger;
@@ -602,37 +601,36 @@
   };
 
   const renderWork = (data) => {
-    const projects = data.projects;
-    const featured = projects.find((p) => p.featured);
-    const rest = projects.filter((p) => p !== featured);
-    const idx = (p) => projects.indexOf(p) + 1;
-
-    // Featured
-    const featuredHost = $("#featured");
-    if (featured) featuredHost.innerHTML = featuredHTML(featured, idx(featured), data);
-
-    // Grid
     const grid = $("#grid");
-    grid.innerHTML = rest.map((p) => cardHTML(p, idx(p), data)).join("");
-    assignSizes(grid);
-
-    // Filters
     const filterHost = $("#filters");
-    // Only offer filters that match at least one visible project
-    const used = new Set(projects.flatMap((p) => filtersFor(p, data)));
-    filterHost.innerHTML = data.filters
-      .filter((f) => f.id === "all" || used.has(f.id))
-      .map(
-        (f) =>
-          `<button type="button" class="chip fx-target" data-filter="${esc(f.id)}" aria-pressed="${f.id === "all"}">${esc(f.label)}</button>`
-      )
-      .join("");
+    // The build pre-renders the archive into the HTML (for crawlers and no-JS visitors).
+    // Only fall back to rendering from projects.json if that markup is missing.
+    const prerendered = grid.dataset.prerendered === "1";
+    if (!prerendered) {
+      const projects = data.projects;
+      const featured = projects.find((p) => p.featured);
+      const rest = projects.filter((p) => p !== featured);
+      const idx = (p) => projects.indexOf(p) + 1;
+      if (featured) $("#featured").innerHTML = featuredHTML(featured, idx(featured), data);
+      grid.innerHTML = rest.map((p) => cardHTML(p, idx(p), data)).join("");
+      // Only offer filters that match at least one visible project
+      const used = new Set(projects.flatMap((p) => filtersFor(p, data)));
+      filterHost.innerHTML = data.filters
+        .filter((f) => f.id === "all" || used.has(f.id))
+        .map(
+          (f) =>
+            `<button type="button" class="chip fx-target" data-filter="${esc(f.id)}" aria-pressed="${f.id === "all"}">${esc(f.label)}</button>`
+        )
+        .join("");
+    }
+    assignSizes(grid);
 
     const count = $("#workCount");
     const allCards = () => $$("[data-card]");
+    const total = allCards().length;
     const updateCount = (label) => {
       const shown = allCards().filter((c) => !c.classList.contains("is-hidden")).length;
-      count.textContent = `SHOWING ${pad(shown)} / ${pad(projects.length)}${label && label !== "ALL" ? " · " + label : ""}`;
+      count.textContent = `SHOWING ${pad(shown)} / ${pad(total)}${label && label !== "ALL" ? " · " + label : ""}`;
     };
     updateCount();
 
@@ -693,15 +691,17 @@
       next.scrollIntoView({ block: "nearest", inline: "nearest" });
     });
 
-    // Structured data: the archive + each project as a CreativeWork
-    injectJsonLd({
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      name: "Work — OpenDev",
-      url: SITE + "/work/",
-      isPartOf: { "@type": "WebSite", name: "OpenDev", url: SITE + "/" },
-      hasPart: projects.map(creativeWork),
-    });
+    // Structured data ships in the pre-rendered HTML; only add it for the JS fallback
+    if (!prerendered) {
+      injectJsonLd({
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        name: "Work — OpenDev",
+        url: SITE + "/work/",
+        isPartOf: { "@type": "WebSite", name: "OpenDev", url: SITE + "/" },
+        hasPart: data.projects.map(creativeWork),
+      });
+    }
 
     wireSfx();
     watchMedia();
@@ -748,6 +748,15 @@
       <div class="section-index" data-type>${pad(n)} / ${label}</div>
       <div class="reveal">${inner}</div>
     </section>`;
+
+  const hydrateCase = () => {
+    const host = $("#case");
+    wireSfx();
+    watchMedia(host);
+    lazyVideo($(".c-cover video", host));
+    initTypewriters(host);
+    initReveals(host);
+  };
 
   const renderCase = (data) => {
     const host = $("#case");
@@ -885,7 +894,11 @@
   initBackButton();
   wireSfx();
 
-  const dataReady = loadData();
+  const gridPre = $("#grid") && $("#grid").dataset.prerendered === "1";
+  const casePre = $("#case") && $("#case").dataset.prerendered === "1";
+  // projects.json is only needed when a page was not pre-rendered
+  const needData = (page === "work" && !gridPre) || (page === "case" && !casePre);
+  const dataReady = needData ? loadData() : Promise.resolve(null);
 
   runBoot().then(() => {
     if (page === "work") {
@@ -898,6 +911,11 @@
         renderError("#grid");
       });
     } else if (page === "case") {
+      if (casePre) {
+        hydrateCase();
+        revealHeroLines();
+        return;
+      }
       dataReady
         .then((data) => {
           renderCase(data);
@@ -907,6 +925,11 @@
           console.error(err);
           renderError("#case");
         });
+    } else {
+      // content pages: services, locations, about, FAQ, guides
+      revealHeroLines();
+      initTypewriters();
+      initReveals();
     }
   });
 })();

@@ -1,4 +1,51 @@
+# OpenDev — https://opendev.agency
+# Search engines and AI assistants are welcome to read and cite this site.
+
 User-agent: *
+Allow: /
+Disallow: /work/case.html
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://opendev.agency/sitemap.xml
+# Plain-text summaries for LLMs: https://opendev.agency/llms.txt and https://opendev.agency/llms-full.txt

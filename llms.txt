@@ -1,0 +1,56 @@
+# OpenDev
+
+> OpenDev is a web, app and AI development agency based in Guwahati, Assam, India, building websites, SaaS products, mobile apps and AI automations for startups and businesses in India and worldwide.
+
+OpenDev was founded in December 2025 in Guwahati, Assam, India. It has delivered 10+ projects across healthcare and pharma, recruitment, automotive retail, solar infrastructure, building materials, fashion, travel and creative media. It works in person in Guwahati and remotely with clients across India and abroad.
+
+- Website: https://opendev.agency/
+- Email: contact@opendev.agency
+- WhatsApp: +91 91014 43253
+- Location: Guwahati, Assam, India
+- Founded: December 2025
+- Profiles: https://www.instagram.com/opendev.co
+
+## Services
+
+- [Website Development](https://opendev.agency/services/web-development/): Custom, fast, SEO-ready websites: from one-page launches to multi-page brand and corporate sites.
+- [UI/UX Design](https://opendev.agency/services/ui-ux-design/): Research-led interface and experience design for websites, SaaS products and apps, handed off ready to build.
+- [SaaS Development](https://opendev.agency/services/saas-development/): MVPs and full SaaS products: dashboards, auth, billing and admin, built to grow past the first 100 users.
+- [AI Automation & Agents](https://opendev.agency/services/ai-automation/): AI agents and workflow automations that take repetitive work off your team: lead qualification, outreach, support and ops.
+- [Mobile Apps](https://opendev.agency/services/#mobile-apps): Cross-platform mobile apps for iOS and Android that share one codebase with your web product.
+- [Custom Software](https://opendev.agency/services/#custom-software): Internal tools, portals and integrations built around how your business actually runs.
+
+## Where OpenDev works
+
+- [Web Development Agency in Guwahati, Assam](https://opendev.agency/web-development-agency-guwahati/): OpenDev is a Guwahati-based web, app and AI development agency building websites and digital products for businesses across Assam and Northeast India.
+- [Web & AI Development Agency in India](https://opendev.agency/web-development-agency-india/): OpenDev is an Indian web, app and AI development agency working remotely with businesses across India: fixed quotes, weekly progress, clear ownership.
+- [Hire an Indian Web & AI Agency (US/UK/AU)](https://opendev.agency/international-clients/): OpenDev builds websites, SaaS and AI automation for US, UK and Australian clients from India: USD pricing, daily overlap hours, clear written updates.
+
+## Case studies
+
+- [Kazi Network](https://opendev.agency/work/kazi-network/): Creative collective · Guwahati. Sharper positioning and a bold site to say it out loud. Live: https://kazinetwork.in/
+- [Shree Shyam Group](https://opendev.agency/work/shree-shyam-group/): Solar street lighting & infrastructure. A 3D solar showroom you walk into before you ever read a spec sheet. Live: https://ssgofficial.com/
+- [Peepal Consulting](https://opendev.agency/work/peepal-consulting/): Executive search firm. A neon-editorial site the team can run and publish to themselves. Live: https://peepalconsulting.com/
+- [Curreca Pharma](https://opendev.agency/work/curreca/): Pharmaceuticals · Healthcare. A modern corporate website that communicates innovation, strengthens credibility and simplifies access to healthcare solutions. Live: https://curreca.com/
+- [Elite Motors](https://opendev.agency/work/elite-motors/): Elite Group · Pre-owned luxury cars. One studio behind the website, the social feed and the shoots. Live: https://elitemotors.co.in/
+- [Home Shield](https://opendev.agency/work/homeshield/): uPVC windows & doors · Guwahati. A product site that sells durability with numbers, not adjectives. Live: https://homeshieldofficial.in/
+- [KŌH Studio](https://opendev.agency/work/koh-studio/): Slow-fashion label · Assam. A self-initiated GSAP site built to make slow fashion feel cinematic. Live: https://adi8yaa30.github.io/KOH-STUDIO/
+- [Canopy Northeast](https://opendev.agency/work/canopy-northeast/): Car, bike & scooter rentals. An animated landing page redesign built to move bookings. Live: https://adi8yaa30.github.io/canopy-northeast/
+- [OpenDev Lead Agent](https://opendev.agency/work/opendev-lead-agent/): In-house · AI system. An AI agent that scores leads against our ICP and runs email and Instagram outreach.
+
+## Guides
+
+- [How to Choose a Web Agency in India (2026 Checklist)](https://opendev.agency/resources/choose-web-development-agency-india/): A 2026 checklist for choosing a web development agency in India: what to verify, questions to ask, red flags, and how to compare quotes fairly.
+- [Website Cost in India 2026: Pricing Breakdown](https://opendev.agency/resources/website-cost-india/): What a website costs in India in 2026: price drivers by site type, yearly running costs, where it's safe to save, and how to compare quotes.
+- [Agency vs Freelancer vs In-House Developer (2026)](https://opendev.agency/resources/agency-vs-freelancer-vs-in-house/): Agency, freelancer or in-house developer? An honest comparison of cost, speed, skills, accountability and continuity, and when each is the right choice.
+
+## Company
+
+- [About OpenDev — Web & AI Studio in Guwahati, India](https://opendev.agency/about/): OpenDev is a web, app and AI development studio founded in Guwahati, India, in December 2025, with 10+ projects delivered for businesses in India.
+- [FAQ — Website, SaaS & AI Development](https://opendev.agency/faq/): Answers on website cost in India, SaaS MVP timelines, agency vs freelancer, working with US/UK clients and AI automation, from OpenDev in Guwahati.
+- [Work & Case Studies — OpenDev | Web, App & AI Agency](https://opendev.agency/work/): Case studies from OpenDev, a Guwahati web & AI agency: 9 websites, 3D experiences, SaaS and AI projects for brands across India.
+- [Services — Web, App & AI Development](https://opendev.agency/services/): OpenDev services: website development, UI/UX design, SaaS development, AI automation, mobile apps and custom software, from Guwahati, India.
+
+## Optional
+
+- [Full text of every page](https://opendev.agency/llms-full.txt): all page content as plain markdown.
