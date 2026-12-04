@@ -56,6 +56,6 @@ export const FAQ = (up) => ({
   ],
   start: [
     "How do I start a project with OpenDev?",
-    `Message us on <a href="${ORG.whatsapp}">WhatsApp</a> or email <a href="mailto:${ORG.email}">${ORG.email}</a> with a few lines about your business and what you need. We reply with questions, then a short call, then a written proposal with scope, timeline and price.`,
+    `Fill in the <a href="${up}contact/">enquiry form</a>, message us on <a href="${ORG.whatsapp}">WhatsApp</a>, or email <a href="mailto:${ORG.email}">${ORG.email}</a> with a few lines about your business and what you need. We reply with questions, then a short call, then a written proposal with scope, timeline and price.`,
   ],
 });
