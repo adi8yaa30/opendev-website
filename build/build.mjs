@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { layout, todos } from "./lib.mjs";
+import { layout, todos, enquiryDialog } from "./lib.mjs";
 import { workPage, casePages } from "./pages/work.mjs";
 import { extraPages, extraFiles } from "./pages/index.mjs";
 import { homeSections, homeJsonLd } from "./pages/home.mjs";
@@ -37,6 +37,7 @@ const inject = (html, name, content) => {
 let home = readFileSync(join(ROOT, "index.html"), "utf8");
 home = inject(home, "jsonld", "    " + homeJsonLd());
 home = inject(home, "home", homeSections());
+home = inject(home, "dialog", enquiryDialog(""));
 writeFileSync(join(ROOT, "index.html"), home);
 
 console.log(`built ${pages.length} pages`);

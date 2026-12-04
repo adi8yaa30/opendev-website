@@ -63,7 +63,7 @@
         <a href="../../about/" class="nav-link fx-target"><span class="nav-dot"></span>ABOUT</a>
         <a href="../../services/" class="nav-link fx-target"><span class="nav-dot"></span>SERVICES</a>
         <a href="../../work/" class="nav-link fx-target"><span class="nav-dot"></span>WORK</a>
-        <a href="https://www.instagram.com/opendev.co?igsh=MTFzNWdjcGdoYXk1bw==" class="btn-clip btn-ghost nav-cta fx-target" target="_blank" rel="noopener noreferrer" aria-label="Open OpenDev Instagram">
+        <a href="../../contact/" class="btn-clip btn-ghost nav-cta fx-target" data-open-enquiry aria-haspopup="dialog" aria-label="Connect now: open the enquiry form">
           <span class="btn-icon">+</span> CONNECT NOW
         </a>
       </nav>
@@ -250,6 +250,51 @@
       </div>
     </footer>
 
+
+    <dialog class="enq-dialog" id="enquiryDialog" aria-labelledby="enquiryDialogTitle">
+      <div class="enq-dialog-head">
+        <div>
+          <p class="enq-dialog-kicker">&gt; CONNECT NOW<span class="terminal-cursor">_</span></p>
+          <h2 class="enq-dialog-title" id="enquiryDialogTitle">Start a <span class="title-accent">project</span></h2>
+        </div>
+        <button type="button" class="enq-dialog-close" data-close-enquiry aria-label="Close the enquiry form">×</button>
+      </div>
+      
+        <form class="enq" name="enquiry" method="POST" action="../../thanks/" data-netlify="true" netlify-honeypot="bot-field" data-enquiry novalidate>
+          <input type="hidden" name="form-name" value="enquiry" />
+          <input type="hidden" name="source" value="" data-source />
+          <p class="enq-hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+          <div class="enq-field">
+            <label for="modal-name">Name</label>
+            <input id="modal-name" name="name" type="text" autocomplete="name" required maxlength="120" />
+          </div>
+          <div class="enq-field">
+            <label for="modal-email">Email</label>
+            <input id="modal-email" name="email" type="email" autocomplete="email" required maxlength="160" />
+          </div>
+          <div class="enq-field">
+            <label for="modal-phone">Phone / WhatsApp <span class="enq-opt">optional</span></label>
+            <input id="modal-phone" name="phone" type="tel" autocomplete="tel" maxlength="40" />
+          </div>
+          <div class="enq-field">
+            <label for="modal-service">What do you need?</label>
+            <select id="modal-service" name="service" required>
+              <option value="" selected disabled>Choose one</option>
+              <option>Website</option><option>UI/UX design</option><option>SaaS / web app</option><option>AI automation</option><option>Mobile app</option><option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="enq-field enq-full">
+            <label for="modal-message">Tell us about the project</label>
+            <textarea id="modal-message" name="message" rows="5" required maxlength="4000" placeholder="What you're building, who it's for, and any timeline."></textarea>
+          </div>
+          <div class="enq-actions enq-full">
+            <button type="submit" class="btn-clip btn-primary fx-target"><span class="btn-icon">▸</span> SEND ENQUIRY</button>
+            <p class="enq-note">Goes straight to <a href="mailto:contact@opendev.agency">contact@opendev.agency</a>. We reply with questions, then a short call and a fixed written quote.</p>
+          </div>
+          <p class="enq-status enq-full" role="status" aria-live="polite"></p>
+        </form>
+      <p class="enq-dialog-alt">Prefer chat? <a href="https://wa.me/919101443253" target="_blank" rel="noopener noreferrer">WhatsApp us</a> · <a href="https://www.instagram.com/opendev.co" target="_blank" rel="noopener noreferrer">Instagram</a></p>
+    </dialog>
     <script defer src="../../work/work.js"></script>
     <script defer src="../../forms.js"></script>
   </body>
