@@ -1,7 +1,7 @@
 // Homepage: answer-ready sections + JSON-LD, injected into the hand-written index.html between
 // <!-- build:home --> … <!-- /build:home --> and <!-- build:jsonld --> … <!-- /build:jsonld -->.
 import { SITE, ORG, SERVICES, INDUSTRIES } from "../site.mjs";
-import { esc, pad, orgNode, serviceNode, faqNode, ORG_ID, WEBSITE_ID } from "../lib.mjs";
+import { esc, pad, orgNode, serviceNode, faqNode, enquiryForm, ORG_ID, WEBSITE_ID } from "../lib.mjs";
 import { FAQ } from "./faqs.mjs";
 import { projects } from "./work.mjs";
 
@@ -125,9 +125,12 @@ export function homeSections() {
                 <li><a class="fx-target" href="resources/agency-vs-freelancer-vs-in-house/">Agency vs freelancer vs in-house</a></li>
               </ul></nav>
             </div>
+            <div class="h-form h-reveal" id="enquire">
+              ${enquiryForm({ up: "", id: "home", source: "/" })}
+            </div>
             <div class="h-cta h-reveal">
-              <a href="${ORG.whatsapp}" class="btn-clip btn-primary fx-target" target="_blank" rel="noopener noreferrer">CHAT ON WHATSAPP <span class="chat-dot">●</span></a>
-              <a href="mailto:${ORG.email}" class="btn-clip btn-outline fx-target"><span class="btn-icon">+</span> ${esc(ORG.email.toUpperCase())}</a>
+              <a href="${ORG.whatsapp}" class="btn-clip btn-outline fx-target" target="_blank" rel="noopener noreferrer">CHAT ON WHATSAPP <span class="chat-dot">●</span></a>
+              <a href="mailto:${ORG.email}" class="meta-email fx-target">${esc(ORG.email)}</a>
             </div>
           </div>
         </div>

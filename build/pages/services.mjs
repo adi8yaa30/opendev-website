@@ -5,6 +5,7 @@ import { FAQ, timelineNote } from "./faqs.mjs";
 import { projects } from "./work.mjs";
 
 const svc = (slug) => SERVICES.find((s) => s.slug === slug);
+const FORM_SERVICE = { "web-development": "Website", "ui-ux-design": "UI/UX design", "saas-development": "SaaS / web app", "ai-automation": "AI automation" };
 const work = (up, slugs) =>
   linkCards(
     slugs.map((s) => projects.find((p) => p.slug === s)).filter(Boolean).map((p) => ({ href: `work/${p.slug}/`, name: p.name, desc: p.outcome })),
@@ -36,7 +37,7 @@ ${hero({ index: `SERVICES / ${s.name.toUpperCase()}`, kicker: "OpenDev service",
       <section class="w-wrap c-intro">${answer(ans)}</section>
 ${sections(up).map(([label, heading, inner]) => block(++n, label, heading, inner)).join("\n")}
 ${block(++n, "FAQ", `${esc(s.name)} — questions`, faqHTML(f))}
-${cta(up)}`;
+${cta(up, undefined, { service: FORM_SERVICE[slug] })}`;
   return {
     path: `services/${slug}/`,
     nav: "services",

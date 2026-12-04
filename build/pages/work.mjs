@@ -1,7 +1,7 @@
 // /work/ archive + /work/<slug>/ case studies, pre-rendered from projects.json.
 // Markup mirrors work/work.js exactly so the JS can adopt it without re-rendering.
 import { readFileSync } from "node:fs";
-import { esc, pad, todo, clip, ORG_ID } from "../lib.mjs";
+import { esc, pad, todo, clip, cta, ORG_ID } from "../lib.mjs";
 import { SITE, ORG, INDUSTRIES } from "../site.mjs";
 
 const data = JSON.parse(readFileSync(new URL("../../projects.json", import.meta.url)));
@@ -207,28 +207,11 @@ export function workPage() {
       numberOfItems: n,
       itemListElement: projects.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}/work/${p.slug}/`, name: p.name })),
     }, ...projects.map(creativeWork)],
-    body: body + ctaBlock(up),
+    body: body + cta(up),
     sitemap: { priority: "0.9" },
   };
 }
 
-function ctaBlock(up) {
-  return `
-
-      <!-- CTA -->
-      <section class="w-cta w-wrap" aria-labelledby="ctaTitle">
-        <div class="section-index" data-type>04 / CONTACT</div>
-        <h2 class="w-cta-title" id="ctaTitle">Got a <span class="title-accent">project?</span></h2>
-        <p class="terminal terminal-lg" aria-label="Start transmission">
-          <span class="terminal-prefix">&gt; </span><span data-type>START TRANSMISSION</span><span class="terminal-cursor">_</span>
-        </p>
-        <div class="w-cta-actions">
-          <a href="${ORG.whatsapp}" class="btn-clip btn-primary fx-target" target="_blank" rel="noopener noreferrer" aria-label="Chat with OpenDev on WhatsApp">CHAT WITH US <span class="chat-dot">●</span></a>
-          <a href="${ORG.instagram}?igsh=MTFzNWdjcGdoYXk1bw==" class="btn-clip btn-outline fx-target" target="_blank" rel="noopener noreferrer" aria-label="Open OpenDev Instagram"><span class="btn-icon">+</span> INSTAGRAM</a>
-          <a class="meta-email fx-target" href="${up}services/">Explore our services →</a>
-        </div>
-      </section>`;
-}
 
 const block = (n, label, inner, heading) => `
     <section class="c-block w-wrap">
@@ -320,7 +303,7 @@ export function casePages() {
       ogType: "article",
       crumbs: [{ name: "Home", path: "" }, { name: "Work", path: "work/" }, { name: p.name, path: `work/${p.slug}/` }],
       jsonld: [creativeWork(p)],
-      body: `<div id="case" data-prerendered="1">${hero}${body}${nextLink}</div>`,
+      body: `<div id="case" data-prerendered="1">${hero}${body}${cta(up, 'Want something <span class="title-accent">like this?</span>')}${nextLink}</div>`,
       sitemap: { priority: "0.7" },
     };
   });

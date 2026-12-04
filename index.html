@@ -392,9 +392,45 @@
                 <li><a class="fx-target" href="resources/agency-vs-freelancer-vs-in-house/">Agency vs freelancer vs in-house</a></li>
               </ul></nav>
             </div>
+            <div class="h-form h-reveal" id="enquire">
+              
+        <form class="enq" name="enquiry" method="POST" action="thanks/" data-netlify="true" netlify-honeypot="bot-field" data-enquiry novalidate>
+          <input type="hidden" name="form-name" value="enquiry" />
+          <input type="hidden" name="source" value="/" data-source />
+          <p class="enq-hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+          <div class="enq-field">
+            <label for="home-name">Name</label>
+            <input id="home-name" name="name" type="text" autocomplete="name" required maxlength="120" />
+          </div>
+          <div class="enq-field">
+            <label for="home-email">Email</label>
+            <input id="home-email" name="email" type="email" autocomplete="email" required maxlength="160" />
+          </div>
+          <div class="enq-field">
+            <label for="home-phone">Phone / WhatsApp <span class="enq-opt">optional</span></label>
+            <input id="home-phone" name="phone" type="tel" autocomplete="tel" maxlength="40" />
+          </div>
+          <div class="enq-field">
+            <label for="home-service">What do you need?</label>
+            <select id="home-service" name="service" required>
+              <option value="" selected disabled>Choose one</option>
+              <option>Website</option><option>UI/UX design</option><option>SaaS / web app</option><option>AI automation</option><option>Mobile app</option><option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="enq-field enq-full">
+            <label for="home-message">Tell us about the project</label>
+            <textarea id="home-message" name="message" rows="5" required maxlength="4000" placeholder="What you're building, who it's for, and any timeline."></textarea>
+          </div>
+          <div class="enq-actions enq-full">
+            <button type="submit" class="btn-clip btn-primary fx-target"><span class="btn-icon">▸</span> SEND ENQUIRY</button>
+            <p class="enq-note">Goes straight to <a href="mailto:contact@opendev.agency">contact@opendev.agency</a>. We reply with questions, then a short call and a fixed written quote.</p>
+          </div>
+          <p class="enq-status enq-full" role="status" aria-live="polite"></p>
+        </form>
+            </div>
             <div class="h-cta h-reveal">
-              <a href="https://wa.me/919101443253" class="btn-clip btn-primary fx-target" target="_blank" rel="noopener noreferrer">CHAT ON WHATSAPP <span class="chat-dot">●</span></a>
-              <a href="mailto:contact@opendev.agency" class="btn-clip btn-outline fx-target"><span class="btn-icon">+</span> CONTACT@OPENDEV.AGENCY</a>
+              <a href="https://wa.me/919101443253" class="btn-clip btn-outline fx-target" target="_blank" rel="noopener noreferrer">CHAT ON WHATSAPP <span class="chat-dot">●</span></a>
+              <a href="mailto:contact@opendev.agency" class="meta-email fx-target">contact@opendev.agency</a>
             </div>
           </div>
         </div>
@@ -407,5 +443,6 @@
     </a>
 
     <script src="script.js"></script>
+    <script defer src="forms.js"></script>
   </body>
 </html>

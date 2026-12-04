@@ -1,6 +1,6 @@
 // Location pages, About and FAQ.
 import { SITE, ORG, HOURS } from "../site.mjs";
-import { esc, block, answer, linkCards, steps, table, faqHTML, faqNode, orgNode, hero, cta, todo, confirm } from "../lib.mjs";
+import { esc, block, answer, linkCards, steps, table, faqHTML, faqNode, orgNode, hero, cta, todo, confirm, enquiryForm } from "../lib.mjs";
 import { FAQ } from "./faqs.mjs";
 import { projects } from "./work.mjs";
 
@@ -174,6 +174,57 @@ export function companyPages() {
         <p>See the <a href="${up}work/">work</a>, our <a href="${up}services/">services</a> or the <a href="${up}faq/">FAQ</a>.</p>`],
     ],
   }));
+
+  // ---------------- Contact ----------------
+  {
+    const up = "../";
+    const cf = [FAQ(up).start, FAQ(up).cost, FAQ(up).international];
+    pages.push({
+      path: "contact/",
+      nav: "",
+      title: "Contact OpenDev — Start a Web, App or AI Project",
+      description: "Start a project with OpenDev, a web, app and AI agency in Guwahati, India. Send an enquiry, message us on WhatsApp or email contact@opendev.agency.",
+      crumbs: [{ name: "Home", path: "" }, { name: "Contact", path: "contact/" }],
+      pageType: "ContactPage",
+      jsonld: [faqNode(cf, `${SITE}/contact/`)],
+      sitemap: { priority: "0.9" },
+      body: `
+${hero({ index: "CONTACT", kicker: "Start a project", h1: 'Start a <span class="title-accent">project</span>', lead: "Tell us what you're building. We'll reply with questions, then a short call and a fixed written quote." })}
+      <section class="w-wrap c-intro">${answer(`To start a project with <strong>OpenDev</strong>, send the form below, message us on <a href="${ORG.whatsapp}">WhatsApp</a> or email <a href="mailto:${ORG.email}">${ORG.email}</a>. We're a web, app and AI development agency in ${esc(ORG.city)}, India; pricing is on request, and every project gets a fixed written quote after a short call.`)}</section>
+      <section class="w-wrap c-contact" aria-label="Enquiry form">
+        <div class="w-cta-grid">
+          ${enquiryForm({ up, id: "contact" })}
+          <aside class="w-cta-direct" aria-label="Other ways to reach us">
+            <p class="w-cta-direct-h">Prefer to talk?</p>
+            <a href="${ORG.whatsapp}" class="btn-clip btn-outline fx-target" target="_blank" rel="noopener noreferrer">CHAT ON WHATSAPP <span class="chat-dot">●</span></a>
+            <a class="meta-email fx-target" href="mailto:${ORG.email}">${ORG.email}</a>
+            <a class="w-cta-work fx-target" href="${ORG.instagram}" target="_blank" rel="noopener noreferrer">Instagram @opendev.co →</a>
+            <p class="w-cta-direct-h" style="margin-top:14px">Based in</p>
+            <p class="c-contact-where">${esc(ORG.city)}, ${esc(ORG.region)}, ${esc(ORG.country)}. Working with clients across India and abroad.</p>
+          </aside>
+        </div>
+      </section>
+${block(1, "NEXT", "What happens next", steps([
+        ["You send the brief", "A few lines about your business and what you need is enough to start."],
+        ["We reply with questions", "Usually by email or WhatsApp, to understand scope and goals."],
+        ["A short call", "In person in Guwahati or on video, in a time that suits you."],
+        ["A fixed written quote", "Scope, timeline and price in writing, before any work starts."],
+      ]))}
+${block(2, "FAQ", "Questions", faqHTML(cf))}`,
+    });
+
+    pages.push({
+      path: "thanks/",
+      nav: "",
+      noindex: true,
+      title: "Thanks — your enquiry is in | OpenDev",
+      description: "Thanks for your enquiry. OpenDev will reply with a few questions, then set up a short call.",
+      crumbs: [{ name: "Home", path: "" }, { name: "Thanks", path: "thanks/" }],
+      body: `
+${hero({ index: "TRANSMISSION RECEIVED", kicker: "Enquiry sent", h1: 'Thanks — it\'s <span class="title-accent">with us</span>', lead: "We'll reply with a few questions, then set up a short call." })}
+      <section class="w-wrap c-intro">${answer(`Your enquiry has reached ${ORG.email}. Need us sooner? <a href="${ORG.whatsapp}">Message us on WhatsApp</a>. In the meantime, have a look at our <a href="${up}work/">work</a> or <a href="${up}services/">services</a>.`)}</section>`,
+    });
+  }
 
   // ---------------- FAQ ----------------
   const fq = (up) => {

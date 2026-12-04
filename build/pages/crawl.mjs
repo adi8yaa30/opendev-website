@@ -41,7 +41,8 @@ function mainOf(html) {
   return m ? m[1] : html;
 }
 
-export function crawlerFiles(pages) {
+export function crawlerFiles(allPages) {
+  const pages = allPages.filter((p) => !p.noindex);
   const files = [];
   const urls = [{ loc: SITE + "/", priority: "1.0" }, ...pages.map((p) => ({ loc: `${SITE}/${p.path}`, priority: (p.sitemap && p.sitemap.priority) || "0.6" }))];
 

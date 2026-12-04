@@ -1036,3 +1036,18 @@ h2.section-index, h3.section-index { font-weight: 400; }
 @media (max-width: 760px) {
   .w-footer .w-footer-cols { grid-template-columns: 1fr 1fr; gap: 26px 20px; }
 }
+
+/* CTA: enquiry form + direct contact */
+.w-cta-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 280px); gap: clamp(28px, 4vw, 64px); align-items: start; margin-top: 36px; max-width: 1080px; }
+.w-cta-direct { display: grid; gap: 14px; justify-items: start; padding-top: 26px; }
+.w-cta-direct-h { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--ink-faint); }
+.w-cta-direct .meta-email { font-size: 17px; }
+.w-cta-work { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-dim); }
+.w-cta-work:hover { color: var(--accent); }
+@media (max-width: 900px) {
+  .w-cta-grid { grid-template-columns: 1fr; }
+  .w-cta-direct { padding-top: 0; }
+}
+.c-contact { padding-bottom: clamp(32px, 4vw, 56px); }
+.c-contact .w-cta-grid { margin-top: 0; }
+.c-contact-where { font-size: 15px; line-height: 1.5; color: var(--ink-dim); max-width: 30ch; }

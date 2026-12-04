@@ -197,7 +197,7 @@ export function layout(p) {
     <title>${esc(p.title)}</title>
     <meta name="description" content="${esc(p.description)}" />
     <meta name="author" content="OpenDev" />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="robots" content="${p.noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1"}" />
     <meta name="theme-color" content="#02060f" />
     <link rel="canonical" href="${url}" />
     <link rel="icon" type="image/png" href="${up}favicon.png?v=2" />
@@ -282,6 +282,7 @@ ${p.crumbs ? `      <div class="w-wrap c-crumbs-wrap">${crumbsHTML(p.crumbs, up)
         <div class="w-footer-cols">
           ${FOOTER_COLS.map(([h, links]) => `<nav aria-label="${esc(h)}"><h2 class="w-footer-h">${esc(h)}</h2><ul>${links.map(([href, label]) => `<li><a class="fx-target" href="${up}${href}">${esc(label)}</a></li>`).join("")}</ul></nav>`).join("\n          ")}
           <nav aria-label="Contact"><h2 class="w-footer-h">Contact</h2><ul>
+            <li><a class="fx-target" href="${up}contact/">Enquiry form</a></li>
             <li><a class="fx-target" href="mailto:${ORG.email}">Email</a></li>
             <li><a class="fx-target" href="${ORG.whatsapp}" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
             <li><a class="fx-target" href="${ORG.instagram}" target="_blank" rel="noopener noreferrer">Instagram</a></li>${Object.entries(ORG.profiles).filter(([, v]) => v).map(([k, v]) => `
@@ -299,6 +300,7 @@ ${isWork ? `
     <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>` : ""}
     <script defer src="${up}work/work.js"></script>
+    <script defer src="${up}forms.js"></script>
   </body>
 </html>
 `;
@@ -318,16 +320,64 @@ export function hero({ index, kicker, h1, lead, meta }) {
       </section>`;
 }
 
-export function cta(up, heading = 'Got a <span class="title-accent">project?</span>') {
+// ---------- Enquiry form (Netlify Forms) ----------
+// One form name ("enquiry") everywhere, so every submission lands in the same Netlify inbox and
+// is emailed to the address set under Netlify → Forms → Form notifications. Static HTML so Netlify
+// detects it at deploy; forms.js submits it in place, and /thanks/ is the no-JavaScript fallback.
+export const SERVICE_OPTIONS = ["Website", "UI/UX design", "SaaS / web app", "AI automation", "Mobile app", "Not sure yet"];
+
+export function enquiryForm({ up, id = "enquiry", source = "", service = "" }) {
+  const f = (name) => `${id}-${name}`;
   return `
-      <section class="w-cta w-wrap" aria-labelledby="ctaTitle">
+        <form class="enq" name="enquiry" method="POST" action="${up}thanks/" data-netlify="true" netlify-honeypot="bot-field" data-enquiry novalidate>
+          <input type="hidden" name="form-name" value="enquiry" />
+          <input type="hidden" name="source" value="${esc(source)}" data-source />
+          <p class="enq-hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+          <div class="enq-field">
+            <label for="${f("name")}">Name</label>
+            <input id="${f("name")}" name="name" type="text" autocomplete="name" required maxlength="120" />
+          </div>
+          <div class="enq-field">
+            <label for="${f("email")}">Email</label>
+            <input id="${f("email")}" name="email" type="email" autocomplete="email" required maxlength="160" />
+          </div>
+          <div class="enq-field">
+            <label for="${f("phone")}">Phone / WhatsApp <span class="enq-opt">optional</span></label>
+            <input id="${f("phone")}" name="phone" type="tel" autocomplete="tel" maxlength="40" />
+          </div>
+          <div class="enq-field">
+            <label for="${f("service")}">What do you need?</label>
+            <select id="${f("service")}" name="service" required>
+              <option value=""${service ? "" : " selected"} disabled>Choose one</option>
+              ${SERVICE_OPTIONS.map((o) => `<option${o === service ? " selected" : ""}>${esc(o)}</option>`).join("")}
+            </select>
+          </div>
+          <div class="enq-field enq-full">
+            <label for="${f("message")}">Tell us about the project</label>
+            <textarea id="${f("message")}" name="message" rows="5" required maxlength="4000" placeholder="What you're building, who it's for, and any timeline."></textarea>
+          </div>
+          <div class="enq-actions enq-full">
+            <button type="submit" class="btn-clip btn-primary fx-target"><span class="btn-icon">▸</span> SEND ENQUIRY</button>
+            <p class="enq-note">Goes straight to <a href="mailto:${ORG.email}">${ORG.email}</a>. We reply with questions, then a short call and a fixed written quote.</p>
+          </div>
+          <p class="enq-status enq-full" role="status" aria-live="polite"></p>
+        </form>`;
+}
+
+export function cta(up, heading = 'Got a <span class="title-accent">project?</span>', { source = "", service = "" } = {}) {
+  return `
+      <section class="w-cta w-wrap" id="contact" aria-labelledby="ctaTitle">
         <div class="section-index">CONTACT</div>
         <h2 class="w-cta-title" id="ctaTitle">${heading}</h2>
         <p class="terminal terminal-lg"><span class="terminal-prefix">&gt; </span><span data-type>START TRANSMISSION</span><span class="terminal-cursor">_</span></p>
-        <div class="w-cta-actions">
-          <a href="${ORG.whatsapp}" class="btn-clip btn-primary fx-target" target="_blank" rel="noopener noreferrer">CHAT ON WHATSAPP <span class="chat-dot">●</span></a>
-          <a href="mailto:${ORG.email}" class="btn-clip btn-outline fx-target"><span class="btn-icon">+</span> EMAIL US</a>
-          <a class="meta-email fx-target" href="${up}work/">See our work →</a>
+        <div class="w-cta-grid">
+          ${enquiryForm({ up, id: "cta", source, service })}
+          <aside class="w-cta-direct" aria-label="Other ways to reach us">
+            <p class="w-cta-direct-h">Prefer to talk?</p>
+            <a href="${ORG.whatsapp}" class="btn-clip btn-outline fx-target" target="_blank" rel="noopener noreferrer">CHAT ON WHATSAPP <span class="chat-dot">●</span></a>
+            <a class="meta-email fx-target" href="mailto:${ORG.email}">${ORG.email}</a>
+            <a class="w-cta-work fx-target" href="${up}work/">See our work →</a>
+          </aside>
         </div>
       </section>`;
 }
