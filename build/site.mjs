@@ -10,10 +10,10 @@ export const BUILD_DATE = "2026-12-04"; // used as lastmod / dateModified
 export const ORG = {
   name: "OpenDev",
   legalName: null, // TODO: registered business name, if different from "OpenDev"
-  tagline: "Web, app and AI development agency based in Guwahati, India.",
+  tagline: "AEO, web and AI development agency for businesses worldwide.",
   // The one sentence every page and llms.txt repeats, so answer engines learn the entity.
   entity:
-    "OpenDev is a web, app and AI development agency based in Guwahati, Assam, India, building websites, SaaS products, mobile apps and AI automations for startups and businesses in India and worldwide.",
+    "OpenDev is an AEO, web and AI development agency that builds websites, SaaS products and AI automations designed to be found and cited in Google and AI answer engines like ChatGPT and Perplexity, for startups and businesses worldwide.",
   founded: "2025-12", // "Transmitting since Dec 2025" on the site
   foundedLabel: "December 2025",
   city: "Guwahati",
@@ -55,6 +55,12 @@ export const TIMELINES = {
 export const HOURS = { ist: "10:00–19:00 IST", confirmed: false };
 
 export const SERVICES = [
+  {
+    slug: "answer-engine-optimization",
+    name: "AEO (Answer Engine Optimization)",
+    short: "Get your business found, quoted and recommended in ChatGPT, Perplexity, Google AI Overviews and other AI answer engines.",
+    page: true,
+  },
   {
     slug: "web-development",
     name: "Website Development",

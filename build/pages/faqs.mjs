@@ -8,14 +8,22 @@ export const timelineNote = () => (TIMELINES.confirmed ? "" : (todo("confirm typ
 export const FAQ = (up) => ({
   whatIs: [
     "What does OpenDev do?",
-    `OpenDev is a web, app and AI development agency based in Guwahati, India. We design and build websites, SaaS products, mobile apps, custom software and AI automations for startups and businesses in India and worldwide. See our <a href="${up}services/">services</a> and <a href="${up}work/">case studies</a>.`,
+    `OpenDev is an AEO, web and AI development agency working with startups and businesses worldwide. We help companies get found and cited in Google and AI answer engines like ChatGPT and Perplexity (<a href="${up}services/answer-engine-optimization/">AEO</a>), and we design and build websites, SaaS products, mobile apps, custom software and AI automations. See our <a href="${up}services/">services</a> and <a href="${up}work/">case studies</a>.`,
+  ],
+  aeo: [
+    "What is AEO (answer engine optimization)?",
+    `AEO is making your website and content easy for AI answer engines (ChatGPT, Perplexity, Google AI Overviews, Gemini, Claude and Copilot) to read, understand and cite when people ask about your market. Where SEO aims for a ranked link, AEO aims for your business to be the source the AI quotes or recommends. Our guide <a href="${up}resources/what-is-aeo/">What is AEO?</a> explains how it works, and our <a href="${up}services/answer-engine-optimization/">AEO service</a> covers what we do.`,
+  ],
+  aeoVsSeo: [
+    "What is the difference between AEO and SEO?",
+    `SEO optimises pages to rank in a list of search results; AEO optimises content to be selected, quoted and cited inside an AI-generated answer. They share foundations (crawlable pages, speed, structured data and authority), so good AEO builds on good SEO. The difference is format: answer engines reward direct answers, clearly defined entities and consistent facts they can lift and attribute.`,
   ],
   where: [
     "Where is OpenDev based?",
-    `OpenDev is based in ${ORG.city}, ${ORG.region}, India, and works remotely with clients anywhere. Clients in Guwahati and the Northeast can meet us in person; everyone else works with us over video calls, WhatsApp and email.`,
+    `OpenDev is a remote-first studio, founded in ${ORG.city}, ${ORG.country}, that works with clients anywhere in the world over video calls, email and WhatsApp, with written updates and a staging link you can check at any time.`,
   ],
   cost: [
-    "How much does a website cost in India?",
+    "How much does a website cost?",
     `It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, pricing is on request: we send a fixed written quote after a short call. Our <a href="${up}resources/website-cost-india/">website cost guide</a> breaks this down.`,
   ],
   websiteTime: [
@@ -27,12 +35,12 @@ export const FAQ = (up) => ({
     `A focused SaaS MVP — sign-up, one core workflow, a dashboard and billing — typically takes ${TIMELINES.saasMvp}. The fastest way to shorten that is to cut scope to the one problem your first users will pay for, then iterate. See <a href="${up}services/saas-development/">SaaS development</a>.${timelineNote()}`,
   ],
   agencyVsFreelancer: [
-    "Why hire an Indian agency instead of a freelancer?",
-    `A freelancer is often the right call for a small, well-defined task. An agency is better when you need design, development and AI in one place, someone accountable for the whole result, and continuity if a person is unavailable. Indian agencies usually cost less than US, UK or Australian agencies for comparable work. Our <a href="${up}resources/agency-vs-freelancer-vs-in-house/">agency vs freelancer vs in-house guide</a> compares all three honestly.`,
+    "Why hire an agency instead of a freelancer?",
+    `A freelancer is often the right call for a small, well-defined task. An agency is better when you need design, development and AI in one place, someone accountable for the whole result, and continuity if a person is unavailable. Our <a href="${up}resources/agency-vs-freelancer-vs-in-house/">agency vs freelancer vs in-house guide</a> compares all three honestly.`,
   ],
   international: [
     "Do you work with clients in the US, UK and Australia?",
-    `Yes. We work fully remotely with clients outside India, with a daily overlap window for calls, written updates in between, and pricing in USD. Our page for <a href="${up}international-clients/">international clients</a> covers time zones, communication and payment.`,
+    `Yes. We work fully remotely with clients worldwide, with a daily overlap window for calls, written updates in between, and pricing in USD. Our page for <a href="${up}international-clients/">international clients</a> covers time zones, communication and payment.`,
   ],
   aiSmb: [
     "What is AI automation for small businesses?",
@@ -52,7 +60,7 @@ export const FAQ = (up) => ({
   ],
   seo: [
     "Will my website be SEO-friendly?",
-    `Yes. Every site we build ships with technical SEO foundations: fast pages, clean semantic HTML that works without JavaScript, unique titles and descriptions, structured data (schema.org), a sitemap and image alt text. That's also what makes a site readable to AI assistants like ChatGPT and Perplexity.`,
+    `Yes. Every site we build ships with technical SEO foundations: fast pages, clean semantic HTML that works without JavaScript, unique titles and descriptions, structured data (schema.org), a sitemap and image alt text. That's also the foundation of <a href="${up}services/answer-engine-optimization/">AEO</a>: it's what makes a site readable and quotable for AI assistants like ChatGPT and Perplexity.`,
   ],
   start: [
     "How do I start a project with OpenDev?",

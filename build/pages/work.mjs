@@ -124,7 +124,7 @@ export function workPage() {
         </h1>
         <div class="w-hero-foot">
           <p class="w-hero-sub">
-            Websites, 3D experiences &amp; AI systems built from Guwahati for brands that want to be remembered.
+            Websites, 3D experiences &amp; AI systems for brands that want to be found and remembered.
           </p>
           <p class="terminal" aria-label="Loading archive">
             <span class="terminal-prefix">&gt; </span><span data-type>LOADING ARCHIVE</span><span class="terminal-cursor">_</span>
@@ -197,7 +197,7 @@ export function workPage() {
     nav: "work",
     title: "Work & Case Studies — OpenDev | Web, App & AI Agency",
     ogTitle: "Work that Shipped — OpenDev case studies",
-    description: `Case studies from OpenDev, a Guwahati web & AI agency: ${n} websites, 3D experiences, SaaS and AI projects for brands across India.`,
+    description: `Case studies from OpenDev, an AEO, web & AI agency: ${n} websites, 3D experiences, SaaS and AI projects, each with the live site to check.`,
     crumbs: [{ name: "Home", path: "" }, { name: "Work", path: "work/" }],
     pageType: "CollectionPage",
     jsonld: [{
