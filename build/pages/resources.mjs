@@ -32,13 +32,65 @@ ${hero({ index: "RESOURCES / GUIDE", kicker: `Updated ${new Date(BUILD_DATE).toL
       <section class="w-wrap c-intro">${answer(ans)}</section>
 ${blocks(up).map(([label, heading, inner]) => block(++n, label, heading, inner)).join("\n")}
 ${f ? block(++n, "FAQ", "Questions", faqHTML(f)) : ""}
-      <section class="w-wrap c-intro"><p class="c-byline">Written by the team at <a href="${up}about/">OpenDev</a>, a web, app and AI development agency in ${esc(ORG.city)}, India. We build websites, SaaS products and AI automations; this guide is how we'd advise a friend.</p></section>
+      <section class="w-wrap c-intro"><p class="c-byline">Written by the team at <a href="${up}about/">OpenDev</a>, an AEO, web and AI development agency. We build websites, SaaS products and AI automations that get found; this guide is how we'd advise a friend.</p></section>
 ${cta(up)}`,
   };
 }
 
 export function resourcePages() {
   const pages = [];
+
+  // ---------------- What is AEO ----------------
+  pages.push(guide({
+    path: "resources/what-is-aeo/",
+    title: "What Is AEO? Answer Engine Optimization Guide (2026)",
+    description: "AEO (answer engine optimization) explained: how ChatGPT, Perplexity and Google AI Overviews choose sources, AEO vs SEO vs GEO, and a practical checklist.",
+    headline: "What is AEO? Answer engine optimization explained (2026)",
+    h1: 'What is <span class="title-accent">AEO?</span>',
+    lead: "How AI answer engines choose what to cite, how that differs from SEO, and a checklist you can work through this week.",
+    ans: `<strong>AEO (answer engine optimization)</strong> is structuring your website and content so AI answer engines (ChatGPT, Perplexity, Google AI Overviews and AI Mode, Gemini, Claude and Copilot) can find it, understand it and cite it in their answers. It builds on SEO, but the goal is to be quoted inside the answer rather than ranked in a list of links.`,
+    blocks: (up) => [
+      ["HOW IT WORKS", "How answer engines pick sources", `<p>Most answer engines pair a language model with live retrieval: they search an index (their own, Google's or Bing's), read a handful of pages, and write an answer that cites some of them. Three things follow from that:</p><ul>
+          <li><strong>If a crawler can't read your page, you can't be cited.</strong> Many AI crawlers don't run JavaScript, so content that only appears after scripts load can be invisible to them.</li>
+          <li><strong>Engines favour passages that answer the question on their own.</strong> A clear two-sentence answer near the top of a page is easier to lift than a point buried in the fifth paragraph.</li>
+          <li><strong>Engines cross-check.</strong> When your site, profiles and other websites describe your business the same way, you're a safer source to cite.</li>
+        </ul>`],
+      ["TERMS", "AEO vs SEO vs GEO", table(["Term", "What it optimises for", "Where it shows"], [
+        ["SEO (search engine optimization)", "Ranking pages in search results", "Google and Bing results pages"],
+        ["AEO (answer engine optimization)", "Being the direct answer or a cited source", "AI Overviews, ChatGPT, Perplexity, Gemini, voice assistants, featured snippets"],
+        ["GEO (generative engine optimization)", "Being mentioned and cited in AI-generated answers", "The same AI tools; GEO and AEO are often used interchangeably"],
+      ])],
+      ["CHECKLIST", "An AEO checklist", `<ol>
+          <li><strong>Make content readable without JavaScript.</strong> View the page source: if your main text isn't there, many crawlers won't see it either.</li>
+          <li><strong>Check robots.txt.</strong> Make sure you aren't blocking the crawlers answer engines use, such as OAI-SearchBot (ChatGPT search), PerplexityBot and ClaudeBot.</li>
+          <li><strong>Lead every key page with a direct answer</strong> in the first two or three sentences, then the detail.</li>
+          <li><strong>Write FAQs from real buyer questions</strong>, phrased the way people actually ask them.</li>
+          <li><strong>Add structured data:</strong> schema.org Organization, Service or Product, FAQPage, Article and BreadcrumbList, connected to each other.</li>
+          <li><strong>Use one consistent description</strong> of your business everywhere: site, social profiles, directories.</li>
+          <li><strong>Publish specifics:</strong> what you offer, who it's for, timelines, locations and how pricing works. Vague pages give an engine nothing to quote.</li>
+          <li><strong>Keep pages current</strong> and show when they were last updated.</li>
+          <li><strong>Add llms.txt</strong>, a plain-text map of your site. It's cheap to add, though few engines have confirmed they use it yet.</li>
+          <li><strong>Earn mentions elsewhere:</strong> reviews, directories, press and community answers that name you.</li>
+        </ol>`],
+      ["MEASURE", "How to measure AEO", `<ul>
+          <li><strong>Prompt tracking:</strong> list 20 to 50 questions your buyers ask, run them in each engine every month, and record whether you're mentioned or cited and how you're described.</li>
+          <li><strong>AI referral traffic:</strong> watch visits from chatgpt.com, perplexity.ai, gemini.google.com and copilot.microsoft.com in your analytics.</li>
+          <li><strong>Search Console:</strong> Google counts AI Overview appearances inside its normal web search reports rather than separating them, so treat it as a partial view.</li>
+        </ul>`],
+      ["OUR SITE", "What we did on our own site", `<p>Our homepage was an immersive, JavaScript-driven experience. We pre-rendered it so the text crawlers can read went from 142 to 983 words, added a connected schema.org graph to every page, rewrote service pages to lead with answers, and published llms.txt. The full approach is on our <a href="${up}services/answer-engine-optimization/">AEO service page</a>.</p>`],
+      ["NEXT", "Keep reading", linkCards([
+        { href: "services/answer-engine-optimization/", name: "OpenDev AEO service", desc: "What an AEO project includes." },
+        { href: "services/web-development/", name: "Website development", desc: "Sites built AEO-ready from day one." },
+        { href: "international-clients/", name: "For international clients", desc: "How we work across time zones." },
+      ], up)],
+    ],
+    faqs: (up) => [
+      ["Is AEO replacing SEO?", "No. Answer engines still depend on pages they can crawl, trust and understand, which is what SEO builds. AEO adds a layer on top: content shaped so it can be quoted, and facts consistent enough to be trusted."],
+      ["How long does AEO take to work?", "Technical fixes can be picked up as soon as crawlers revisit, often within weeks. Consistent citations depend on your content, your competition and how often each engine refreshes, so measure monthly."],
+      ["Can anyone guarantee a citation in ChatGPT or Google's AI Overviews?", "No. Answer engines choose sources themselves and change how they do it. Anyone promising a guaranteed placement is overselling."],
+      ["Does llms.txt help with AEO?", "Possibly, a little. It's a proposed standard and few engines have confirmed they read it, but it takes minutes to add and does no harm."],
+    ],
+  }));
 
   // ---------------- How to choose an agency ----------------
   pages.push(guide({
@@ -202,14 +254,15 @@ export function resourcePages() {
     path: "resources/",
     nav: "",
     title: "Guides & Resources — OpenDev",
-    description: "Practical guides from OpenDev on choosing a web agency in India, website costs in 2026, and agency vs freelancer vs in-house.",
+    description: "Practical guides from OpenDev on AEO and AI search, choosing a web agency, website costs in 2026, and agency vs freelancer vs in-house.",
     crumbs: [{ name: "Home", path: "" }, { name: "Resources", path: "resources/" }],
     pageType: "CollectionPage",
     sitemap: { priority: "0.7" },
     body: `
 ${hero({ index: "RESOURCES", kicker: "Guides", h1: 'Guides &amp; <span class="title-accent">resources</span>', lead: "Straight, practical guides for buying websites, software and AI, from the people who build them." })}
-      <section class="w-wrap c-intro">${answer(`Practical guides from <strong>OpenDev</strong>, a web, app and AI development agency in Guwahati, India: how to choose an agency, what a website really costs, and when to hire an agency, a freelancer or an in-house team.`)}</section>
+      <section class="w-wrap c-intro">${answer(`Practical guides from <strong>OpenDev</strong>, an AEO, web and AI development agency: what AEO is and how to do it, how to choose an agency, what a website really costs, and when to hire an agency, a freelancer or an in-house team.`)}</section>
 ${block(1, "GUIDES", "Guides", linkCards([
+      { href: "resources/what-is-aeo/", name: "What is AEO? (2026)", desc: "Answer engine optimization explained, with a 10-point checklist." },
       { href: "resources/choose-web-development-agency-india/", name: "How to choose a web agency in India", desc: "The 2026 checklist: what to verify, questions to ask, red flags." },
       { href: "resources/website-cost-india/", name: "Website cost in India (2026)", desc: "Price drivers, recurring costs and where it's safe to save." },
       { href: "resources/agency-vs-freelancer-vs-in-house/", name: "Agency vs freelancer vs in-house", desc: "An honest comparison, including when not to hire an agency." },

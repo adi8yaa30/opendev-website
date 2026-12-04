@@ -7,6 +7,7 @@ import { projects } from "./work.mjs";
 const P = (slug) => projects.find((p) => p.slug === slug);
 const caseCards = (up, slugs) => linkCards(slugs.map(P).filter(Boolean).map((p) => ({ href: `work/${p.slug}/`, name: p.name, desc: `${p.client}. ${p.outcome}` })), up);
 const serviceCards = (up) => linkCards([
+  { href: "services/answer-engine-optimization/", name: "AEO agency", desc: "Get cited in ChatGPT, Perplexity and AI Overviews." },
   { href: "services/web-development/", name: "Website development", desc: "Custom, fast, SEO-ready websites." },
   { href: "services/ui-ux-design/", name: "UI/UX design", desc: "Interfaces and flows that make sense at first glance." },
   { href: "services/saas-development/", name: "SaaS development", desc: "MVPs and full SaaS products." },
@@ -108,14 +109,14 @@ export function companyPages() {
   const h = HOURS.confirmed ? "" : confirm(`working hours ${HOURS.ist} and evening call availability for US clients`);
   pages.push(page({
     path: "international-clients/",
-    title: "Hire an Indian Web & AI Agency (US/UK/AU) — OpenDev",
-    description: "OpenDev builds websites, SaaS and AI automation for US, UK and Australian clients from India: USD pricing, daily overlap hours, clear written updates.",
+    title: "AEO, Web & AI Agency for US, UK & AU Clients — OpenDev",
+    description: "OpenDev builds AEO-ready websites, SaaS and AI automation for clients in the US, UK and Australia: USD pricing, daily overlap hours, clear written updates.",
     index: "INTERNATIONAL",
     kicker: "US · UK · Australia",
     h1: 'For <span class="title-accent">international</span> clients',
     lead: "A design-and-build studio in India, priced in USD, with a daily overlap window and updates waiting for you every morning.",
     crumbs: [{ name: "Home", path: "" }, { name: "International clients", path: "international-clients/" }],
-    ans: `<strong>OpenDev</strong> is a web, app and AI development agency in India that works with clients in the US, UK, Australia and elsewhere. You get one studio for design, development and AI automation at Indian rates, quoted in USD, with a daily overlap window for calls, written progress updates, and code and accounts in your name.${h}`,
+    ans: `<strong>OpenDev</strong> is an AEO, web and AI development agency, based in India, that works with clients in the US, UK, Australia and elsewhere. You get one studio for AI-search visibility, design, development and AI automation at Indian rates, quoted in USD, with a daily overlap window for calls, written progress updates, and code and accounts in your name.${h}`,
     blocks: (up) => [
       ["TIME ZONES", "When we overlap", `<p>Our core hours are ${HOURS.ist} (UTC+5:30). Here's what that means for you in winter (standard time):</p>${table(["Your city", "Our core hours, your time", "Best call window"], [
         ["London (GMT)", "04:30–13:30", "09:00–13:30, your mornings"],
@@ -130,6 +131,7 @@ export function companyPages() {
           <li><strong>A weekly video call</strong> in your overlap window for decisions that need a conversation.</li>
         </ul>`],
       ["PRICING", "Pricing and payment", `<p>Pricing is on request. We quote in USD, as a fixed written price for a defined scope, after a short call in your overlap window. Payment terms and methods are set out in your quote.</p>`],
+      ["SERVICES", "What we do for international clients", serviceCards(up)],
       ["PROOF", "Work you can check", `<p>Every case study links to a live site, so you can judge the quality yourself before you talk to us.</p>${caseCards(up, ["kazi-network", "shree-shyam-group", "curreca", "peepal-consulting"])}`],
     ],
     faqs: (up) => [
@@ -144,16 +146,16 @@ export function companyPages() {
   pages.push(page({
     path: "about/",
     nav: "about",
-    title: "About OpenDev — Web & AI Studio in Guwahati, India",
-    description: "OpenDev is a web, app and AI development studio founded in Guwahati, India, in December 2025, with 10+ projects delivered for businesses in India.",
+    title: "About OpenDev — AEO, Web & AI Development Studio",
+    description: "OpenDev is an AEO, web and AI development studio founded in December 2025, with 10+ projects delivered, working remote-first with businesses worldwide.",
     index: "ABOUT",
     kicker: "The studio",
     h1: 'Beyond <span class="title-accent">development</span>',
-    lead: "A studio in Guwahati building digital products for businesses in India and worldwide.",
+    lead: "A remote-first studio building digital products that get found, for businesses worldwide.",
     crumbs: [{ name: "Home", path: "" }, { name: "About", path: "about/" }],
     pageType: "AboutPage",
     jsonld: [orgNode()],
-    ans: `<strong>OpenDev</strong> is a web, app and AI development agency founded in ${ORG.foundedLabel} in ${ORG.city}, ${ORG.region}, India. We design and build websites, SaaS products, mobile apps and AI automations for startups and businesses in India and worldwide, and have delivered ${ORG.projectsDelivered} projects so far.`,
+    ans: `<strong>OpenDev</strong> is an AEO, web and AI development agency founded in ${ORG.foundedLabel} in ${ORG.city}, ${ORG.country}. We help startups and businesses worldwide get found in Google and AI answer engines, and we design and build websites, SaaS products, mobile apps and AI automations. We've delivered ${ORG.projectsDelivered} projects so far.`,
     blocks: (up) => [
       ["STORY", "Why OpenDev exists", `<p>We don't chase trends or build websites for the sake of having one. We create digital products that solve problems, simplify operations and help businesses grow. Every project is designed with clarity, performance and long-term scalability in mind.</p>
         <p>We see the web as more than a platform: it's an evolving digital environment. Our process merges strategy, creativity and engineering to turn ideas into experiences built for the modern internet. That's why our own site is an experience rather than a page.</p>`],
@@ -162,7 +164,7 @@ export function companyPages() {
           <li><strong>Performance always.</strong> Fast experiences rank better and convert more.</li>
           <li><strong>Built to scale.</strong> Your product grows with your business.</li>
           <li><strong>AI ready.</strong> Automation where it creates real value.</li>
-          <li><strong>SEO-friendly.</strong> Visibility starts with a strong technical foundation.</li>
+          <li><strong>Found in search and AI.</strong> Every site is built to rank in Google and be cited by answer engines like ChatGPT and Perplexity.</li>
         </ul>`],
       ["PROCESS", "From brief to launch", steps([
         ["Strategy", "What the business needs, who it's for and what success looks like."],
@@ -183,14 +185,14 @@ export function companyPages() {
       path: "contact/",
       nav: "",
       title: "Contact OpenDev — Start a Web, App or AI Project",
-      description: "Start a project with OpenDev, a web, app and AI agency in Guwahati, India. Send an enquiry, message us on WhatsApp or email contact@opendev.agency.",
+      description: "Start a project with OpenDev, an AEO, web and AI agency working with clients worldwide. Send an enquiry, message us on WhatsApp or email us.",
       crumbs: [{ name: "Home", path: "" }, { name: "Contact", path: "contact/" }],
       pageType: "ContactPage",
       jsonld: [faqNode(cf, `${SITE}/contact/`)],
       sitemap: { priority: "0.9" },
       body: `
 ${hero({ index: "CONTACT", kicker: "Start a project", h1: 'Start a <span class="title-accent">project</span>', lead: "Tell us what you're building. We'll reply with questions, then a short call and a fixed written quote." })}
-      <section class="w-wrap c-intro">${answer(`To start a project with <strong>OpenDev</strong>, send the form below, message us on <a href="${ORG.whatsapp}">WhatsApp</a> or email <a href="mailto:${ORG.email}">${ORG.email}</a>. We're a web, app and AI development agency in ${esc(ORG.city)}, India; pricing is on request, and every project gets a fixed written quote after a short call.`)}</section>
+      <section class="w-wrap c-intro">${answer(`To start a project with <strong>OpenDev</strong>, send the form below, message us on <a href="${ORG.whatsapp}">WhatsApp</a> or email <a href="mailto:${ORG.email}">${ORG.email}</a>. We're an AEO, web and AI development agency working remote-first with clients worldwide; pricing is on request, and every project gets a fixed written quote after a short call.`)}</section>
       <section class="w-wrap c-contact" aria-label="Enquiry form">
         <div class="w-cta-grid">
           ${enquiryForm({ up, id: "contact" })}
@@ -199,15 +201,15 @@ ${hero({ index: "CONTACT", kicker: "Start a project", h1: 'Start a <span class="
             <a href="${ORG.whatsapp}" class="btn-clip btn-outline fx-target" target="_blank" rel="noopener noreferrer">CHAT ON WHATSAPP <span class="chat-dot">●</span></a>
             <a class="meta-email fx-target" href="mailto:${ORG.email}">${ORG.email}</a>
             <a class="w-cta-work fx-target" href="${ORG.instagram}" target="_blank" rel="noopener noreferrer">Instagram @opendev.co →</a>
-            <p class="w-cta-direct-h" style="margin-top:14px">Based in</p>
-            <p class="c-contact-where">${esc(ORG.city)}, ${esc(ORG.region)}, ${esc(ORG.country)}. Working with clients across India and abroad.</p>
+            <p class="w-cta-direct-h" style="margin-top:14px">Where we work</p>
+            <p class="c-contact-where">Remote-first, with clients anywhere. Our studio is in ${esc(ORG.city)}, ${esc(ORG.country)}.</p>
           </aside>
         </div>
       </section>
 ${block(1, "NEXT", "What happens next", steps([
         ["You send the brief", "A few lines about your business and what you need is enough to start."],
         ["We reply with questions", "Usually by email or WhatsApp, to understand scope and goals."],
-        ["A short call", "In person in Guwahati or on video, in a time that suits you."],
+        ["A short call", "On video, at a time that suits your time zone."],
         ["A fixed written quote", "Scope, timeline and price in writing, before any work starts."],
       ]))}
 ${block(2, "FAQ", "Questions", faqHTML(cf))}`,
@@ -233,7 +235,7 @@ ${hero({ index: "TRANSMISSION RECEIVED", kicker: "Enquiry sent", h1: 'Thanks —
       "About OpenDev": [F.whatIs, F.where, F.onlyWebsites, F.stack],
       "Pricing & timelines": [F.cost, F.websiteTime, F.mvpTime],
       "Working together": [F.agencyVsFreelancer, F.international, F.support, F.start],
-      "SEO & AI": [F.seo, F.aiSmb],
+      "AEO & AI search": [F.aeo, F.aeoVsSeo, F.seo, F.aiSmb],
     };
   };
   const upF = "../";
@@ -243,14 +245,14 @@ ${hero({ index: "TRANSMISSION RECEIVED", kicker: "Enquiry sent", h1: 'Thanks —
   pages.push({
     path: "faq/",
     nav: "",
-    title: "FAQ — Website, SaaS & AI Development | OpenDev",
-    description: "Answers on website cost in India, SaaS MVP timelines, agency vs freelancer, working with US/UK clients and AI automation, from OpenDev in Guwahati.",
+    title: "FAQ — AEO, Website, SaaS & AI Development | OpenDev",
+    description: "Answers on AEO and AI search, website cost, SaaS MVP timelines, agency vs freelancer, working with us from the US, UK or Australia, and AI automation.",
     crumbs: [{ name: "Home", path: "" }, { name: "FAQ", path: "faq/" }],
     jsonld: [faqNode(all, `${SITE}/faq/`)],
     sitemap: { priority: "0.8" },
     body: `
 ${hero({ index: "FAQ", kicker: "Straight answers", h1: 'Frequently asked <span class="title-accent">questions</span>', lead: "What clients ask us most, answered directly." })}
-      <section class="w-wrap c-intro">${answer(`<strong>OpenDev</strong> is a web, app and AI development agency in Guwahati, India. Below are direct answers to the questions we hear most, about cost, timelines, working with an Indian agency from abroad and AI automation. Still have a question? <a href="mailto:${ORG.email}">Email us</a>.`)}</section>
+      <section class="w-wrap c-intro">${answer(`<strong>OpenDev</strong> is an AEO, web and AI development agency working with clients worldwide. Below are direct answers to the questions we hear most, about AEO and AI search, cost, timelines, working with us remotely and AI automation. Still have a question? <a href="mailto:${ORG.email}">Email us</a>.`)}</section>
 ${Object.entries(groups).map(([g, list]) => block(++gi, g.toUpperCase(), esc(g), faqHTML(list))).join("\n")}
 ${cta(upF)}`,
   });

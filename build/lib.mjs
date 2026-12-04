@@ -48,8 +48,8 @@ export function orgNode() {
     foundingDate: ORG.founded,
     foundingLocation: { "@type": "Place", name: `${ORG.city}, ${ORG.region}, ${ORG.country}` },
     address,
-    areaServed: [{ "@type": "Country", name: "India" }, { "@type": "Place", name: "Worldwide" }],
-    knowsAbout: ["Website development", "UI/UX design", "SaaS development", "AI automation", "AI agents", "Mobile app development", "Custom software development", "Web animation", "Technical SEO"],
+    areaServed: [{ "@type": "Place", name: "Worldwide" }],
+    knowsAbout: ["Answer engine optimization (AEO)", "Generative engine optimization (GEO)", "AI search optimization", "Structured data", "Website development", "UI/UX design", "SaaS development", "AI automation", "AI agents", "Mobile app development", "Custom software development", "Web animation", "Technical SEO"],
     contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: ORG.email, telephone: ORG.phone, availableLanguage: ["English"] }],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
@@ -72,7 +72,7 @@ export function serviceNode(s, description) {
     description: description || s.short,
     url: s.page ? `${SITE}/services/${s.slug}/` : `${SITE}/services/#${s.slug}`,
     provider: { "@id": ORG_ID },
-    areaServed: [{ "@type": "Country", name: "India" }, { "@type": "Place", name: "Worldwide" }],
+    areaServed: [{ "@type": "Place", name: "Worldwide" }],
   };
 }
 
@@ -137,6 +137,7 @@ const NAV = [
 
 export const FOOTER_COLS = [
   ["Services", [
+    ["services/answer-engine-optimization/", "AEO agency"],
     ["services/web-development/", "Website development"],
     ["services/ui-ux-design/", "UI/UX design"],
     ["services/saas-development/", "SaaS development"],
@@ -150,9 +151,9 @@ export const FOOTER_COLS = [
     ["resources/", "Guides & resources"],
   ]],
   ["Where we work", [
-    ["web-development-agency-guwahati/", "Web development agency in Guwahati"],
-    ["web-development-agency-india/", "Web development agency in India"],
     ["international-clients/", "For US, UK & Australian clients"],
+    ["web-development-agency-india/", "Clients in India"],
+    ["web-development-agency-guwahati/", "Clients in Guwahati"],
   ]],
 ];
 
@@ -211,7 +212,7 @@ export function layout(p) {
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="${esc(p.ogAlt || p.title)}" />
-    <meta property="og:locale" content="en_IN" />
+    <meta property="og:locale" content="en_US" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${esc(p.ogTitle || p.title)}" />
     <meta name="twitter:description" content="${esc(p.description)}" />
@@ -325,7 +326,7 @@ export function hero({ index, kicker, h1, lead, meta }) {
 // One form name ("enquiry") everywhere, so every submission lands in the same Netlify inbox and
 // is emailed to the address set under Netlify → Forms → Form notifications. Static HTML so Netlify
 // detects it at deploy; forms.js submits it in place, and /thanks/ is the no-JavaScript fallback.
-export const SERVICE_OPTIONS = ["Website", "UI/UX design", "SaaS / web app", "AI automation", "Mobile app", "Not sure yet"];
+export const SERVICE_OPTIONS = ["AEO / AI search visibility", "Website", "UI/UX design", "SaaS / web app", "AI automation", "Mobile app", "Not sure yet"];
 
 export function enquiryForm({ up, id = "enquiry", source = "", service = "" }) {
   const f = (name) => `${id}-${name}`;

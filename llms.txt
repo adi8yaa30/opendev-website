@@ -1,8 +1,8 @@
 # OpenDev
 
-> OpenDev is a web, app and AI development agency based in Guwahati, Assam, India, building websites, SaaS products, mobile apps and AI automations for startups and businesses in India and worldwide.
+> OpenDev is an AEO, web and AI development agency that builds websites, SaaS products and AI automations designed to be found and cited in Google and AI answer engines like ChatGPT and Perplexity, for startups and businesses worldwide.
 
-OpenDev was founded in December 2025 in Guwahati, Assam, India. It has delivered 10+ projects across healthcare and pharma, recruitment, automotive retail, solar infrastructure, building materials, fashion, travel and creative media. It works in person in Guwahati and remotely with clients across India and abroad.
+OpenDev was founded in December 2025 in Guwahati, India, and works remote-first with clients worldwide. Its core service is AEO (answer engine optimization): getting businesses found and cited in ChatGPT, Perplexity, Google AI Overviews and other AI answer engines. It has delivered 10+ projects across healthcare and pharma, recruitment, automotive retail, solar infrastructure, building materials, fashion, travel and creative media.
 
 - Website: https://opendev.agency/
 - Email: contact@opendev.agency
@@ -13,6 +13,7 @@ OpenDev was founded in December 2025 in Guwahati, Assam, India. It has delivered
 
 ## Services
 
+- [AEO (Answer Engine Optimization)](https://opendev.agency/services/answer-engine-optimization/): Get your business found, quoted and recommended in ChatGPT, Perplexity, Google AI Overviews and other AI answer engines.
 - [Website Development](https://opendev.agency/services/web-development/): Custom, fast, SEO-ready websites: from one-page launches to multi-page brand and corporate sites.
 - [UI/UX Design](https://opendev.agency/services/ui-ux-design/): Research-led interface and experience design for websites, SaaS products and apps, handed off ready to build.
 - [SaaS Development](https://opendev.agency/services/saas-development/): MVPs and full SaaS products: dashboards, auth, billing and admin, built to grow past the first 100 users.
@@ -22,9 +23,9 @@ OpenDev was founded in December 2025 in Guwahati, Assam, India. It has delivered
 
 ## Where OpenDev works
 
-- [Web Development Agency in Guwahati, Assam](https://opendev.agency/web-development-agency-guwahati/): OpenDev is a Guwahati-based web, app and AI development agency building websites and digital products for businesses across Assam and Northeast India.
+- [AEO, Web & AI Agency for US, UK & AU Clients](https://opendev.agency/international-clients/): OpenDev builds AEO-ready websites, SaaS and AI automation for clients in the US, UK and Australia: USD pricing, daily overlap hours, clear written updates.
 - [Web & AI Development Agency in India](https://opendev.agency/web-development-agency-india/): OpenDev is an Indian web, app and AI development agency working remotely with businesses across India: fixed quotes, weekly progress, clear ownership.
-- [Hire an Indian Web & AI Agency (US/UK/AU)](https://opendev.agency/international-clients/): OpenDev builds websites, SaaS and AI automation for US, UK and Australian clients from India: USD pricing, daily overlap hours, clear written updates.
+- [Web Development Agency in Guwahati, Assam](https://opendev.agency/web-development-agency-guwahati/): OpenDev is a Guwahati-based web, app and AI development agency building websites and digital products for businesses across Assam and Northeast India.
 
 ## Case studies
 
@@ -40,16 +41,17 @@ OpenDev was founded in December 2025 in Guwahati, Assam, India. It has delivered
 
 ## Guides
 
+- [What Is AEO? Answer Engine Optimization Guide (2026)](https://opendev.agency/resources/what-is-aeo/): AEO (answer engine optimization) explained: how ChatGPT, Perplexity and Google AI Overviews choose sources, AEO vs SEO vs GEO, and a practical checklist.
 - [How to Choose a Web Agency in India (2026 Checklist)](https://opendev.agency/resources/choose-web-development-agency-india/): A 2026 checklist for choosing a web development agency in India: what to verify, questions to ask, red flags, and how to compare quotes fairly.
 - [Website Cost in India 2026: Pricing Breakdown](https://opendev.agency/resources/website-cost-india/): What a website costs in India in 2026: price drivers by site type, yearly running costs, where it's safe to save, and how to compare quotes.
 - [Agency vs Freelancer vs In-House Developer (2026)](https://opendev.agency/resources/agency-vs-freelancer-vs-in-house/): Agency, freelancer or in-house developer? An honest comparison of cost, speed, skills, accountability and continuity, and when each is the right choice.
 
 ## Company
 
-- [About OpenDev — Web & AI Studio in Guwahati, India](https://opendev.agency/about/): OpenDev is a web, app and AI development studio founded in Guwahati, India, in December 2025, with 10+ projects delivered for businesses in India.
-- [FAQ — Website, SaaS & AI Development](https://opendev.agency/faq/): Answers on website cost in India, SaaS MVP timelines, agency vs freelancer, working with US/UK clients and AI automation, from OpenDev in Guwahati.
-- [Work & Case Studies — OpenDev | Web, App & AI Agency](https://opendev.agency/work/): Case studies from OpenDev, a Guwahati web & AI agency: 9 websites, 3D experiences, SaaS and AI projects for brands across India.
-- [Services — Web, App & AI Development](https://opendev.agency/services/): OpenDev services: website development, UI/UX design, SaaS development, AI automation, mobile apps and custom software, from Guwahati, India.
+- [About OpenDev — AEO, Web & AI Development Studio](https://opendev.agency/about/): OpenDev is an AEO, web and AI development studio founded in December 2025, with 10+ projects delivered, working remote-first with businesses worldwide.
+- [FAQ — AEO, Website, SaaS & AI Development](https://opendev.agency/faq/): Answers on AEO and AI search, website cost, SaaS MVP timelines, agency vs freelancer, working with us from the US, UK or Australia, and AI automation.
+- [Work & Case Studies — OpenDev | Web, App & AI Agency](https://opendev.agency/work/): Case studies from OpenDev, an AEO, web & AI agency: 9 websites, 3D experiences, SaaS and AI projects, each with the live site to check.
+- [Services — AEO, Web, App & AI Development](https://opendev.agency/services/): OpenDev services for businesses worldwide: AEO, website development, UI/UX design, SaaS development, AI automation, mobile apps and custom software.
 
 ## Optional
 

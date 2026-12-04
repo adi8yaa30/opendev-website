@@ -80,7 +80,7 @@ Sitemap: ${SITE}/sitemap.xml
 
 > ${ORG.entity}
 
-OpenDev was founded in ${ORG.foundedLabel} in ${ORG.city}, ${ORG.region}, ${ORG.country}. It has delivered ${ORG.projectsDelivered} projects across healthcare and pharma, recruitment, automotive retail, solar infrastructure, building materials, fashion, travel and creative media. It works in person in Guwahati and remotely with clients across India and abroad.
+OpenDev was founded in ${ORG.foundedLabel} in ${ORG.city}, ${ORG.country}, and works remote-first with clients worldwide. Its core service is AEO (answer engine optimization): getting businesses found and cited in ChatGPT, Perplexity, Google AI Overviews and other AI answer engines. It has delivered ${ORG.projectsDelivered} projects across healthcare and pharma, recruitment, automotive retail, solar infrastructure, building materials, fashion, travel and creative media.
 
 - Website: ${SITE}/
 - Email: ${ORG.email}
@@ -95,7 +95,7 @@ ${SERVICES.map((s) => `- [${s.name}](${s.page ? `${SITE}/services/${s.slug}/` : 
 
 ## Where OpenDev works
 
-${["web-development-agency-guwahati/", "web-development-agency-india/", "international-clients/"].map((path) => { const p = pages.find((x) => x.path === path); return p ? line(p) : ""; }).join("\n")}
+${["international-clients/", "web-development-agency-india/", "web-development-agency-guwahati/"].map((path) => { const p = pages.find((x) => x.path === path); return p ? line(p) : ""; }).join("\n")}
 
 ## Case studies
 
@@ -120,7 +120,7 @@ ${["about/", "faq/", "work/", "services/"].map((path) => { const p = pages.find(
   const homeHtml = readFileSync(new URL("index.html", ROOT), "utf8");
   const homeAbout = (homeHtml.match(/<section class="section section-about"[\s\S]*?<\/section>/) || [""])[0];
   const homeVideo = (homeHtml.match(/<p id="introVideoDesc"[\s\S]*?<\/p>/) || [""])[0];
-  const order = ["services/", "services/web-development/", "services/ui-ux-design/", "services/saas-development/", "services/ai-automation/", "about/", "web-development-agency-guwahati/", "web-development-agency-india/", "international-clients/", "faq/", "work/"];
+  const order = ["services/", "services/answer-engine-optimization/", "resources/what-is-aeo/", "services/web-development/", "services/ui-ux-design/", "services/saas-development/", "services/ai-automation/", "about/", "international-clients/", "faq/", "work/", "web-development-agency-india/", "web-development-agency-guwahati/"];
   const sorted = [...order.map((o) => pages.find((p) => p.path === o)).filter(Boolean), ...pages.filter((p) => !order.includes(p.path))];
 
   const full = [`# OpenDev — full site content
@@ -132,7 +132,7 @@ Source: ${SITE}/ · Generated ${BUILD_DATE} · Contact: ${ORG.email}
 ---
 
 URL: ${SITE}/
-# OpenDev — Web, App & AI Development Agency in Guwahati, India
+# OpenDev — AEO, Web, App & AI Development Agency
 
 ${toMarkdown(homeAbout + homeSections())}
 

@@ -18,7 +18,7 @@ const strip = (s) => String(s).replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").tr
 const name = (path) => (path.replace(/\/$/, "") || "home").replace(/\//g, "-");
 
 // title/kicker per page, pulled from the page's own hero
-const cards = [{ file: "home", kicker: "WEB · APP · AI DEVELOPMENT", title: "OpenDev", sub: ORG.entity }];
+const cards = [{ file: "home", kicker: "AEO · WEB · AI DEVELOPMENT", title: "OpenDev", sub: ORG.entity }];
 for (const p of [workPage(), ...casePages(), ...extraPages()]) {
   const h1 = (p.body.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [, p.title])[1].replace(/<span class="sr-only">[\s\S]*?<\/span>/g, "");
   const proj = p.path.startsWith("work/") && p.path !== "work/" ? projects.find((x) => `work/${x.slug}/` === p.path) : null;

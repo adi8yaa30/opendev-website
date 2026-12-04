@@ -1,13 +1,13 @@
 # OpenDev — full site content
 
-> OpenDev is a web, app and AI development agency based in Guwahati, Assam, India, building websites, SaaS products, mobile apps and AI automations for startups and businesses in India and worldwide.
+> OpenDev is an AEO, web and AI development agency that builds websites, SaaS products and AI automations designed to be found and cited in Google and AI answer engines like ChatGPT and Perplexity, for startups and businesses worldwide.
 
 Source: https://opendev.agency/ · Generated 2026-12-04 · Contact: contact@opendev.agency
 
 ---
 
 URL: https://opendev.agency/
-# OpenDev — Web, App & AI Development Agency in Guwahati, India
+# OpenDev — AEO, Web, App & AI Development Agency
 
 ## Beyond Development
 
@@ -17,9 +17,10 @@ We see the web as more than a platform — it's an evolving digital environment.
 - 01 Design Futuristic interfaces, intuitive UX.
 - 02 Technology High-performance, scalable systems.
 - 03 Motion Fluid interactions that feel alive.
-## Web, app & AI
+## AEO, web & AI
 
-OpenDev is a web, app and AI development agency based in Guwahati, Assam, India, building websites, SaaS products, mobile apps and AI automations for startups and businesses in India and worldwide.
+OpenDev is an AEO, web and AI development agency that builds websites, SaaS products and AI automations designed to be found and cited in Google and AI answer engines like ChatGPT and Perplexity, for startups and businesses worldwide.
+- [AEO (Answer Engine Optimization) Get your business found, quoted and recommended in ChatGPT, Perplexity, Google AI Overviews and other AI answer engines.](https://opendev.agency/services/answer-engine-optimization/)
 - [Website Development Custom, fast, SEO-ready websites: from one-page launches to multi-page brand and corporate sites.](https://opendev.agency/services/web-development/)
 - [UI/UX Design Research-led interface and experience design for websites, SaaS products and apps, handed off ready to build.](https://opendev.agency/services/ui-ux-design/)
 - [SaaS Development MVPs and full SaaS products: dashboards, auth, billing and admin, built to grow past the first 100 users.](https://opendev.agency/services/saas-development/)
@@ -28,8 +29,8 @@ OpenDev is a web, app and AI development agency based in Guwahati, Assam, India,
 - [Custom Software Internal tools, portals and integrations built around how your business actually runs.](https://opendev.agency/services/#custom-software)
 ### Who we work with
 
-Startups launching their first product, growing businesses that have outgrown a template site, and established companies in India and abroad that want one studio to design, build and automate. [All services →](https://opendev.agency/services/)
-## Built in Guwahati
+Startups launching their first product, growing businesses that have outgrown a template site, and established companies anywhere in the world that want one studio to make them visible in AI search, then design, build and automate. [All services →](https://opendev.agency/services/)
+## By the numbers
 
 Founded : December 2025
 
@@ -37,11 +38,11 @@ Projects delivered : 10+
 
 Industries served : 8
 
-Based in : Guwahati, Assam
+Working model : Remote-first
 
-Serving : India & worldwide
+Serving : Clients worldwide
 
-OpenDev was founded in December 2025 in Guwahati, the gateway to Northeast India. We work in person with clients across Assam and remotely with businesses everywhere else. [About the studio →](https://opendev.agency/about/)
+OpenDev was founded in December 2025 and works remote-first with businesses worldwide: written updates, a staging link you can check at any time, and calls in your time zone. [About the studio →](https://opendev.agency/about/)
 ## Who we've built for
 
 - Healthcare & pharma [Curreca Pharma →](https://opendev.agency/work/curreca/)
@@ -58,23 +59,27 @@ Plus our own [AI lead agent](https://opendev.agency/work/opendev-lead-agent/), w
 
 ### What does OpenDev do?
 
-OpenDev is a web, app and AI development agency based in Guwahati, India. We design and build websites, SaaS products, mobile apps, custom software and AI automations for startups and businesses in India and worldwide. See our [services](https://opendev.agency/services/) and [case studies](https://opendev.agency/work/).
+OpenDev is an AEO, web and AI development agency working with startups and businesses worldwide. We help companies get found and cited in Google and AI answer engines like ChatGPT and Perplexity ([AEO](https://opendev.agency/services/answer-engine-optimization/)), and we design and build websites, SaaS products, mobile apps, custom software and AI automations. See our [services](https://opendev.agency/services/) and [case studies](https://opendev.agency/work/).
 
-### How much does a website cost in India?
+### What is AEO (answer engine optimization)?
+
+AEO is making your website and content easy for AI answer engines (ChatGPT, Perplexity, Google AI Overviews, Gemini, Claude and Copilot) to read, understand and cite when people ask about your market. Where SEO aims for a ranked link, AEO aims for your business to be the source the AI quotes or recommends. Our guide [What is AEO?](https://opendev.agency/resources/what-is-aeo/) explains how it works, and our [AEO service](https://opendev.agency/services/answer-engine-optimization/) covers what we do.
+
+### What is the difference between AEO and SEO?
+
+SEO optimises pages to rank in a list of search results; AEO optimises content to be selected, quoted and cited inside an AI-generated answer. They share foundations (crawlable pages, speed, structured data and authority), so good AEO builds on good SEO. The difference is format: answer engines reward direct answers, clearly defined entities and consistent facts they can lift and attribute.
+
+### Do you work with clients in the US, UK and Australia?
+
+Yes. We work fully remotely with clients worldwide, with a daily overlap window for calls, written updates in between, and pricing in USD. Our page for [international clients](https://opendev.agency/international-clients/) covers time zones, communication and payment.
+
+### How much does a website cost?
 
 It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, pricing is on request: we send a fixed written quote after a short call. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) breaks this down.
 
 ### How long does a SaaS MVP take?
 
 A focused SaaS MVP — sign-up, one core workflow, a dashboard and billing — typically takes 8–12 weeks. The fastest way to shorten that is to cut scope to the one problem your first users will pay for, then iterate. See [SaaS development](https://opendev.agency/services/saas-development/).
-
-### Why hire an Indian agency instead of a freelancer?
-
-A freelancer is often the right call for a small, well-defined task. An agency is better when you need design, development and AI in one place, someone accountable for the whole result, and continuity if a person is unavailable. Indian agencies usually cost less than US, UK or Australian agencies for comparable work. Our [agency vs freelancer vs in-house guide](https://opendev.agency/resources/agency-vs-freelancer-vs-in-house/) compares all three honestly.
-
-### Do you work with clients in the US, UK and Australia?
-
-Yes. We work fully remotely with clients outside India, with a daily overlap window for calls, written updates in between, and pricing in USD. Our page for [international clients](https://opendev.agency/international-clients/) covers time zones, communication and payment.
 
 ### What is AI automation for small businesses?
 
@@ -85,22 +90,23 @@ AI automation means using AI models and workflow tools to handle repetitive work
 
 ### Services
 
+- [AEO agency](https://opendev.agency/services/answer-engine-optimization/)
 - [Website development](https://opendev.agency/services/web-development/)
 - [UI/UX design](https://opendev.agency/services/ui-ux-design/)
 - [SaaS development](https://opendev.agency/services/saas-development/)
 - [AI automation & agents](https://opendev.agency/services/ai-automation/)
-### Where we work
+### Working with us
 
-- [Web development agency in Guwahati](https://opendev.agency/web-development-agency-guwahati/)
-- [Web development agency in India](https://opendev.agency/web-development-agency-india/)
 - [For US, UK & Australian clients](https://opendev.agency/international-clients/)
+- [Start a project](https://opendev.agency/contact/)
+- [FAQ](https://opendev.agency/faq/)
 ### Guides
 
-- [How to choose a web agency in India](https://opendev.agency/resources/choose-web-development-agency-india/)
-- [Website cost in India (2026)](https://opendev.agency/resources/website-cost-india/)
+- [What is AEO? (2026 guide)](https://opendev.agency/resources/what-is-aeo/)
 - [Agency vs freelancer vs in-house](https://opendev.agency/resources/agency-vs-freelancer-vs-in-house/)
+- [What a website costs (2026)](https://opendev.agency/resources/website-cost-india/)
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -113,13 +119,14 @@ Homepage film: Brand film, about 10 seconds, black and white: a mountain peak br
 URL: https://opendev.agency/services/
 
 What we do
-# Web, app & AI services
+# AEO, web & AI services
 
-Six things we do well, often in combination: a website, the product behind it and the automations that run it.
+Seven things we do well, often in combination: visibility in AI search, a website, the product behind it and the automations that run it.
 
-OpenDev offers website development, UI/UX design, SaaS development, AI automation and agents, mobile apps and custom software. We're a studio in Guwahati, India, working with startups and businesses in India and worldwide, and most projects combine two or more of these.
+OpenDev offers AEO (answer engine optimization), website development, UI/UX design, SaaS development, AI automation and agents, mobile apps and custom software. We're a remote-first studio working with startups and businesses worldwide, and most projects combine two or more of these.
 ## Core services
 
+- [AEO (Answer Engine Optimization) Get your business found, quoted and recommended in ChatGPT, Perplexity, Google AI Overviews and other AI answer engines.](https://opendev.agency/services/answer-engine-optimization/)
 - [Website Development Custom, fast, SEO-ready websites: from one-page launches to multi-page brand and corporate sites.](https://opendev.agency/services/web-development/)
 - [UI/UX Design Research-led interface and experience design for websites, SaaS products and apps, handed off ready to build.](https://opendev.agency/services/ui-ux-design/)
 - [SaaS Development MVPs and full SaaS products: dashboards, auth, billing and admin, built to grow past the first 100 users.](https://opendev.agency/services/saas-development/)
@@ -134,9 +141,9 @@ Cross-platform mobile apps for iOS and Android that share one codebase with your
 Internal tools, portals and integrations built around how your business actually runs. Typical examples are owner dashboards, booking and order management, and integrations that connect WhatsApp, email, sheets and CRMs. Pricing on request.
 ## Where we work
 
-- [Guwahati & Northeast India In-person meetings, local market knowledge.](https://opendev.agency/web-development-agency-guwahati/)
-- [Across India Remote projects for businesses in every state.](https://opendev.agency/web-development-agency-india/)
+Anywhere. We're remote-first, with written updates, a staging link you can check at any time and calls in your time zone.
 - [US, UK & Australia USD pricing, overlap hours, clear communication.](https://opendev.agency/international-clients/)
+- [Start a project Send a brief and get a fixed written quote.](https://opendev.agency/contact/)
 ## Questions about our services
 
 ### Do you only build websites?
@@ -156,7 +163,173 @@ Yes. Some clients work with us on a retainer, for example Elite Motors, where we
 Fill in the [enquiry form](https://opendev.agency/contact/), message us on [WhatsApp](https://wa.me/919101443253), or email [contact@opendev.agency](mailto:contact@opendev.agency) with a few lines about your business and what you need. We reply with questions, then a short call, then a written proposal with scope, timeline and price.
 ## Got a project?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+
+Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
+
+Prefer to talk? [CHAT ON WHATSAPP ●](https://wa.me/919101443253) [contact@opendev.agency](mailto:contact@opendev.agency) [See our work →](https://opendev.agency/work/)
+
+---
+
+URL: https://opendev.agency/services/answer-engine-optimization/
+
+OpenDev service
+# AEO agency
+
+Answer engine optimization for businesses worldwide: we make your site the source ChatGPT, Perplexity and Google's AI Overviews can read, trust and cite.
+
+AEO (answer engine optimization) is making your website easy for AI answer engines like ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews to read, understand and cite when people ask about your market. OpenDev is an AEO agency : we check how AI assistants describe you today, fix what stops them reading your site, rewrite key pages into clear, quotable answers and add structured data, for businesses anywhere in the world.
+## What you get
+
+- AI visibility audit: we ask ChatGPT, Perplexity, Gemini and Google the questions your buyers ask, and record who gets cited and how you're described.
+- Crawlability for AI bots: content that's in the HTML without JavaScript, robots.txt rules that let answer-engine crawlers in, fast pages and a clean sitemap.
+- Structured data: a connected schema.org graph (Organization, Service, FAQPage, Article, BreadcrumbList) so engines know who you are and what you offer.
+- Answer-first content: every key page opens with a direct, quotable answer, followed by FAQs written from real buyer questions.
+- Entity consistency: one clear description of your business, repeated the same way across your site, profiles and listings.
+- llms.txt: a plain-text map of your site for language models.
+- Measurement: a fixed set of prompts re-checked every month, so you can see how mentions and citations change.
+## We did it to our own site first
+
+Our own site started as an immersive, JavaScript-driven experience: great for people, nearly invisible to AI crawlers that don't run JavaScript. We rebuilt it for AEO:
+- Pre-rendered pages, so the homepage went from 142 to 983 words readable without JavaScript, and case studies from 53 to 437.
+- A connected schema.org graph on every page, validated with zero errors.
+- Answer-first service pages, FAQs and guides like [What is AEO?](https://opendev.agency/resources/what-is-aeo/)
+- A robots.txt that welcomes AI crawlers, plus [llms.txt](https://opendev.agency/llms.txt) and a full-text llms-full.txt.
+
+You're reading the result, and every website we build now ships with the same foundations.
+## How AEO differs from SEO
+
+| | SEO | AEO |
+| Goal | Rank a page in a list of results | Be quoted, cited or recommended inside the answer |
+| Where it shows | Google and Bing results pages | ChatGPT, Perplexity, Google AI Overviews and AI Mode, Gemini, Claude, Copilot, voice assistants |
+| What gets rewarded | Relevance, authority, page experience | Direct answers, clear entities, consistent facts, structured data, plus SEO's foundations |
+| How you measure | Rankings, clicks, impressions | Mentions and citations for a set of prompts, AI referral traffic |
+## How an AEO project runs
+
+- 01
+### Audit
+
+Prompt tests across answer engines, a crawl as AI bots see it, and a schema and content review.
+- 02
+### Fix the foundations
+
+Rendering, robots.txt, sitemap, speed and structured data.
+- 03
+### Rewrite for answers
+
+Answer-first copy, FAQs and guides on the questions your buyers ask.
+- 04
+### Measure and iterate
+
+Monthly prompt tracking and AI referral traffic, then the next set of pages.
+## What it costs
+
+Pricing: on request. Every project gets a fixed written quote, in USD or INR, after a short discovery call.
+
+AEO is quoted as a one-off audit and fix, or as monthly work if you publish regularly. The price depends on the size of the site, how it's built and how much content needs rewriting.
+## Keep reading
+
+- [What is AEO? Answer engine optimization explained, with a checklist.](https://opendev.agency/resources/what-is-aeo/)
+- [Website development Custom, fast, SEO-ready websites.](https://opendev.agency/services/web-development/)
+- [For international clients Time zones, USD pricing, communication.](https://opendev.agency/international-clients/)
+## AEO (Answer Engine Optimization) — questions
+
+### What does an AEO agency do?
+
+An AEO agency makes your business easier for AI answer engines to find, understand and cite. In practice that means auditing what ChatGPT, Perplexity and Google's AI Overviews say about you, fixing technical blockers (JavaScript-only content, blocked crawlers, missing structured data), rewriting key pages so they open with direct answers, and tracking mentions over time.
+
+### What is the difference between AEO and SEO?
+
+SEO optimises pages to rank in a list of search results; AEO optimises content to be selected, quoted and cited inside an AI-generated answer. They share foundations (crawlable pages, speed, structured data and authority), so good AEO builds on good SEO. The difference is format: answer engines reward direct answers, clearly defined entities and consistent facts they can lift and attribute.
+
+### How long does AEO take to work?
+
+Technical fixes can be picked up as soon as crawlers revisit your pages, often within weeks. Being cited consistently depends on your content, your competition and how often each engine refreshes its sources, so we measure monthly rather than promise a date.
+
+### Can you guarantee my business will appear in ChatGPT?
+
+No, and no one honestly can. Answer engines choose sources themselves and change how they do it. What we can do is remove everything that stops them reading and trusting your site, and give them clear, quotable answers to use.
+
+### Do you work with clients in the US, UK and Australia?
+
+Yes. We work fully remotely with clients worldwide, with a daily overlap window for calls, written updates in between, and pricing in USD. Our page for [international clients](https://opendev.agency/international-clients/) covers time zones, communication and payment.
+## Got a project?
+
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+
+Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
+
+Prefer to talk? [CHAT ON WHATSAPP ●](https://wa.me/919101443253) [contact@opendev.agency](mailto:contact@opendev.agency) [See our work →](https://opendev.agency/work/)
+
+---
+
+URL: https://opendev.agency/resources/what-is-aeo/
+
+Updated December 2026
+# What is AEO?
+
+How AI answer engines choose what to cite, how that differs from SEO, and a checklist you can work through this week.
+
+AEO (answer engine optimization) is structuring your website and content so AI answer engines (ChatGPT, Perplexity, Google AI Overviews and AI Mode, Gemini, Claude and Copilot) can find it, understand it and cite it in their answers. It builds on SEO, but the goal is to be quoted inside the answer rather than ranked in a list of links.
+## How answer engines pick sources
+
+Most answer engines pair a language model with live retrieval: they search an index (their own, Google's or Bing's), read a handful of pages, and write an answer that cites some of them. Three things follow from that:
+- If a crawler can't read your page, you can't be cited. Many AI crawlers don't run JavaScript, so content that only appears after scripts load can be invisible to them.
+- Engines favour passages that answer the question on their own. A clear two-sentence answer near the top of a page is easier to lift than a point buried in the fifth paragraph.
+- Engines cross-check. When your site, profiles and other websites describe your business the same way, you're a safer source to cite.
+## AEO vs SEO vs GEO
+
+| Term | What it optimises for | Where it shows |
+| SEO (search engine optimization) | Ranking pages in search results | Google and Bing results pages |
+| AEO (answer engine optimization) | Being the direct answer or a cited source | AI Overviews, ChatGPT, Perplexity, Gemini, voice assistants, featured snippets |
+| GEO (generative engine optimization) | Being mentioned and cited in AI-generated answers | The same AI tools; GEO and AEO are often used interchangeably |
+## An AEO checklist
+
+- Make content readable without JavaScript. View the page source: if your main text isn't there, many crawlers won't see it either.
+- Check robots.txt. Make sure you aren't blocking the crawlers answer engines use, such as OAI-SearchBot (ChatGPT search), PerplexityBot and ClaudeBot.
+- Lead every key page with a direct answer in the first two or three sentences, then the detail.
+- Write FAQs from real buyer questions , phrased the way people actually ask them.
+- Add structured data: schema.org Organization, Service or Product, FAQPage, Article and BreadcrumbList, connected to each other.
+- Use one consistent description of your business everywhere: site, social profiles, directories.
+- Publish specifics: what you offer, who it's for, timelines, locations and how pricing works. Vague pages give an engine nothing to quote.
+- Keep pages current and show when they were last updated.
+- Add llms.txt , a plain-text map of your site. It's cheap to add, though few engines have confirmed they use it yet.
+- Earn mentions elsewhere: reviews, directories, press and community answers that name you.
+## How to measure AEO
+
+- Prompt tracking: list 20 to 50 questions your buyers ask, run them in each engine every month, and record whether you're mentioned or cited and how you're described.
+- AI referral traffic: watch visits from chatgpt.com, perplexity.ai, gemini.google.com and copilot.microsoft.com in your analytics.
+- Search Console: Google counts AI Overview appearances inside its normal web search reports rather than separating them, so treat it as a partial view.
+## What we did on our own site
+
+Our homepage was an immersive, JavaScript-driven experience. We pre-rendered it so the text crawlers can read went from 142 to 983 words, added a connected schema.org graph to every page, rewrote service pages to lead with answers, and published llms.txt. The full approach is on our [AEO service page](https://opendev.agency/services/answer-engine-optimization/).
+## Keep reading
+
+- [OpenDev AEO service What an AEO project includes.](https://opendev.agency/services/answer-engine-optimization/)
+- [Website development Sites built AEO-ready from day one.](https://opendev.agency/services/web-development/)
+- [For international clients How we work across time zones.](https://opendev.agency/international-clients/)
+## Questions
+
+### Is AEO replacing SEO?
+
+No. Answer engines still depend on pages they can crawl, trust and understand, which is what SEO builds. AEO adds a layer on top: content shaped so it can be quoted, and facts consistent enough to be trusted.
+
+### How long does AEO take to work?
+
+Technical fixes can be picked up as soon as crawlers revisit, often within weeks. Consistent citations depend on your content, your competition and how often each engine refreshes, so measure monthly.
+
+### Can anyone guarantee a citation in ChatGPT or Google's AI Overviews?
+
+No. Answer engines choose sources themselves and change how they do it. Anyone promising a guaranteed placement is overselling.
+
+### Does llms.txt help with AEO?
+
+Possibly, a little. It's a proposed standard and few engines have confirmed they read it, but it takes minutes to add and does no harm.
+
+Written by the team at [OpenDev](https://opendev.agency/about/), an AEO, web and AI development agency. We build websites, SaaS products and AI automations that get found; this guide is how we'd advise a friend.
+## Got a project?
+
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -169,7 +342,7 @@ URL: https://opendev.agency/services/web-development/
 OpenDev service
 # Website development
 
-Custom websites that load fast, read well on every device and turn visitors into enquiries, built from Guwahati for businesses across India and worldwide.
+Custom websites that load fast, read well on every device and turn visitors into enquiries, built for businesses worldwide.
 
 Website development is designing and building a site that loads fast, works on every device, can be found in Google and AI assistants, and turns visitors into enquiries. OpenDev builds custom websites, from one-page launches to multi-page corporate sites, either hand-coded or on a CMS your team can edit. A business website typically takes 3–6 weeks.
 ## What you get
@@ -206,7 +379,7 @@ Final checks on speed, SEO and devices, then go-live and handover.
 | Business website (5–10 pages) | 3–6 weeks | Most companies: services, about, work, contact |
 | Web app or portal | See SaaS development | Logins, dashboards, data |
 
-Pricing: on request. Every project gets a fixed written quote, in INR or USD, after a short discovery call.
+Pricing: on request. Every project gets a fixed written quote, in USD or INR, after a short discovery call.
 
 What moves the price most: number of unique page templates, custom animation or 3D, integrations (payments, bookings, CRM) and whether content is ready. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) explains each.
 ## Technology
@@ -222,13 +395,13 @@ We choose the stack per project rather than forcing one tool onto every site. HT
 - [Shree Shyam Group A 3D solar showroom you walk into before you ever read a spec sheet.](https://opendev.agency/work/shree-shyam-group/)
 ## Keep reading
 
+- [AEO (answer engine optimization) Get cited in ChatGPT, Perplexity and Google AI Overviews.](https://opendev.agency/services/answer-engine-optimization/)
 - [UI/UX design Interfaces and flows, handed off ready to build.](https://opendev.agency/services/ui-ux-design/)
-- [Website cost in India (2026) What drives the price, and what to budget.](https://opendev.agency/resources/website-cost-india/)
-- [Choosing an agency in India A 2026 checklist before you sign.](https://opendev.agency/resources/choose-web-development-agency-india/)
+- [What a website costs (2026) What drives the price, and what to budget.](https://opendev.agency/resources/website-cost-india/)
 - [For international clients Time zones, USD pricing, communication.](https://opendev.agency/international-clients/)
 ## Website Development — questions
 
-### How much does a website cost in India?
+### How much does a website cost?
 
 It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, pricing is on request: we send a fixed written quote after a short call. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) breaks this down.
 
@@ -238,7 +411,7 @@ A landing page typically takes 1–2 weeks and a multi-page business website 3�
 
 ### Will my website be SEO-friendly?
 
-Yes. Every site we build ships with technical SEO foundations: fast pages, clean semantic HTML that works without JavaScript, unique titles and descriptions, structured data (schema.org), a sitemap and image alt text. That's also what makes a site readable to AI assistants like ChatGPT and Perplexity.
+Yes. Every site we build ships with technical SEO foundations: fast pages, clean semantic HTML that works without JavaScript, unique titles and descriptions, structured data (schema.org), a sitemap and image alt text. That's also the foundation of [AEO](https://opendev.agency/services/answer-engine-optimization/): it's what makes a site readable and quotable for AI assistants like ChatGPT and Perplexity.
 
 ### Can I update the website myself?
 
@@ -249,7 +422,7 @@ Yes, if you want to. For sites that change often we build on a CMS with locked, 
 Yes. A redesign starts with what already works (pages that rank or convert) so you don't lose it. Our [Canopy Northeast](https://opendev.agency/work/canopy-northeast/) landing page redesign is an example.
 ## Got a project?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -294,7 +467,7 @@ Visual direction on key screens first, then the rest.
 Prototype, components and specs; we stay on for build questions.
 ## What it costs
 
-Pricing: on request. Every project gets a fixed written quote, in INR or USD, after a short discovery call.
+Pricing: on request. Every project gets a fixed written quote, in USD or INR, after a short discovery call.
 
 Design is priced by the number of unique screens or templates and how much research is involved. If we also build the product, design is quoted as part of one project.
 ## Design in our work
@@ -327,7 +500,7 @@ Yes. We start with an audit of the current product (where users hesitate, drop o
 Fill in the [enquiry form](https://opendev.agency/contact/), message us on [WhatsApp](https://wa.me/919101443253), or email [contact@opendev.agency](mailto:contact@opendev.agency) with a few lines about your business and what you need. We reply with questions, then a short call, then a written proposal with scope, timeline and price.
 ## Got a project?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -377,7 +550,7 @@ Real users, real data, then the next most valuable feature.
 | Build | Core workflow, accounts, dashboard, payments, admin | 5–8 weeks |
 | Launch | Testing, deployment, first users | 1 week |
 
-Pricing: on request. Every project gets a fixed written quote, in INR or USD, after a short discovery call.
+Pricing: on request. Every project gets a fixed written quote, in USD or INR, after a short discovery call.
 ## Technology
 
 We pick tools that let a small team move fast now and scale later, and we favour managed services so you're not paying for servers you don't need yet. Supabase (Postgres, auth) JavaScript / TypeScript WhatsApp Business API LLM APIs Netlify
@@ -393,9 +566,9 @@ We pick tools that let a small team move fast now and scale later, and we favour
 
 A focused SaaS MVP — sign-up, one core workflow, a dashboard and billing — typically takes 8–12 weeks. The fastest way to shorten that is to cut scope to the one problem your first users will pay for, then iterate. See [SaaS development](https://opendev.agency/services/saas-development/).
 
-### How much does it cost to build a SaaS MVP in India?
+### How much does it cost to build a SaaS MVP?
 
-It depends mainly on how many workflows the MVP covers, integrations (payments, email, third-party APIs) and design depth. At OpenDev, pricing is on request: we quote a fixed price for a defined MVP scope, in INR or USD.
+It depends mainly on how many workflows the MVP covers, integrations (payments, email, third-party APIs) and design depth. At OpenDev, pricing is on request: we quote a fixed price for a defined MVP scope, in USD or INR.
 
 ### Do you work with non-technical founders?
 
@@ -406,7 +579,7 @@ Yes. We help you turn the idea into a scoped first version, explain trade-offs i
 Ownership of the code, domains and accounts is agreed in writing in your proposal, before any work starts.
 ## Got a project?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -452,12 +625,13 @@ Edge cases, error handling, logging and access controls.
 Remove manual checks where the data says it's safe, then the next workflow.
 ## What it costs
 
-Pricing: on request. Every project gets a fixed written quote, in INR or USD, after a short discovery call.
+Pricing: on request. Every project gets a fixed written quote, in USD or INR, after a short discovery call.
 
 Pricing depends on the number of systems involved, data volume and how much human review the workflow needs. Usage costs for AI models are billed to your own account, so you always see them.
 ## Keep reading
 
 - [SaaS development MVPs and full SaaS products.](https://opendev.agency/services/saas-development/)
+- [AEO (answer engine optimization) Get cited in ChatGPT, Perplexity and Google AI Overviews.](https://opendev.agency/services/answer-engine-optimization/)
 - [Website development Custom, fast, SEO-ready websites.](https://opendev.agency/services/web-development/)
 - [Agency vs freelancer vs in-house An honest comparison.](https://opendev.agency/resources/agency-vs-freelancer-vs-in-house/)
 ## AI Automation & Agents — questions
@@ -479,7 +653,7 @@ We give each automation access only to the data it needs, keep credentials in yo
 It depends on the workflow. At OpenDev, pricing is on request: a fixed quote for the build, plus AI model usage billed directly to you.
 ## Got a project?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -492,9 +666,9 @@ URL: https://opendev.agency/about/
 The studio
 # Beyond development
 
-A studio in Guwahati building digital products for businesses in India and worldwide.
+A remote-first studio building digital products that get found, for businesses worldwide.
 
-OpenDev is a web, app and AI development agency founded in December 2025 in Guwahati, Assam, India. We design and build websites, SaaS products, mobile apps and AI automations for startups and businesses in India and worldwide, and have delivered 10+ projects so far.
+OpenDev is an AEO, web and AI development agency founded in December 2025 in Guwahati, India. We help startups and businesses worldwide get found in Google and AI answer engines, and we design and build websites, SaaS products, mobile apps and AI automations. We've delivered 10+ projects so far.
 ## Why OpenDev exists
 
 We don't chase trends or build websites for the sake of having one. We create digital products that solve problems, simplify operations and help businesses grow. Every project is designed with clarity, performance and long-term scalability in mind.
@@ -506,7 +680,7 @@ We see the web as more than a platform: it's an evolving digital environment. Ou
 - Performance always. Fast experiences rank better and convert more.
 - Built to scale. Your product grows with your business.
 - AI ready. Automation where it creates real value.
-- SEO-friendly. Visibility starts with a strong technical foundation.
+- Found in search and AI. Every site is built to rank in Google and be cited by answer engines like ChatGPT and Perplexity.
 ## From brief to launch
 
 - 01
@@ -533,7 +707,7 @@ Email [contact@opendev.agency](mailto:contact@opendev.agency) · WhatsApp [+91 9
 See the [work](https://opendev.agency/work/), our [services](https://opendev.agency/services/) or the [FAQ](https://opendev.agency/faq/).
 ## Got a project?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -541,58 +715,191 @@ Prefer to talk? [CHAT ON WHATSAPP ●](https://wa.me/919101443253) [contact@open
 
 ---
 
-URL: https://opendev.agency/web-development-agency-guwahati/
+URL: https://opendev.agency/international-clients/
 
-Local studio
-# Web development agency in Guwahati
+US · UK · Australia
+# For international clients
 
-A studio you can meet in person, with live work for Guwahati and Northeast brands you can check today.
+A design-and-build studio in India, priced in USD, with a daily overlap window and updates waiting for you every morning.
 
-OpenDev is a web, app and AI development agency based in Guwahati, Assam. We build websites, SaaS products and AI automations for businesses across Assam and Northeast India and meet clients in person in Guwahati. Our local work includes sites for Elite Motors, Shree Shyam Group, Home Shield and Kazi Network, all live today.
-## Built for Guwahati and the Northeast
+OpenDev is an AEO, web and AI development agency, based in India, that works with clients in the US, UK, Australia and elsewhere. You get one studio for AI-search visibility, design, development and AI automation at Indian rates, quoted in USD, with a daily overlap window for calls, written progress updates, and code and accounts in your name.
+## When we overlap
 
-Every project below is for a business in Guwahati, Assam or the wider Northeast, and every live one can be checked in a browser right now.
-- [Elite Motors Elite Group · Pre-owned luxury cars. One studio behind the website, the social feed and the shoots.](https://opendev.agency/work/elite-motors/)
-- [Shree Shyam Group Solar street lighting & infrastructure. A 3D solar showroom you walk into before you ever read a spec sheet.](https://opendev.agency/work/shree-shyam-group/)
-- [Home Shield uPVC windows & doors · Guwahati. A product site that sells durability with numbers, not adjectives.](https://opendev.agency/work/homeshield/)
-- [Kazi Network Creative collective · Guwahati. Sharper positioning and a bold site to say it out loud.](https://opendev.agency/work/kazi-network/)
-- [KŌH Studio Slow-fashion label · Assam. A self-initiated GSAP site built to make slow fashion feel cinematic.](https://opendev.agency/work/koh-studio/)
-- [Canopy Northeast Car, bike & scooter rentals. An animated landing page redesign built to move bookings.](https://opendev.agency/work/canopy-northeast/)
-## Why work with a Guwahati agency
+Our core hours are 10:00–19:00 IST (UTC+5:30). Here's what that means for you in winter (standard time):
+| Your city | Our core hours, your time | Best call window |
+| London (GMT) | 04:30–13:30 | 09:00–13:30, your mornings |
+| Sydney (AEDT) | 15:30–00:30 | 15:30–17:30, your afternoons |
+| New York (EST) | 23:30–08:30 | 08:00–09:00 your morning (our evening), by arrangement |
+| San Francisco (PST) | 20:30–05:30 | Async, with a weekly call scheduled together |
 
-- Meet in person. Kick-off workshops, content shoots and reviews can happen face to face in Guwahati, which saves weeks of back-and-forth on calls.
-- We know how your customers buy. Most enquiries in the region start on a phone and continue on WhatsApp, so our sites put a one-tap WhatsApp enquiry where it's needed, as on Elite Motors.
-- References you can visit. Our clients are local businesses; ask them how it went.
-- Same standards as anywhere. Being in Guwahati changes how we meet, not what we ship: fast, accessible sites with technical SEO and structured data built in.
-## Areas we serve
+For US clients the time difference becomes an advantage: you send feedback at the end of your day and wake up to the changes.
+## How we keep you in the loop
 
-We work in person across Guwahati and travel within Assam when a project needs it. For the rest of the Northeast, India and abroad we work remotely, with the same process and the same people. See [working with clients across India](https://opendev.agency/web-development-agency-india/) and [international clients](https://opendev.agency/international-clients/).
-## What we build
+- One point of contact who knows your project end to end.
+- Written updates at the end of each working day or sprint: what shipped, what's next, what we need from you.
+- A staging link you can open at any time to see the real thing, not screenshots.
+- A weekly video call in your overlap window for decisions that need a conversation.
+## Pricing and payment
 
+Pricing is on request. We quote in USD, as a fixed written price for a defined scope, after a short call in your overlap window. Payment terms and methods are set out in your quote.
+## What we do for international clients
+
+- [AEO agency Get cited in ChatGPT, Perplexity and AI Overviews.](https://opendev.agency/services/answer-engine-optimization/)
 - [Website development Custom, fast, SEO-ready websites.](https://opendev.agency/services/web-development/)
 - [UI/UX design Interfaces and flows that make sense at first glance.](https://opendev.agency/services/ui-ux-design/)
 - [SaaS development MVPs and full SaaS products.](https://opendev.agency/services/saas-development/)
 - [AI automation & agents Agents and workflows that save your team hours.](https://opendev.agency/services/ai-automation/)
+## Work you can check
+
+Every case study links to a live site, so you can judge the quality yourself before you talk to us.
+- [Kazi Network Creative collective · Guwahati. Sharper positioning and a bold site to say it out loud.](https://opendev.agency/work/kazi-network/)
+- [Shree Shyam Group Solar street lighting & infrastructure. A 3D solar showroom you walk into before you ever read a spec sheet.](https://opendev.agency/work/shree-shyam-group/)
+- [Curreca Pharma Pharmaceuticals · Healthcare. A modern corporate website that communicates innovation, strengthens credibility and simplifies access to healthcare solutions.](https://opendev.agency/work/curreca/)
+- [Peepal Consulting Executive search firm. A neon-editorial site the team can run and publish to themselves.](https://opendev.agency/work/peepal-consulting/)
 ## Questions
 
-### How much does a website cost in Guwahati?
+### Do you work with clients in the US, UK and Australia?
 
-The same as anywhere else in India: it depends on pages, design, integrations and content. At OpenDev, pricing is on request: you get a fixed written quote after a short call, in person or online. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) explains what drives the price.
+Yes. We work fully remotely with clients worldwide, with a daily overlap window for calls, written updates in between, and pricing in USD. Our page for [international clients](https://opendev.agency/international-clients/) covers time zones, communication and payment.
 
-### Can we meet you in person in Guwahati?
+### Why hire an agency in India instead of one at home?
 
-Yes. We're based in Guwahati and happy to meet for kick-offs, workshops and reviews. Most day-to-day work happens over WhatsApp, email and short calls.
+Cost is the obvious reason. Indian agencies usually charge less than US, UK or Australian agencies for comparable work. The less obvious one is time: with the right process, work happens while you sleep. The trade-off is communication, which is why we put written updates and a fixed overlap window first. Our [comparison guide](https://opendev.agency/resources/agency-vs-freelancer-vs-in-house/) covers when an agency, a freelancer or an in-house hire makes more sense.
 
-### Do you only work with businesses in the Northeast?
+### Will you sign an NDA and a contract?
 
-No. Guwahati is our base, not our limit. We work with clients across India and abroad; see [international clients](https://opendev.agency/international-clients/).
+Yes. We work from a written scope and are happy to sign your NDA before you share details.
+
+### Who owns the accounts and code?
+
+Ownership of the code, domains, hosting and third-party accounts is agreed in writing in your proposal, before any work starts.
+## Got a project?
+
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+
+Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
+
+Prefer to talk? [CHAT ON WHATSAPP ●](https://wa.me/919101443253) [contact@opendev.agency](mailto:contact@opendev.agency) [See our work →](https://opendev.agency/work/)
+
+---
+
+URL: https://opendev.agency/faq/
+
+Straight answers
+# Frequently asked questions
+
+What clients ask us most, answered directly.
+
+OpenDev is an AEO, web and AI development agency working with clients worldwide. Below are direct answers to the questions we hear most, about AEO and AI search, cost, timelines, working with us remotely and AI automation. Still have a question? [Email us](mailto:contact@opendev.agency).
+## About OpenDev
+
+### What does OpenDev do?
+
+OpenDev is an AEO, web and AI development agency working with startups and businesses worldwide. We help companies get found and cited in Google and AI answer engines like ChatGPT and Perplexity ([AEO](https://opendev.agency/services/answer-engine-optimization/)), and we design and build websites, SaaS products, mobile apps, custom software and AI automations. See our [services](https://opendev.agency/services/) and [case studies](https://opendev.agency/work/).
+
+### Where is OpenDev based?
+
+OpenDev is a remote-first studio, founded in Guwahati, India, that works with clients anywhere in the world over video calls, email and WhatsApp, with written updates and a staging link you can check at any time.
+
+### Do you only build websites?
+
+No. Websites are one part of what we do. We also build SaaS products and dashboards, mobile apps, custom internal software and AI agents and automations. Many projects combine them, for example a website plus an owner dashboard that handles orders over WhatsApp.
+
+### What technologies does OpenDev use?
+
+We pick the stack per project. Our work so far includes hand-coded front ends with GSAP for motion and 3D, custom WordPress themes when a client's team needs to edit content, Supabase for databases and authentication, the WhatsApp Business API, and LLM APIs for AI agents.
+## Pricing & timelines
+
+### How much does a website cost?
+
+It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, pricing is on request: we send a fixed written quote after a short call. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) breaks this down.
+
+### How long does it take to build a website?
+
+A landing page typically takes 1–2 weeks and a multi-page business website 3–6 weeks, depending on content readiness and how quickly feedback comes back. We share a dated plan before work starts.
+
+### How long does a SaaS MVP take?
+
+A focused SaaS MVP — sign-up, one core workflow, a dashboard and billing — typically takes 8–12 weeks. The fastest way to shorten that is to cut scope to the one problem your first users will pay for, then iterate. See [SaaS development](https://opendev.agency/services/saas-development/).
+## Working together
+
+### Why hire an agency instead of a freelancer?
+
+A freelancer is often the right call for a small, well-defined task. An agency is better when you need design, development and AI in one place, someone accountable for the whole result, and continuity if a person is unavailable. Our [agency vs freelancer vs in-house guide](https://opendev.agency/resources/agency-vs-freelancer-vs-in-house/) compares all three honestly.
+
+### Do you work with clients in the US, UK and Australia?
+
+Yes. We work fully remotely with clients worldwide, with a daily overlap window for calls, written updates in between, and pricing in USD. Our page for [international clients](https://opendev.agency/international-clients/) covers time zones, communication and payment.
+
+### Do you offer ongoing support after launch?
+
+Yes. Some clients work with us on a retainer, for example Elite Motors, where we look after the website, social creatives and shoots. Others come back for specific updates. We agree the support model before launch so nothing is left hanging.
 
 ### How do I start a project with OpenDev?
 
 Fill in the [enquiry form](https://opendev.agency/contact/), message us on [WhatsApp](https://wa.me/919101443253), or email [contact@opendev.agency](mailto:contact@opendev.agency) with a few lines about your business and what you need. We reply with questions, then a short call, then a written proposal with scope, timeline and price.
+## AEO & AI search
+
+### What is AEO (answer engine optimization)?
+
+AEO is making your website and content easy for AI answer engines (ChatGPT, Perplexity, Google AI Overviews, Gemini, Claude and Copilot) to read, understand and cite when people ask about your market. Where SEO aims for a ranked link, AEO aims for your business to be the source the AI quotes or recommends. Our guide [What is AEO?](https://opendev.agency/resources/what-is-aeo/) explains how it works, and our [AEO service](https://opendev.agency/services/answer-engine-optimization/) covers what we do.
+
+### What is the difference between AEO and SEO?
+
+SEO optimises pages to rank in a list of search results; AEO optimises content to be selected, quoted and cited inside an AI-generated answer. They share foundations (crawlable pages, speed, structured data and authority), so good AEO builds on good SEO. The difference is format: answer engines reward direct answers, clearly defined entities and consistent facts they can lift and attribute.
+
+### Will my website be SEO-friendly?
+
+Yes. Every site we build ships with technical SEO foundations: fast pages, clean semantic HTML that works without JavaScript, unique titles and descriptions, structured data (schema.org), a sitemap and image alt text. That's also the foundation of [AEO](https://opendev.agency/services/answer-engine-optimization/): it's what makes a site readable and quotable for AI assistants like ChatGPT and Perplexity.
+
+### What is AI automation for small businesses?
+
+AI automation means using AI models and workflow tools to handle repetitive work your team does by hand: qualifying leads, replying to common enquiries, drafting outreach, sorting documents or updating your CRM. Done well, it saves hours each week without replacing the people who talk to customers. We built our own [AI lead agent](https://opendev.agency/work/opendev-lead-agent/) that scores leads and runs email and Instagram outreach.
 ## Got a project?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+
+Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
+
+Prefer to talk? [CHAT ON WHATSAPP ●](https://wa.me/919101443253) [contact@opendev.agency](mailto:contact@opendev.agency) [See our work →](https://opendev.agency/work/)
+
+---
+
+URL: https://opendev.agency/work/
+
+10+ PROJECTS · 2025—2026 / INDIA
+# Work that Shipped — web, app and AI projects by OpenDev
+
+Websites, 3D experiences & AI systems for brands that want to be found and remembered.
+
+OpenDev's portfolio covers 9 live and in-progress projects across healthcare, recruitment, automotive, solar infrastructure, building materials, fashion, travel and creative media: corporate websites, immersive 3D and motion sites, product launch pages and an in-house AI sales agent. Each one links to a case study with the brief, approach, build and outcome. ALL WEB 3D & MOTION AI BRANDING
+
+SHOWING 09 / 09 [FEATURED CASE LIVE VIEW CASE → 01 ## Kazi Network Creative collective · Guwahati · 2026 Sharper positioning and a bold site to say it out loud. WEB BRANDING](https://opendev.agency/work/kazi-network/)
+- [LIVE VIEW CASE → 02 ### Shree Shyam Group 2026 Solar street lighting & infrastructure A 3D solar showroom you walk into before you ever read a spec sheet. WEB 3D](https://opendev.agency/work/shree-shyam-group/)
+- [LIVE VIEW CASE → 03 ### Peepal Consulting 2026 Executive search firm A neon-editorial site the team can run and publish to themselves. WEB CMS](https://opendev.agency/work/peepal-consulting/)
+- [LIVE VIEW CASE → 04 ### Curreca Pharma 2026 Pharmaceuticals · Healthcare A modern corporate website that communicates innovation, strengthens credibility and simplifies access to healthcare solutions. WEB](https://opendev.agency/work/curreca/)
+- [LIVE VIEW CASE → 05 ### Elite Motors 2026 Elite Group · Pre-owned luxury cars One studio behind the website, the social feed and the shoots. WEB BRANDING](https://opendev.agency/work/elite-motors/)
+- [LIVE VIEW CASE → 06 ### Home Shield 2026 uPVC windows & doors · Guwahati A product site that sells durability with numbers, not adjectives. WEB](https://opendev.agency/work/homeshield/)
+- [LIVE VIEW CASE → 07 ### KŌH Studio 2025 Slow-fashion label · Assam A self-initiated GSAP site built to make slow fashion feel cinematic. WEB MOTION](https://opendev.agency/work/koh-studio/)
+- [IN PROGRESS VIEW CASE → 08 ### Canopy Northeast 2026 Car, bike & scooter rentals An animated landing page redesign built to move bookings. WEB](https://opendev.agency/work/canopy-northeast/)
+- [VIEW CASE → 09 ### OpenDev Lead Agent 2026 In-house · AI system An AI agent that scores leads against our ICP and runs email and Instagram outreach. AI](https://opendev.agency/work/opendev-lead-agent/)
+- Websites
+- SaaS
+- AI automations
+- 3D web
+- Motion
+- Brand systems WEBSITES · SAAS · AI AUTOMATIONS · 3D WEB · MOTION · BRAND SYSTEMS · WEBSITES · SAAS · AI AUTOMATIONS · 3D WEB · MOTION · BRAND SYSTEMS ·
+
+Projects shipped : 10 +
+
+Industries served : 8
+
+Transmitting since : DEC 2025
+
+Reach : INDIA → EVERYWHERE
+## Got a project?
+
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -642,19 +949,20 @@ Pricing is on request. We quote in INR, as a fixed written price for a defined s
 Before you compare quotes, read our [2026 checklist for choosing a web agency in India](https://opendev.agency/resources/choose-web-development-agency-india/).
 ## What we build
 
+- [AEO agency Get cited in ChatGPT, Perplexity and AI Overviews.](https://opendev.agency/services/answer-engine-optimization/)
 - [Website development Custom, fast, SEO-ready websites.](https://opendev.agency/services/web-development/)
 - [UI/UX design Interfaces and flows that make sense at first glance.](https://opendev.agency/services/ui-ux-design/)
 - [SaaS development MVPs and full SaaS products.](https://opendev.agency/services/saas-development/)
 - [AI automation & agents Agents and workflows that save your team hours.](https://opendev.agency/services/ai-automation/)
 ## Questions
 
-### How much does a website cost in India?
+### How much does a website cost?
 
 It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, pricing is on request: we send a fixed written quote after a short call. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) breaks this down.
 
-### Why hire an Indian agency instead of a freelancer?
+### Why hire an agency instead of a freelancer?
 
-A freelancer is often the right call for a small, well-defined task. An agency is better when you need design, development and AI in one place, someone accountable for the whole result, and continuity if a person is unavailable. Indian agencies usually cost less than US, UK or Australian agencies for comparable work. Our [agency vs freelancer vs in-house guide](https://opendev.agency/resources/agency-vs-freelancer-vs-in-house/) compares all three honestly.
+A freelancer is often the right call for a small, well-defined task. An agency is better when you need design, development and AI in one place, someone accountable for the whole result, and continuity if a person is unavailable. Our [agency vs freelancer vs in-house guide](https://opendev.agency/resources/agency-vs-freelancer-vs-in-house/) compares all three honestly.
 
 ### Do you work with clients outside Assam?
 
@@ -662,10 +970,10 @@ Yes. Most of our process is remote by design: a written scope, a staging link yo
 
 ### Will my website be SEO-friendly?
 
-Yes. Every site we build ships with technical SEO foundations: fast pages, clean semantic HTML that works without JavaScript, unique titles and descriptions, structured data (schema.org), a sitemap and image alt text. That's also what makes a site readable to AI assistants like ChatGPT and Perplexity.
+Yes. Every site we build ships with technical SEO foundations: fast pages, clean semantic HTML that works without JavaScript, unique titles and descriptions, structured data (schema.org), a sitemap and image alt text. That's also the foundation of [AEO](https://opendev.agency/services/answer-engine-optimization/): it's what makes a site readable and quotable for AI assistants like ChatGPT and Perplexity.
 ## Got a project?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -673,176 +981,59 @@ Prefer to talk? [CHAT ON WHATSAPP ●](https://wa.me/919101443253) [contact@open
 
 ---
 
-URL: https://opendev.agency/international-clients/
+URL: https://opendev.agency/web-development-agency-guwahati/
 
-US · UK · Australia
-# For international clients
+Local studio
+# Web development agency in Guwahati
 
-A design-and-build studio in India, priced in USD, with a daily overlap window and updates waiting for you every morning.
+A studio you can meet in person, with live work for Guwahati and Northeast brands you can check today.
 
-OpenDev is a web, app and AI development agency in India that works with clients in the US, UK, Australia and elsewhere. You get one studio for design, development and AI automation at Indian rates, quoted in USD, with a daily overlap window for calls, written progress updates, and code and accounts in your name.
-## When we overlap
+OpenDev is a web, app and AI development agency based in Guwahati, Assam. We build websites, SaaS products and AI automations for businesses across Assam and Northeast India and meet clients in person in Guwahati. Our local work includes sites for Elite Motors, Shree Shyam Group, Home Shield and Kazi Network, all live today.
+## Built for Guwahati and the Northeast
 
-Our core hours are 10:00–19:00 IST (UTC+5:30). Here's what that means for you in winter (standard time):
-| Your city | Our core hours, your time | Best call window |
-| London (GMT) | 04:30–13:30 | 09:00–13:30, your mornings |
-| Sydney (AEDT) | 15:30–00:30 | 15:30–17:30, your afternoons |
-| New York (EST) | 23:30–08:30 | 08:00–09:00 your morning (our evening), by arrangement |
-| San Francisco (PST) | 20:30–05:30 | Async, with a weekly call scheduled together |
-
-For US clients the time difference becomes an advantage: you send feedback at the end of your day and wake up to the changes.
-## How we keep you in the loop
-
-- One point of contact who knows your project end to end.
-- Written updates at the end of each working day or sprint: what shipped, what's next, what we need from you.
-- A staging link you can open at any time to see the real thing, not screenshots.
-- A weekly video call in your overlap window for decisions that need a conversation.
-## Pricing and payment
-
-Pricing is on request. We quote in USD, as a fixed written price for a defined scope, after a short call in your overlap window. Payment terms and methods are set out in your quote.
-## Work you can check
-
-Every case study links to a live site, so you can judge the quality yourself before you talk to us.
-- [Kazi Network Creative collective · Guwahati. Sharper positioning and a bold site to say it out loud.](https://opendev.agency/work/kazi-network/)
+Every project below is for a business in Guwahati, Assam or the wider Northeast, and every live one can be checked in a browser right now.
+- [Elite Motors Elite Group · Pre-owned luxury cars. One studio behind the website, the social feed and the shoots.](https://opendev.agency/work/elite-motors/)
 - [Shree Shyam Group Solar street lighting & infrastructure. A 3D solar showroom you walk into before you ever read a spec sheet.](https://opendev.agency/work/shree-shyam-group/)
-- [Curreca Pharma Pharmaceuticals · Healthcare. A modern corporate website that communicates innovation, strengthens credibility and simplifies access to healthcare solutions.](https://opendev.agency/work/curreca/)
-- [Peepal Consulting Executive search firm. A neon-editorial site the team can run and publish to themselves.](https://opendev.agency/work/peepal-consulting/)
+- [Home Shield uPVC windows & doors · Guwahati. A product site that sells durability with numbers, not adjectives.](https://opendev.agency/work/homeshield/)
+- [Kazi Network Creative collective · Guwahati. Sharper positioning and a bold site to say it out loud.](https://opendev.agency/work/kazi-network/)
+- [KŌH Studio Slow-fashion label · Assam. A self-initiated GSAP site built to make slow fashion feel cinematic.](https://opendev.agency/work/koh-studio/)
+- [Canopy Northeast Car, bike & scooter rentals. An animated landing page redesign built to move bookings.](https://opendev.agency/work/canopy-northeast/)
+## Why work with a Guwahati agency
+
+- Meet in person. Kick-off workshops, content shoots and reviews can happen face to face in Guwahati, which saves weeks of back-and-forth on calls.
+- We know how your customers buy. Most enquiries in the region start on a phone and continue on WhatsApp, so our sites put a one-tap WhatsApp enquiry where it's needed, as on Elite Motors.
+- References you can visit. Our clients are local businesses; ask them how it went.
+- Same standards as anywhere. Being in Guwahati changes how we meet, not what we ship: fast, accessible sites with technical SEO and structured data built in.
+## Areas we serve
+
+We work in person across Guwahati and travel within Assam when a project needs it. For the rest of the Northeast, India and abroad we work remotely, with the same process and the same people. See [working with clients across India](https://opendev.agency/web-development-agency-india/) and [international clients](https://opendev.agency/international-clients/).
+## What we build
+
+- [AEO agency Get cited in ChatGPT, Perplexity and AI Overviews.](https://opendev.agency/services/answer-engine-optimization/)
+- [Website development Custom, fast, SEO-ready websites.](https://opendev.agency/services/web-development/)
+- [UI/UX design Interfaces and flows that make sense at first glance.](https://opendev.agency/services/ui-ux-design/)
+- [SaaS development MVPs and full SaaS products.](https://opendev.agency/services/saas-development/)
+- [AI automation & agents Agents and workflows that save your team hours.](https://opendev.agency/services/ai-automation/)
 ## Questions
 
-### Do you work with clients in the US, UK and Australia?
+### How much does a website cost in Guwahati?
 
-Yes. We work fully remotely with clients outside India, with a daily overlap window for calls, written updates in between, and pricing in USD. Our page for [international clients](https://opendev.agency/international-clients/) covers time zones, communication and payment.
+The same as anywhere else in India: it depends on pages, design, integrations and content. At OpenDev, pricing is on request: you get a fixed written quote after a short call, in person or online. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) explains what drives the price.
 
-### Why hire an agency in India instead of one at home?
+### Can we meet you in person in Guwahati?
 
-Cost is the obvious reason. Indian agencies usually charge less than US, UK or Australian agencies for comparable work. The less obvious one is time: with the right process, work happens while you sleep. The trade-off is communication, which is why we put written updates and a fixed overlap window first. Our [comparison guide](https://opendev.agency/resources/agency-vs-freelancer-vs-in-house/) covers when an agency, a freelancer or an in-house hire makes more sense.
+Yes. We're based in Guwahati and happy to meet for kick-offs, workshops and reviews. Most day-to-day work happens over WhatsApp, email and short calls.
 
-### Will you sign an NDA and a contract?
+### Do you only work with businesses in the Northeast?
 
-Yes. We work from a written scope and are happy to sign your NDA before you share details.
-
-### Who owns the accounts and code?
-
-Ownership of the code, domains, hosting and third-party accounts is agreed in writing in your proposal, before any work starts.
-## Got a project?
-
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
-
-Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
-
-Prefer to talk? [CHAT ON WHATSAPP ●](https://wa.me/919101443253) [contact@opendev.agency](mailto:contact@opendev.agency) [See our work →](https://opendev.agency/work/)
-
----
-
-URL: https://opendev.agency/faq/
-
-Straight answers
-# Frequently asked questions
-
-What clients ask us most, answered directly.
-
-OpenDev is a web, app and AI development agency in Guwahati, India. Below are direct answers to the questions we hear most, about cost, timelines, working with an Indian agency from abroad and AI automation. Still have a question? [Email us](mailto:contact@opendev.agency).
-## About OpenDev
-
-### What does OpenDev do?
-
-OpenDev is a web, app and AI development agency based in Guwahati, India. We design and build websites, SaaS products, mobile apps, custom software and AI automations for startups and businesses in India and worldwide. See our [services](https://opendev.agency/services/) and [case studies](https://opendev.agency/work/).
-
-### Where is OpenDev based?
-
-OpenDev is based in Guwahati, Assam, India, and works remotely with clients anywhere. Clients in Guwahati and the Northeast can meet us in person; everyone else works with us over video calls, WhatsApp and email.
-
-### Do you only build websites?
-
-No. Websites are one part of what we do. We also build SaaS products and dashboards, mobile apps, custom internal software and AI agents and automations. Many projects combine them, for example a website plus an owner dashboard that handles orders over WhatsApp.
-
-### What technologies does OpenDev use?
-
-We pick the stack per project. Our work so far includes hand-coded front ends with GSAP for motion and 3D, custom WordPress themes when a client's team needs to edit content, Supabase for databases and authentication, the WhatsApp Business API, and LLM APIs for AI agents.
-## Pricing & timelines
-
-### How much does a website cost in India?
-
-It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, pricing is on request: we send a fixed written quote after a short call. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) breaks this down.
-
-### How long does it take to build a website?
-
-A landing page typically takes 1–2 weeks and a multi-page business website 3–6 weeks, depending on content readiness and how quickly feedback comes back. We share a dated plan before work starts.
-
-### How long does a SaaS MVP take?
-
-A focused SaaS MVP — sign-up, one core workflow, a dashboard and billing — typically takes 8–12 weeks. The fastest way to shorten that is to cut scope to the one problem your first users will pay for, then iterate. See [SaaS development](https://opendev.agency/services/saas-development/).
-## Working together
-
-### Why hire an Indian agency instead of a freelancer?
-
-A freelancer is often the right call for a small, well-defined task. An agency is better when you need design, development and AI in one place, someone accountable for the whole result, and continuity if a person is unavailable. Indian agencies usually cost less than US, UK or Australian agencies for comparable work. Our [agency vs freelancer vs in-house guide](https://opendev.agency/resources/agency-vs-freelancer-vs-in-house/) compares all three honestly.
-
-### Do you work with clients in the US, UK and Australia?
-
-Yes. We work fully remotely with clients outside India, with a daily overlap window for calls, written updates in between, and pricing in USD. Our page for [international clients](https://opendev.agency/international-clients/) covers time zones, communication and payment.
-
-### Do you offer ongoing support after launch?
-
-Yes. Some clients work with us on a retainer, for example Elite Motors, where we look after the website, social creatives and shoots. Others come back for specific updates. We agree the support model before launch so nothing is left hanging.
+No. Guwahati is our base, not our limit. We work with clients across India and abroad; see [international clients](https://opendev.agency/international-clients/).
 
 ### How do I start a project with OpenDev?
 
 Fill in the [enquiry form](https://opendev.agency/contact/), message us on [WhatsApp](https://wa.me/919101443253), or email [contact@opendev.agency](mailto:contact@opendev.agency) with a few lines about your business and what you need. We reply with questions, then a short call, then a written proposal with scope, timeline and price.
-## SEO & AI
-
-### Will my website be SEO-friendly?
-
-Yes. Every site we build ships with technical SEO foundations: fast pages, clean semantic HTML that works without JavaScript, unique titles and descriptions, structured data (schema.org), a sitemap and image alt text. That's also what makes a site readable to AI assistants like ChatGPT and Perplexity.
-
-### What is AI automation for small businesses?
-
-AI automation means using AI models and workflow tools to handle repetitive work your team does by hand: qualifying leads, replying to common enquiries, drafting outreach, sorting documents or updating your CRM. Done well, it saves hours each week without replacing the people who talk to customers. We built our own [AI lead agent](https://opendev.agency/work/opendev-lead-agent/) that scores leads and runs email and Instagram outreach.
 ## Got a project?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
-
-Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
-
-Prefer to talk? [CHAT ON WHATSAPP ●](https://wa.me/919101443253) [contact@opendev.agency](mailto:contact@opendev.agency) [See our work →](https://opendev.agency/work/)
-
----
-
-URL: https://opendev.agency/work/
-
-10+ PROJECTS · 2025—2026 / INDIA
-# Work that Shipped — web, app and AI projects by OpenDev
-
-Websites, 3D experiences & AI systems built from Guwahati for brands that want to be remembered.
-
-OpenDev's portfolio covers 9 live and in-progress projects across healthcare, recruitment, automotive, solar infrastructure, building materials, fashion, travel and creative media: corporate websites, immersive 3D and motion sites, product launch pages and an in-house AI sales agent. Each one links to a case study with the brief, approach, build and outcome. ALL WEB 3D & MOTION AI BRANDING
-
-SHOWING 09 / 09 [FEATURED CASE LIVE VIEW CASE → 01 ## Kazi Network Creative collective · Guwahati · 2026 Sharper positioning and a bold site to say it out loud. WEB BRANDING](https://opendev.agency/work/kazi-network/)
-- [LIVE VIEW CASE → 02 ### Shree Shyam Group 2026 Solar street lighting & infrastructure A 3D solar showroom you walk into before you ever read a spec sheet. WEB 3D](https://opendev.agency/work/shree-shyam-group/)
-- [LIVE VIEW CASE → 03 ### Peepal Consulting 2026 Executive search firm A neon-editorial site the team can run and publish to themselves. WEB CMS](https://opendev.agency/work/peepal-consulting/)
-- [LIVE VIEW CASE → 04 ### Curreca Pharma 2026 Pharmaceuticals · Healthcare A modern corporate website that communicates innovation, strengthens credibility and simplifies access to healthcare solutions. WEB](https://opendev.agency/work/curreca/)
-- [LIVE VIEW CASE → 05 ### Elite Motors 2026 Elite Group · Pre-owned luxury cars One studio behind the website, the social feed and the shoots. WEB BRANDING](https://opendev.agency/work/elite-motors/)
-- [LIVE VIEW CASE → 06 ### Home Shield 2026 uPVC windows & doors · Guwahati A product site that sells durability with numbers, not adjectives. WEB](https://opendev.agency/work/homeshield/)
-- [LIVE VIEW CASE → 07 ### KŌH Studio 2025 Slow-fashion label · Assam A self-initiated GSAP site built to make slow fashion feel cinematic. WEB MOTION](https://opendev.agency/work/koh-studio/)
-- [IN PROGRESS VIEW CASE → 08 ### Canopy Northeast 2026 Car, bike & scooter rentals An animated landing page redesign built to move bookings. WEB](https://opendev.agency/work/canopy-northeast/)
-- [VIEW CASE → 09 ### OpenDev Lead Agent 2026 In-house · AI system An AI agent that scores leads against our ICP and runs email and Instagram outreach. AI](https://opendev.agency/work/opendev-lead-agent/)
-- Websites
-- SaaS
-- AI automations
-- 3D web
-- Motion
-- Brand systems WEBSITES · SAAS · AI AUTOMATIONS · 3D WEB · MOTION · BRAND SYSTEMS · WEBSITES · SAAS · AI AUTOMATIONS · 3D WEB · MOTION · BRAND SYSTEMS ·
-
-Projects shipped : 10 +
-
-Industries served : 8
-
-Transmitting since : DEC 2025
-
-Reach : INDIA → EVERYWHERE
-## Got a project?
-
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -886,7 +1077,7 @@ Kazi bold statement headline, Fresh Juicy Content marquee and testimonials
 Kazi now introduces itself with a point of view and a portfolio that does the selling. The positioning and the site speak with one voice. [↗ VISIT LIVE SITE](https://kazinetwork.in/) [START A PROJECT LIKE THIS ●](https://wa.me/919101443253)
 ## Want something like this?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -930,7 +1121,7 @@ SSG Powered by the Sun section and the row of partner logos
 SSG launched on its own domain with a site that feels like walking into the business, not reading about it, and still answers a procurement team's questions. [↗ VISIT LIVE SITE](https://ssgofficial.com/) [START A PROJECT LIKE THIS ●](https://wa.me/919101443253)
 ## Want something like this?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -975,7 +1166,7 @@ Peepal testimonials grid mixing client quotes and event photos
 Peepal now has a site that reads like a publication and works like a pitch deck, and an in-house team that owns it day to day. [↗ VISIT LIVE SITE](https://peepalconsulting.com/) [START A PROJECT LIKE THIS ●](https://wa.me/919101443253)
 ## Want something like this?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -1019,7 +1210,7 @@ Curreca 'Uncompromising Quality' section listing WHO-GMP, ISO and FSSAI certific
 Curreca now has a corporate site that reads as credible to healthcare professionals and makes its full range, and its new Ayurvedic line, easy to find. [↗ VISIT LIVE SITE](https://curreca.com/) [START A PROJECT LIKE THIS ●](https://wa.me/919101443253)
 ## Want something like this?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -1063,7 +1254,7 @@ Elite Motors photo gallery of cars from the showroom shoots
 Elite now has one studio behind every touchpoint, and a website that looks as considered as the cars on its floor. [↗ VISIT LIVE SITE](https://elitemotors.co.in/) [START A PROJECT LIKE THIS ●](https://wa.me/919101443253)
 ## Want something like this?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -1107,7 +1298,7 @@ Home Shield Compatible Systems selector showing arch and casement windows
 Home Shield has a site that explains why its windows last, and turns that into consultation requests. [↗ VISIT LIVE SITE](https://homeshieldofficial.in/) [START A PROJECT LIKE THIS ●](https://wa.me/919101443253)
 ## Want something like this?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -1152,7 +1343,7 @@ KŌH Tirabon dress in a framed editorial layout
 A live showcase of how we handle motion and editorial layout, and proof that slow fashion can feel cinematic online. [↗ VISIT LIVE SITE](https://adi8yaa30.github.io/KOH-STUDIO/) [START A PROJECT LIKE THIS ●](https://wa.me/919101443253)
 ## Want something like this?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -1196,7 +1387,7 @@ Canopy illustrated road-trip step: Explore Northeast India
 In progress. The new page gives Canopy a booking-first journey and a look that matches the trips their customers come for. [↗ VISIT LIVE SITE](https://adi8yaa30.github.io/canopy-northeast/) [START A PROJECT LIKE THIS ●](https://wa.me/919101443253)
 ## Want something like this?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -1234,7 +1425,7 @@ An in-house AI agent with three stages. It takes in leads, scores each one again
 Prospecting runs in the background. We spend our time on conversations with businesses that match what we build best. [START A PROJECT LIKE THIS ●](https://wa.me/919101443253)
 ## Want something like this?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -1249,17 +1440,17 @@ Start a project
 
 Tell us what you're building. We'll reply with questions, then a short call and a fixed written quote.
 
-To start a project with OpenDev , send the form below, message us on [WhatsApp](https://wa.me/919101443253) or email [contact@opendev.agency](mailto:contact@opendev.agency). We're a web, app and AI development agency in Guwahati, India; pricing is on request, and every project gets a fixed written quote after a short call.
+To start a project with OpenDev , send the form below, message us on [WhatsApp](https://wa.me/919101443253) or email [contact@opendev.agency](mailto:contact@opendev.agency). We're an AEO, web and AI development agency working remote-first with clients worldwide; pricing is on request, and every project gets a fixed written quote after a short call.
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
 Prefer to talk? [CHAT ON WHATSAPP ●](https://wa.me/919101443253) [contact@opendev.agency](mailto:contact@opendev.agency) [Instagram @opendev.co →](https://www.instagram.com/opendev.co)
 
-Based in
+Where we work
 
-Guwahati, Assam, India. Working with clients across India and abroad.
+Remote-first, with clients anywhere. Our studio is in Guwahati, India.
 ## What happens next
 
 - 01
@@ -1273,7 +1464,7 @@ Usually by email or WhatsApp, to understand scope and goals.
 - 03
 ### A short call
 
-In person in Guwahati or on video, in a time that suits you.
+On video, at a time that suits your time zone.
 - 04
 ### A fixed written quote
 
@@ -1284,13 +1475,13 @@ Scope, timeline and price in writing, before any work starts.
 
 Fill in the [enquiry form](https://opendev.agency/contact/), message us on [WhatsApp](https://wa.me/919101443253), or email [contact@opendev.agency](mailto:contact@opendev.agency) with a few lines about your business and what you need. We reply with questions, then a short call, then a written proposal with scope, timeline and price.
 
-### How much does a website cost in India?
+### How much does a website cost?
 
 It depends on scope: a one-page landing page, a 5–10 page business website and a custom web app are very different builds. The main cost drivers are the number of pages and templates, custom design vs a theme, integrations (payments, booking, CRM), content and animation. At OpenDev, pricing is on request: we send a fixed written quote after a short call. Our [website cost guide](https://opendev.agency/resources/website-cost-india/) breaks this down.
 
 ### Do you work with clients in the US, UK and Australia?
 
-Yes. We work fully remotely with clients outside India, with a daily overlap window for calls, written updates in between, and pricing in USD. Our page for [international clients](https://opendev.agency/international-clients/) covers time zones, communication and payment.
+Yes. We work fully remotely with clients worldwide, with a daily overlap window for calls, written updates in between, and pricing in USD. Our page for [international clients](https://opendev.agency/international-clients/) covers time zones, communication and payment.
 
 ---
 
@@ -1360,10 +1551,10 @@ Yes, if you verify the basics: live portfolio URLs, a written contract and scope
 
 Three is usually enough to see the range. More than that tends to make comparison harder, not easier, unless the first three were very far apart.
 
-Written by the team at [OpenDev](https://opendev.agency/about/), a web, app and AI development agency in Guwahati, India. We build websites, SaaS products and AI automations; this guide is how we'd advise a friend.
+Written by the team at [OpenDev](https://opendev.agency/about/), an AEO, web and AI development agency. We build websites, SaaS products and AI automations that get found; this guide is how we'd advise a friend.
 ## Got a project?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -1428,10 +1619,10 @@ Not always. A simple, fast template site can be the right first step. It becomes
 
 Yes, at least for the domain and hosting, and usually for maintenance. Static sites can be very cheap to run; apps with databases and paid APIs cost more.
 
-Written by the team at [OpenDev](https://opendev.agency/about/), a web, app and AI development agency in Guwahati, India. We build websites, SaaS products and AI automations; this guide is how we'd advise a friend.
+Written by the team at [OpenDev](https://opendev.agency/about/), an AEO, web and AI development agency. We build websites, SaaS products and AI automations that get found; this guide is how we'd advise a friend.
 ## Got a project?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -1499,10 +1690,10 @@ Yes, and it's a common path. Make sure the code, documentation and accounts are 
 
 For projects that need design, development and AI together, one accountable team and continuity if someone is unavailable. For small, well-defined tasks a freelancer can be the better choice. More on [working with us from abroad](https://opendev.agency/international-clients/).
 
-Written by the team at [OpenDev](https://opendev.agency/about/), a web, app and AI development agency in Guwahati, India. We build websites, SaaS products and AI automations; this guide is how we'd advise a friend.
+Written by the team at [OpenDev](https://opendev.agency/about/), an AEO, web and AI development agency. We build websites, SaaS products and AI automations that get found; this guide is how we'd advise a friend.
 ## Got a project?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
@@ -1517,15 +1708,16 @@ Guides
 
 Straight, practical guides for buying websites, software and AI, from the people who build them.
 
-Practical guides from OpenDev , a web, app and AI development agency in Guwahati, India: how to choose an agency, what a website really costs, and when to hire an agency, a freelancer or an in-house team.
+Practical guides from OpenDev , an AEO, web and AI development agency: what AEO is and how to do it, how to choose an agency, what a website really costs, and when to hire an agency, a freelancer or an in-house team.
 ## Guides
 
+- [What is AEO? (2026) Answer engine optimization explained, with a 10-point checklist.](https://opendev.agency/resources/what-is-aeo/)
 - [How to choose a web agency in India The 2026 checklist: what to verify, questions to ask, red flags.](https://opendev.agency/resources/choose-web-development-agency-india/)
 - [Website cost in India (2026) Price drivers, recurring costs and where it's safe to save.](https://opendev.agency/resources/website-cost-india/)
 - [Agency vs freelancer vs in-house An honest comparison, including when not to hire an agency.](https://opendev.agency/resources/agency-vs-freelancer-vs-in-house/)
 ## Got a project?
 
-Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+Leave this empty Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 
 Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
 
