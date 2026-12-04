@@ -4,6 +4,40 @@
    form still posts normally and Netlify shows /thanks/.
    ============================================================ */
 (() => {
+  // ---------- "+ CONNECT NOW" opens the pop-up form ----------
+  const dialog = document.getElementById("enquiryDialog");
+  if (dialog && typeof dialog.showModal === "function") {
+    let lastTrigger = null;
+    document.querySelectorAll("[data-open-enquiry]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return; // new tab → /contact/
+        e.preventDefault();
+        e.stopPropagation();
+        lastTrigger = btn;
+        const src = dialog.querySelector("[data-source]");
+        if (src) src.value = location.pathname + " (connect button)";
+        document.body.classList.remove("nav-open");
+        dialog.showModal();
+        document.documentElement.classList.add("enq-open");
+        const first = dialog.querySelector("input:not([type=hidden]):not([name=bot-field])");
+        if (first) setTimeout(() => first.focus(), 60);
+      });
+    });
+    const close = () => dialog.open && dialog.close();
+    dialog.querySelectorAll("[data-close-enquiry]").forEach((b) => b.addEventListener("click", close));
+    // click on the dimmed backdrop closes it
+    dialog.addEventListener("click", (e) => {
+      if (e.target !== dialog) return;
+      const r = dialog.getBoundingClientRect();
+      const inside = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
+      if (!inside) close();
+    });
+    dialog.addEventListener("close", () => {
+      document.documentElement.classList.remove("enq-open");
+      if (lastTrigger) lastTrigger.focus({ preventScroll: true });
+    });
+  }
+
   const forms = document.querySelectorAll("form[data-enquiry]");
   if (!forms.length) return;
 

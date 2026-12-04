@@ -260,7 +260,7 @@ export function layout(p) {
       </button>
       <nav class="top-nav" id="topNav" aria-label="Main">
         ${nav}
-        <a href="${ORG.instagram}?igsh=MTFzNWdjcGdoYXk1bw==" class="btn-clip btn-ghost nav-cta fx-target" target="_blank" rel="noopener noreferrer" aria-label="Open OpenDev Instagram">
+        <a href="${up}contact/" class="btn-clip btn-ghost nav-cta fx-target" data-open-enquiry aria-haspopup="dialog" aria-label="Connect now: open the enquiry form">
           <span class="btn-icon">+</span> CONNECT NOW
         </a>
       </nav>
@@ -299,6 +299,7 @@ ${isWork ? `
     <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>` : ""}
+${enquiryDialog(up)}
     <script defer src="${up}work/work.js"></script>
     <script defer src="${up}forms.js"></script>
   </body>
@@ -362,6 +363,22 @@ export function enquiryForm({ up, id = "enquiry", source = "", service = "" }) {
           </div>
           <p class="enq-status enq-full" role="status" aria-live="polite"></p>
         </form>`;
+}
+
+// Pop-up version of the form, opened by "+ CONNECT NOW" (forms.js). Same Netlify form name.
+export function enquiryDialog(up) {
+  return `
+    <dialog class="enq-dialog" id="enquiryDialog" aria-labelledby="enquiryDialogTitle">
+      <div class="enq-dialog-head">
+        <div>
+          <p class="enq-dialog-kicker">&gt; CONNECT NOW<span class="terminal-cursor">_</span></p>
+          <h2 class="enq-dialog-title" id="enquiryDialogTitle">Start a <span class="title-accent">project</span></h2>
+        </div>
+        <button type="button" class="enq-dialog-close" data-close-enquiry aria-label="Close the enquiry form">×</button>
+      </div>
+      ${enquiryForm({ up, id: "modal" })}
+      <p class="enq-dialog-alt">Prefer chat? <a href="${ORG.whatsapp}" target="_blank" rel="noopener noreferrer">WhatsApp us</a> · <a href="${ORG.instagram}" target="_blank" rel="noopener noreferrer">Instagram</a></p>
+    </dialog>`;
 }
 
 export function cta(up, heading = 'Got a <span class="title-accent">project?</span>', { source = "", service = "" } = {}) {
