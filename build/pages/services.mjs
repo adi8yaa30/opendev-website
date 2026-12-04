@@ -92,7 +92,7 @@ export function servicePages() {
         ["Rewrite for answers", "Answer-first copy, FAQs and guides on the questions your buyers ask."],
         ["Measure and iterate", "Monthly prompt tracking and AI referral traffic, then the next set of pages."],
       ])],
-      ["PRICE", "What it costs", `${priceLine()}<p>AEO is quoted as a one-off audit and fix, or as monthly work if you publish regularly. The price depends on the size of the site, how it's built and how much content needs rewriting.</p>${confirm("AEO engagement models (one-off audit and fix, or monthly)")}`],
+      ["PRICE", "What it costs", `${priceLine()}<p>AEO is quoted as a one-off audit and fix, or as monthly work if you publish regularly. The price depends on the size of the site, how it's built and how much content needs rewriting.</p>`],
       ["RELATED", "Keep reading", related(up, ["aeoGuide", "web", "intl"])],
     ],
     faqs: (up) => {
