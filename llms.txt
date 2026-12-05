@@ -46,6 +46,11 @@ OpenDev was founded in December 2025 in Guwahati, India, and works remote-first 
 - [Website Cost in India 2026: Pricing Breakdown](https://opendev.agency/resources/website-cost-india/): What a website costs in India in 2026: price drivers by site type, yearly running costs, where it's safe to save, and how to compare quotes.
 - [Agency vs Freelancer vs In-House Developer (2026)](https://opendev.agency/resources/agency-vs-freelancer-vs-in-house/): Agency, freelancer or in-house developer? An honest comparison of cost, speed, skills, accountability and continuity, and when each is the right choice.
 
+## Research
+
+- [Research — How AI Recommends Software](https://opendev.agency/research/): OpenDev Research hub: studies of which software ChatGPT, Google Gemini and Perplexity recommend to buyers.
+- [Which Dental RCM Software Does AI Recommend? (2026 Study)](https://opendev.agency/research/ai-dental-rcm-software-2026/): December 2026 study of 24 AI answers to US dental billing and RCM questions: Zentist was named in 16 of 24 answers, Vyne Dental in 15 and DentalXChange in 14; AI-cited sources were mostly vendor websites.
+
 ## Company
 
 - [About OpenDev — AEO, Web & AI Development Studio](https://opendev.agency/about/): OpenDev is an AEO, web and AI development studio founded in December 2025, with 10+ projects delivered, working remote-first with businesses worldwide.

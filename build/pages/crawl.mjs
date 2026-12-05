@@ -44,14 +44,14 @@ function mainOf(html) {
 export function crawlerFiles(allPages) {
   const pages = allPages.filter((p) => !p.noindex);
   const files = [];
-  const urls = [{ loc: SITE + "/", priority: "1.0" }, ...pages.map((p) => ({ loc: `${SITE}/${p.path}`, priority: (p.sitemap && p.sitemap.priority) || "0.6" }))];
+  const urls = [{ loc: SITE + "/", priority: "1.0" }, ...pages.map((p) => ({ loc: `${SITE}/${p.path}`, priority: (p.sitemap && p.sitemap.priority) || "0.6", lastmod: p.sitemap && p.sitemap.lastmod }))];
 
   // ---------- sitemap.xml ----------
   files.push(["sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url>
     <loc>${u.loc}</loc>
-    <lastmod>${BUILD_DATE}</lastmod>
+    <lastmod>${u.lastmod || BUILD_DATE}</lastmod>
     <priority>${u.priority}</priority>
   </url>`).join("\n")}
 </urlset>
@@ -105,6 +105,10 @@ ${projects.map((p) => `- [${p.name}](${SITE}/work/${p.slug}/): ${p.client}. ${p.
 
 ${byPath("resources/").filter((p) => p.path !== "resources/").map((p) => line(p)).join("\n")}
 
+## Research
+
+${byPath("research/").map((p) => line(p, p.path === "research/" ? "OpenDev Research hub: studies of which software ChatGPT, Google Gemini and Perplexity recommend to buyers." : "December 2026 study of 24 AI answers to US dental billing and RCM questions: Zentist was named in 16 of 24 answers, Vyne Dental in 15 and DentalXChange in 14; AI-cited sources were mostly vendor websites.")).join("\n")}
+
 ## Company
 
 ${["about/", "faq/", "work/", "services/"].map((path) => { const p = pages.find((x) => x.path === path); return p ? line(p) : ""; }).join("\n")}
@@ -120,7 +124,7 @@ ${["about/", "faq/", "work/", "services/"].map((path) => { const p = pages.find(
   const homeHtml = readFileSync(new URL("index.html", ROOT), "utf8");
   const homeAbout = (homeHtml.match(/<section class="section section-about"[\s\S]*?<\/section>/) || [""])[0];
   const homeVideo = (homeHtml.match(/<p id="introVideoDesc"[\s\S]*?<\/p>/) || [""])[0];
-  const order = ["services/", "services/answer-engine-optimization/", "resources/what-is-aeo/", "services/web-development/", "services/ui-ux-design/", "services/saas-development/", "services/ai-automation/", "about/", "international-clients/", "faq/", "work/", "web-development-agency-india/", "web-development-agency-guwahati/"];
+  const order = ["services/", "services/answer-engine-optimization/", "resources/what-is-aeo/", "research/ai-dental-rcm-software-2026/", "research/", "services/web-development/", "services/ui-ux-design/", "services/saas-development/", "services/ai-automation/", "about/", "international-clients/", "faq/", "work/", "web-development-agency-india/", "web-development-agency-guwahati/"];
   const sorted = [...order.map((o) => pages.find((p) => p.path === o)).filter(Boolean), ...pages.filter((p) => !order.includes(p.path))];
 
   const full = [`# OpenDev — full site content
