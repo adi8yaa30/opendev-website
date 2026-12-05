@@ -149,6 +149,7 @@ export const FOOTER_COLS = [
     ["work/", "Work & case studies"],
     ["faq/", "FAQ"],
     ["resources/", "Guides & resources"],
+    ["research/", "Research"],
   ]],
   ["Where we work", [
     ["international-clients/", "For US, UK & Australian clients"],
@@ -317,7 +318,7 @@ export function hero({ index, kicker, h1, lead, meta }) {
           ${meta ? `<div class="meta-tag">${esc(meta)}</div>` : ""}
         </div>
         ${kicker ? `<p class="kicker-line"><span class="kicker-dot"></span>${esc(kicker)}</p>` : ""}
-        <h1 class="c-title is-long"><span class="w-line"><span class="w-line-inner">${h1}</span></span></h1>
+        <h1 class="c-title is-long${h1.replace(/<[^>]+>/g, "").length > 80 ? " is-xlong" : ""}"><span class="w-line"><span class="w-line-inner">${h1}</span></span></h1>
         ${lead ? `<p class="c-client c-lead">${lead}</p>` : ""}
       </section>`;
 }

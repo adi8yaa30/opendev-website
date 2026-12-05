@@ -913,6 +913,7 @@ h2.section-index, h3.section-index { font-weight: 400; }
 
 .kicker-line { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-display); font-size: 12px; letter-spacing: 0.35em; text-transform: uppercase; color: var(--ink); margin: 8px 0 22px; }
 .c-title.is-long { font-size: clamp(38px, 6.2vw, 96px); line-height: 0.98; max-width: 16ch; }
+.c-title.is-long.is-xlong { font-size: clamp(30px, 3.6vw, 54px); line-height: 1.04; max-width: 30ch; }
 .c-lead { max-width: 62ch; font-size: clamp(18px, 1.5vw, 22px); line-height: 1.5; color: var(--ink-dim); }
 
 /* Direct, quotable answer — the first thing on every page */
@@ -1051,3 +1052,23 @@ h2.section-index, h3.section-index { font-weight: 400; }
 .c-contact { padding-bottom: clamp(32px, 4vw, 56px); }
 .c-contact .w-cta-grid { margin-top: 0; }
 .c-contact-where { font-size: 15px; line-height: 1.5; color: var(--ink-dim); max-width: 30ch; }
+
+/* ---------- Research articles ---------- */
+.r-findings { margin-top: 26px; padding: 24px 26px; background: rgba(78, 195, 255, 0.05); box-shadow: inset 3px 0 0 var(--accent), inset 0 0 0 1px var(--line); }
+.r-findings h2 { font-family: var(--font-mono); font-size: 12px; font-weight: 400; letter-spacing: 0.3em; text-transform: uppercase; color: var(--accent); margin: 0 0 14px; }
+.r-findings ul { margin: 0; padding-left: 20px; display: grid; gap: 10px; }
+.r-findings li { color: var(--ink); line-height: 1.5; font-size: 16px; }
+.r-questions { padding-left: 22px; display: grid; gap: 6px; }
+.r-chart { margin: 22px 0 8px; }
+.r-chart figcaption { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 14px; line-height: 1.6; }
+.r-bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+.r-bars li { display: grid; grid-template-columns: 170px minmax(0, 1fr) 64px; align-items: center; gap: 12px; }
+.r-bar-name { font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--ink); }
+.r-bar-track { height: 12px; background: rgba(233, 243, 255, 0.05); box-shadow: inset 0 0 0 1px var(--line-soft); }
+.r-bar { display: block; height: 100%; background: linear-gradient(90deg, rgba(78, 195, 255, 0.55), var(--accent)); }
+.r-bar-val { font-family: var(--font-mono); font-size: 12px; color: var(--ink-dim); text-align: right; }
+@media (max-width: 560px) {
+  .r-findings { padding: 18px; }
+  .r-bars li { grid-template-columns: 112px minmax(0, 1fr) 54px; gap: 8px; }
+  .r-bar-name { font-size: 12px; }
+}

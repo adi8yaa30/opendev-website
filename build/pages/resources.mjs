@@ -267,6 +267,9 @@ ${block(1, "GUIDES", "Guides", linkCards([
       { href: "resources/website-cost-india/", name: "Website cost in India (2026)", desc: "Price drivers, recurring costs and where it's safe to save." },
       { href: "resources/agency-vs-freelancer-vs-in-house/", name: "Agency vs freelancer vs in-house", desc: "An honest comparison, including when not to hire an agency." },
     ], up))}
+${block(2, "RESEARCH", "Original research", linkCards([
+      { href: "research/ai-dental-rcm-software-2026/", name: "Which dental billing & RCM software does AI recommend?", desc: "24 answers from ChatGPT, Gemini and Perplexity to US dental billing questions (December 2026)." },
+    ], up))}
 ${cta(up)}`,
   });
 
