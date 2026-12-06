@@ -309,7 +309,7 @@ ${cta(up)}`;
 
   return {
     path: POSTING,
-    nav: "",
+    nav: "research",
     title: "Dental Insurance Payment Posting Automation for DSOs (2026) | OpenDev",
     description,
     ogType: "article",

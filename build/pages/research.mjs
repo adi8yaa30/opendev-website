@@ -156,7 +156,7 @@ ${cta(up)}`;
 
   return {
     path: ART,
-    nav: "",
+    nav: "research",
     title: "Which Dental RCM Software Does AI Recommend? (2026 Study) | OpenDev",
     description,
     ogType: "article",
@@ -183,7 +183,7 @@ function hub() {
   const up = "../";
   return {
     path: "research/",
-    nav: "",
+    nav: "research",
     title: "Research — How AI Recommends Software | OpenDev",
     description: "Original OpenDev research on which software AI tools like ChatGPT, Google Gemini and Perplexity recommend, with full data and method.",
     crumbs: [{ name: "Home", path: "" }, { name: "Research", path: "research/" }],

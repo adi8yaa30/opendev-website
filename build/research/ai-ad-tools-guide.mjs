@@ -239,7 +239,7 @@ ${cta(up)}`;
 
   return {
     path: AD_TOOLS,
-    nav: "",
+    nav: "research",
     title: "AI Tools That Make and Run Ads for Small Businesses (2026) | OpenDev",
     description,
     ogType: "article",

@@ -4,6 +4,7 @@ import { SITE, ORG, SERVICES, INDUSTRIES } from "../site.mjs";
 import { esc, pad, orgNode, serviceNode, faqNode, enquiryForm, ORG_ID, WEBSITE_ID } from "../lib.mjs";
 import { FAQ } from "./faqs.mjs";
 import { projects } from "./work.mjs";
+import { RESEARCH_LIST } from "../research/list.mjs";
 
 const up = "";
 const caseFor = (name) => projects.find((p) => p.name === name);
@@ -98,11 +99,28 @@ export function homeSections() {
         </div>
       </section>
 
+      <!-- LATEST RESEARCH -->
+      <section class="section section-home" id="research" aria-labelledby="researchTitle">
+        <div class="section-grid">
+          <aside class="section-meta">
+            <div class="section-index">06 / RESEARCH</div>
+            <div class="section-kicker"><span class="kicker-dot"></span> OPENDEV RESEARCH</div>
+          </aside>
+          <div class="section-body">
+            <h2 class="section-title" id="researchTitle">Latest <span class="title-accent">research</span></h2>
+            <ul class="h-services h-reveal">
+              ${RESEARCH_LIST.map((r, i) => `<li><a class="h-svc fx-target" href="${r.href}"><span class="h-svc-num">${pad(i + 1)}</span><span class="h-svc-name">${esc(r.name)}</span><span class="h-svc-line">${esc(r.line)}</span><span class="h-svc-arrow" aria-hidden="true">→</span></a></li>`).join("\n              ")}
+            </ul>
+            <p class="h-text h-reveal"><a class="h-link fx-target" href="research/">All research →</a></p>
+          </div>
+        </div>
+      </section>
+
       <!-- EXPLORE -->
       <section class="section section-home" id="explore" aria-labelledby="exploreTitle">
         <div class="section-grid">
           <aside class="section-meta">
-            <div class="section-index">06 / EXPLORE</div>
+            <div class="section-index">07 / EXPLORE</div>
             <div class="section-kicker"><span class="kicker-dot"></span> NEXT STEP</div>
           </aside>
           <div class="section-body">
@@ -124,6 +142,7 @@ export function homeSections() {
                 <li><a class="fx-target" href="resources/what-is-aeo/">What is AEO? (2026 guide)</a></li>
                 <li><a class="fx-target" href="resources/agency-vs-freelancer-vs-in-house/">Agency vs freelancer vs in-house</a></li>
                 <li><a class="fx-target" href="resources/website-cost-india/">What a website costs (2026)</a></li>
+                <li><a class="fx-target" href="research/">OpenDev Research</a></li>
               </ul></nav>
             </div>
             <div class="h-form h-reveal" id="enquire">

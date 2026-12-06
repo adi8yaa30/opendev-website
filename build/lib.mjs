@@ -133,6 +133,7 @@ const NAV = [
   ["about", "about/", "ABOUT"],
   ["services", "services/", "SERVICES"],
   ["work", "work/", "WORK"],
+  ["research", "research/", "RESEARCH"],
 ];
 
 export const FOOTER_COLS = [

@@ -5,7 +5,7 @@
 // ============================================================
 
 export const SITE = "https://opendev.agency";
-export const BUILD_DATE = "2026-12-04"; // used as lastmod / dateModified
+export const BUILD_DATE = "2026-12-07"; // used as lastmod / dateModified
 
 export const ORG = {
   name: "OpenDev",

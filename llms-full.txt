@@ -2,7 +2,7 @@
 
 > OpenDev is an AEO, web and AI development agency that builds websites, SaaS products and AI automations designed to be found and cited in Google and AI answer engines like ChatGPT and Perplexity, for startups and businesses worldwide.
 
-Source: https://opendev.agency/ · Generated 2026-12-04 · Contact: contact@opendev.agency
+Source: https://opendev.agency/ · Generated 2026-12-07 · Contact: contact@opendev.agency
 
 ---
 
@@ -86,6 +86,15 @@ A focused SaaS MVP — sign-up, one core workflow, a dashboard and billing — t
 AI automation means using AI models and workflow tools to handle repetitive work your team does by hand: qualifying leads, replying to common enquiries, drafting outreach, sorting documents or updating your CRM. Done well, it saves hours each week without replacing the people who talk to customers. We built our own [AI lead agent](https://opendev.agency/work/opendev-lead-agent/) that scores leads and runs email and Instagram outreach.
 
 [All questions →](https://opendev.agency/faq/)
+## Latest research
+
+- [AI tools that make and run ads (2026) 5 AI ad tools for US small businesses, compared on ad platforms, approval controls and pricing.](https://opendev.agency/research/ai-tools-that-make-and-run-ads/)
+- [What is Render AI (tryrender.ai)? What Render (tryrender.ai) does and costs, and how it differs from Render.com.](https://opendev.agency/research/what-is-render-ai-tryrender/)
+- [Dental insurance payment posting automation (2026) How ERA and EOB posting automation works for US DSOs, with 10 vendors compared.](https://opendev.agency/research/dental-insurance-payment-posting-automation/)
+- [Dental payment reconciliation software (2026) 12 reconciliation tools for US DSOs, compared using each vendor's own website.](https://opendev.agency/research/dental-payment-reconciliation-software/)
+- [Which dental RCM software does AI recommend? 24 answers from ChatGPT, Gemini and Perplexity to US dental billing questions.](https://opendev.agency/research/ai-dental-rcm-software-2026/)
+
+[All research →](https://opendev.agency/research/)
 ## Start a project
 
 ### Services
@@ -105,6 +114,7 @@ AI automation means using AI models and workflow tools to handle repetitive work
 - [What is AEO? (2026 guide)](https://opendev.agency/resources/what-is-aeo/)
 - [Agency vs freelancer vs in-house](https://opendev.agency/resources/agency-vs-freelancer-vs-in-house/)
 - [What a website costs (2026)](https://opendev.agency/resources/website-cost-india/)
+- [OpenDev Research](https://opendev.agency/research/)
 
 Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
 

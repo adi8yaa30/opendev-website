@@ -357,7 +357,7 @@ ${cta(up)}`;
 
   return {
     path: GUIDE,
-    nav: "",
+    nav: "research",
     title: "Best Dental Payment Reconciliation Software for DSOs (2026) | OpenDev",
     description,
     ogType: "article",
