@@ -233,7 +233,7 @@ const NATIVE = {
 
 const QUICK = [
   ["Best if you already use Open Dental or Dentrix Ascend and receive mostly 835 ERAs", "Start with the built-in ERA posting before buying a separate tool."],
-  ["Best for multi-location groups wanting wider RCM automation", "Zentist Remit AI (Open Dental, Denticon, Dentrix Ascend) or Dentistry Automation (automation with human-supported services)."],
+  ["Best for multi-location groups wanting wider RCM automation", "Zentist Remit AI (Open Dental, Dentrix, Eaglesoft, Denticon) or Dentistry Automation (automation with human-supported services)."],
   ["Best for independent practices that only need posting", "Dentable or VIEW AI."],
   ["Best if you want published pricing", "Fincura ($3 per claim posted) or Dentalrobot (from $0.50 per patient)."],
   ["Best for enterprise DSOs with a central billing office", "InsideRemit from InsideDesk, which is built for DSOs and combines payer portal EOB collection, EFT matching and SLA dashboards."],
