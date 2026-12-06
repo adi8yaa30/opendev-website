@@ -327,7 +327,7 @@ export function hero({ index, kicker, h1, lead, meta }) {
 // Every form posts to Web3Forms, which emails each submission to the address tied to the access key.
 // forms.js submits it in place as JSON; without JavaScript the form posts normally and Web3Forms
 // redirects to /thanks/.
-export const WEB3FORMS_KEY = "TODO_WEB3FORMS_KEY";
+export const WEB3FORMS_KEY = "ced0da92-b12a-48db-950f-6f5897b72b23";
 export const SERVICE_OPTIONS = ["AEO / AI search visibility", "Website", "UI/UX design", "SaaS / web app", "AI automation", "Mobile app", "Not sure yet"];
 
 export function enquiryForm({ up, id = "enquiry", source = "", service = "" }) {
