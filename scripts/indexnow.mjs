@@ -5,13 +5,19 @@
 //   node scripts/indexnow.mjs URL1 URL2 ...   submit only these URLs
 //   node scripts/indexnow.mjs --all           every <loc> in sitemap.xml
 //   node scripts/indexnow.mjs --changed       sitemap URLs with <lastmod> today or yesterday (UTC)
+//
+// Optional: --engine api.indexnow.org (default) | www.bing.com  (POSTs the same JSON body to that engine)
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
 const HOST = "opendev.agency";
 const KEY = "51ae6680c1f2fb5e13f881030269a327";
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
-const ENDPOINT = "https://api.indexnow.org/indexnow";
+const ENGINES = {
+  "api.indexnow.org": "https://api.indexnow.org/indexnow",
+  "www.bing.com": "https://www.bing.com/indexnow",
+};
+const DEFAULT_ENGINE = "api.indexnow.org";
 const MAX_URLS = 10000;
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 
@@ -42,6 +48,19 @@ function isOwnUrl(u) {
 }
 
 const args = process.argv.slice(2);
+let engine = DEFAULT_ENGINE;
+const engineAt = args.findIndex((a) => a === "--engine" || a.startsWith("--engine="));
+if (engineAt !== -1) {
+  const arg = args[engineAt];
+  const inline = arg.startsWith("--engine=");
+  engine = inline ? arg.slice("--engine=".length) : args[engineAt + 1];
+  args.splice(engineAt, inline ? 1 : 2);
+  if (!ENGINES[engine]) {
+    console.error(`Unknown engine "${engine || ""}". Allowed: ${Object.keys(ENGINES).join(", ")}`);
+    process.exit(2);
+  }
+}
+const ENDPOINT = ENGINES[engine];
 let urls;
 if (args.includes("--all")) {
   urls = readSitemap().map((u) => u.loc);
@@ -52,7 +71,7 @@ if (args.includes("--all")) {
 } else if (args.length && !args.some((a) => a.startsWith("--"))) {
   urls = args;
 } else {
-  console.error("Usage: node scripts/indexnow.mjs URL1 URL2 ... | --all | --changed");
+  console.error("Usage: node scripts/indexnow.mjs [--engine api.indexnow.org|www.bing.com] URL1 URL2 ... | --all | --changed");
   process.exit(2);
 }
 
@@ -69,7 +88,7 @@ if (!urlList.length) {
   process.exit(0);
 }
 
-console.log(`Submitting ${urlList.length} URL(s) to IndexNow:\n  ${urlList.join("\n  ")}`);
+console.log(`Submitting ${urlList.length} URL(s) to IndexNow via ${ENDPOINT}:\n  ${urlList.join("\n  ")}`);
 try {
   const res = await fetch(ENDPOINT, {
     method: "POST",
