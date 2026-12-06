@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en-IN" class="is-explorable">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dental Insurance Payment Posting Automation for DSOs (2026) | OpenDev</title>
+    <meta name="description" content="How US DSOs automate dental insurance payment posting: ERA vs paper EOB posting, exceptions, PMS write-back and the vendors that do it." />
+    <meta name="author" content="OpenDev" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="theme-color" content="#02060f" />
+    <link rel="canonical" href="https://opendev.agency/research/dental-insurance-payment-posting-automation/" />
+    <link rel="icon" type="image/png" href="../../favicon.png?v=2" />
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png?v=2" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="OpenDev" />
+    <meta property="og:title" content="Dental Insurance Payment Posting Automation for DSOs (2026) | OpenDev" />
+    <meta property="og:description" content="How US DSOs automate dental insurance payment posting: ERA vs paper EOB posting, exceptions, PMS write-back and the vendors that do it." />
+    <meta property="og:url" content="https://opendev.agency/research/dental-insurance-payment-posting-automation/" />
+    <meta property="og:image" content="https://opendev.agency/assets/og/research-dental-insurance-payment-posting-automation.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Dental Insurance Payment Posting Automation for DSOs (2026) | OpenDev" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dental Insurance Payment Posting Automation for DSOs (2026) | OpenDev" />
+    <meta name="twitter:description" content="How US DSOs automate dental insurance payment posting: ERA vs paper EOB posting, exceptions, PMS write-back and the vendors that do it." />
+    <meta name="twitter:image" content="https://opendev.agency/assets/og/research-dental-insurance-payment-posting-automation.jpg" />
+    <script>
+      // Relative paths need the trailing slash: /about → /about/
+      if (!/\/$|\.html$/.test(location.pathname)) location.replace(location.pathname + "/" + location.search + location.hash);
+      (function () {
+        var d = document.documentElement;
+        d.classList.add("js");
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../../work/work.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://opendev.agency/research/dental-insurance-payment-posting-automation/#article","headline":"Dental Insurance Payment Posting Automation for US DSOs: How It Works and What to Buy (2026)","description":"How US DSOs automate dental insurance payment posting: ERA vs paper EOB posting, exceptions, PMS write-back and the vendors that do it.","author":{"@type":"Organization","@id":"https://opendev.agency/#organization","name":"OpenDev","url":"https://opendev.agency/"},"publisher":{"@type":"Organization","@id":"https://opendev.agency/#organization","name":"OpenDev","url":"https://opendev.agency/"},"datePublished":"2026-12-06","dateModified":"2026-12-06","mainEntityOfPage":"https://opendev.agency/research/dental-insurance-payment-posting-automation/","image":"https://opendev.agency/assets/og/research-dental-insurance-payment-posting-automation.jpg","inLanguage":"en"},{"@type":"FAQPage","@id":"https://opendev.agency/research/dental-insurance-payment-posting-automation/#faq","mainEntity":[{"@type":"Question","name":"What is dental insurance payment posting?","acceptedAnswer":{"@type":"Answer","text":"Dental insurance payment posting is recording each insurance payment, with its adjustments and write-offs, against the correct claim line on the patient ledger in the practice management system (PMS). Payment posting is different from payment reconciliation, which checks posted payments against bank deposits."}},{"@type":"Question","name":"Can dental insurance payments be posted automatically?","acceptedAnswer":{"@type":"Answer","text":"Yes, in part. Dentrix, Dentrix Ascend and Open Dental state in their own documentation that they can auto-post standard 835 ERAs, and AI posting tools also read paper and payer portal EOBs. Denials, underpayments and unmatched payments still need human review."}},{"@type":"Question","name":"What is the difference between ERA posting and EOB posting?","acceptedAnswer":{"@type":"Answer","text":"An ERA (electronic remittance advice, the 835 file) is a standard electronic file that a practice management system can read and post automatically. An EOB (explanation of benefits) is a paper or PDF document that a person or AI software must read before the payment can be posted."}},{"@type":"Question","name":"Which payment posting software works with Dentrix, Eaglesoft and Open Dental?","acceptedAnswer":{"@type":"Answer","text":"Dentable, Elva, ScoutIQ and VIEW AI each name Dentrix, Eaglesoft and Open Dental on their own websites, and Dentistry Automation names all three on its payment posting page. Zentist lists all three in its llms.txt, but its AutoPosting AI page says it currently integrates only with Open Dental."}},{"@type":"Question","name":"How do DSOs handle payment posting across many locations?","acceptedAnswer":{"@type":"Answer","text":"Many DSOs post insurance payments from a central billing office that works ERAs and EOBs for every location. Posting automation vendors that describe DSO or multi-location support include Dentalrobot, Dentistry Automation, InsideDesk InsideRemit, ScoutIQ and Zentist Remit AI."}},{"@type":"Question","name":"Does InsideDesk automate payment posting?","acceptedAnswer":{"@type":"Answer","text":"InsideDesk describes InsideRemit as software that automates dental payment posting by connecting EFT deposits, remittances and PMS data, with automated EOB collection from payer portals. insidedesk.com does not name the practice management systems InsideRemit works with."}}]},{"@type":"ItemList","@id":"https://opendev.agency/research/dental-insurance-payment-posting-automation/#vendors","name":"Dental payment posting automation software reviewed (alphabetical)","itemListOrder":"https://schema.org/ItemListUnordered","numberOfItems":10,"itemListElement":[{"@type":"ListItem","position":1,"name":"Dentable","url":"https://opendev.agency/research/dental-insurance-payment-posting-automation/#dentable"},{"@type":"ListItem","position":2,"name":"Dentalrobot payment posting","url":"https://opendev.agency/research/dental-insurance-payment-posting-automation/#dentalrobot"},{"@type":"ListItem","position":3,"name":"Dentistry Automation payment posting","url":"https://opendev.agency/research/dental-insurance-payment-posting-automation/#dentistry-automation"},{"@type":"ListItem","position":4,"name":"Elva","url":"https://opendev.agency/research/dental-insurance-payment-posting-automation/#elva"},{"@type":"ListItem","position":5,"name":"InsideRemit (InsideDesk)","url":"https://opendev.agency/research/dental-insurance-payment-posting-automation/#insidedesk"},{"@type":"ListItem","position":6,"name":"Lassie","url":"https://opendev.agency/research/dental-insurance-payment-posting-automation/#lassie"},{"@type":"ListItem","position":7,"name":"Posted Dental","url":"https://opendev.agency/research/dental-insurance-payment-posting-automation/#posted-dental"},{"@type":"ListItem","position":8,"name":"ScoutIQ","url":"https://opendev.agency/research/dental-insurance-payment-posting-automation/#scoutiq"},{"@type":"ListItem","position":9,"name":"VIEW AI","url":"https://opendev.agency/research/dental-insurance-payment-posting-automation/#view-ai"},{"@type":"ListItem","position":10,"name":"Remit AI and AutoPosting AI (Zentist)","url":"https://opendev.agency/research/dental-insurance-payment-posting-automation/#zentist"}]},{"@type":"BreadcrumbList","@id":"https://opendev.agency/research/dental-insurance-payment-posting-automation/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://opendev.agency/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://opendev.agency/research/"},{"@type":"ListItem","position":3,"name":"Dental insurance payment posting automation guide (2026)","item":"https://opendev.agency/research/dental-insurance-payment-posting-automation/"}]},{"@type":"WebPage","@id":"https://opendev.agency/research/dental-insurance-payment-posting-automation/#webpage","url":"https://opendev.agency/research/dental-insurance-payment-posting-automation/","name":"Dental Insurance Payment Posting Automation for DSOs (2026) | OpenDev","description":"How US DSOs automate dental insurance payment posting: ERA vs paper EOB posting, exceptions, PMS write-back and the vendors that do it.","isPartOf":{"@id":"https://opendev.agency/#website"},"about":{"@id":"https://opendev.agency/#organization"},"inLanguage":"en","dateModified":"2026-12-04","breadcrumb":{"@id":"https://opendev.agency/research/dental-insurance-payment-posting-automation/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://opendev.agency/assets/og/research-dental-insurance-payment-posting-automation.jpg"}},{"@type":"Organization","@id":"https://opendev.agency/#organization","name":"OpenDev","url":"https://opendev.agency/"}]}</script>
+  </head>
+  <body class="is-explorable work-page" data-page="content">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span class="cursor-label">VIEW</span></div>
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+    <div class="page-transition" aria-hidden="true">
+      <span class="pt-bar pt-bar-1"></span><span class="pt-bar pt-bar-2"></span><span class="pt-bar pt-bar-3"></span>
+      <div class="pt-readout"><span class="pt-readout-prefix">&gt; </span><span class="pt-readout-text" id="ptReadoutText">TRANSMITTING</span><span class="pt-readout-cursor">_</span></div>
+      <div class="pt-grid"></div>
+    </div>
+
+    <header class="topbar work-topbar">
+      <a href="../../" class="brand fx-target" aria-label="OpenDev home">
+        <img src="../../logo.png" alt="OpenDev logo" width="36" height="36" />
+      </a>
+      <button class="nav-toggle fx-target" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="topNav">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav class="top-nav" id="topNav" aria-label="Main">
+        <a href="../../" class="nav-link fx-target"><span class="nav-dot"></span>HOME</a>
+        <a href="../../about/" class="nav-link fx-target"><span class="nav-dot"></span>ABOUT</a>
+        <a href="../../services/" class="nav-link fx-target"><span class="nav-dot"></span>SERVICES</a>
+        <a href="../../work/" class="nav-link fx-target"><span class="nav-dot"></span>WORK</a>
+        <a href="../../contact/" class="btn-clip btn-ghost nav-cta fx-target" data-open-enquiry aria-haspopup="dialog" aria-label="Connect now: open the enquiry form">
+          <span class="btn-icon">+</span> CONNECT NOW
+        </a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="w-wrap c-crumbs-wrap"><nav class="c-crumbs" aria-label="Breadcrumb"><ol><li><a class="fx-target" href="../../">Home</a></li><li><a class="fx-target" href="../../research/">Research</a></li><li aria-current="page">Dental insurance payment posting automation guide (2026)</li></ol></nav></div>
+
+
+      <section class="c-hero w-wrap">
+        <div class="c-hero-top">
+          <div class="section-index" data-type>RESEARCH / BUYER&#39;S GUIDE</div>
+          
+        </div>
+        <p class="kicker-line"><span class="kicker-dot"></span>OpenDev Research · Published December 2026 · Last reviewed December 6, 2026</p>
+        <h1 class="c-title is-long is-xlong"><span class="w-line"><span class="w-line-inner">Dental Insurance Payment Posting Automation for US DSOs: <span class="title-accent">How It Works and What to Buy</span> (2026)</span></span></h1>
+        
+      </section>
+
+      <section class="w-wrap c-intro">
+        <div class="r-findings" role="region" aria-labelledby="quickTitle">
+          <h2 id="quickTitle">Quick answer</h2>
+          <p>Dental insurance payment posting means recording each insurance payment and adjustment against the right claim line in the practice management system (PMS). Standard 835 ERAs can often be auto-posted by the PMS itself, as Dentrix, Dentrix Ascend and Open Dental describe in their own documentation. Most manual posting work remains in paper EOBs, payer portal EOBs and virtual card payments. US DSOs automate that work with AI posting tools that read EOBs, post routine payments and send exceptions to a person.</p>
+        </div>
+      </section>
+
+    <section class="c-block w-wrap" id="what">
+      <div class="section-index">01 / DEFINITION</div>
+      <div class="c-prose">
+        <h2>What is dental insurance payment posting?</h2>
+        
+        <p><strong>Dental insurance payment posting is the step where a dental practice records each insurance payment in its practice management system (PMS), line by line, against the claim the payment pays.</strong></p>
+        <p>A payment is posted from its remittance: an electronic remittance advice (ERA, the 835 file) or a paper or payer portal explanation of benefits (EOB). For each procedure on the claim, the poster records the amount paid, the contractual adjustment or write-off, and the patient's share. Correct posting keeps the patient ledger, insurance AR and patient statements accurate.</p>
+        <p>Payment posting is not the same as payment reconciliation. Posting puts the payment on the ledger. Reconciliation checks that posted payments match the EFTs, checks and virtual card payments that reached the bank. Bank matching is covered in OpenDev's <a href="../../research/dental-payment-reconciliation-software/">guide to dental payment reconciliation software</a>.</p>
+      </div>
+    </section>
+
+    <section class="c-block w-wrap" id="dso">
+      <div class="section-index">02 / DSO SCALE</div>
+      <div class="c-prose">
+        <h2>Why is payment posting harder for DSOs?</h2>
+        
+        <p><strong>Payment posting is harder for dental service organizations (DSOs) because the volume, the number of payers and the number of systems grow with every location.</strong></p>
+        <ul>
+          <li><strong>Many locations:</strong> a DSO posts payments for dozens of offices, often from a central billing office.</li>
+          <li><strong>Multiple tax IDs:</strong> payers pay each TIN separately, and one payment can cover patients at several locations.</li>
+          <li><strong>Many payers:</strong> each payer has its own remittance format, portal and enrollment rules.</li>
+          <li><strong>Paper and portal EOBs:</strong> payers that do not send ERAs force staff to download portal PDFs or scan paper EOBs.</li>
+          <li><strong>Posting backlogs:</strong> unposted payments make insurance AR look older than it is and delay correct patient statements.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="c-block w-wrap" id="era-vs-ai">
+      <div class="section-index">03 / COMPARISON</div>
+      <div class="c-prose">
+        <h2>ERA auto-posting vs AI EOB posting: what is the difference?</h2>
+        
+        <p><strong>ERA auto-posting reads standard 835 files inside the PMS, while AI EOB posting reads paper and portal documents that a PMS cannot read on its own.</strong></p>
+        <div class="c-table-wrap"><table class="c-table"><thead><tr><th scope="col"></th><th scope="col">ERA auto-posting</th><th scope="col">AI EOB posting</th></tr></thead><tbody><tr><th scope="row">Input type</th><td>Standard 835 ERA files</td><td>Paper EOBs, payer portal PDFs and ERAs; some tools also handle virtual card payments</td></tr><tr><th scope="row">Which payers</th><td>Payers that send ERAs and that the practice is enrolled with</td><td>Any payer whose EOB can be scanned, downloaded or retrieved from a payer portal</td></tr><tr><th scope="row">Setup</th><td>ERA enrollment with each payer and the clearinghouse, then PMS settings</td><td>PMS connection, payer portal access and posting rules, configured with the vendor</td></tr><tr><th scope="row">Exceptions</th><td>Claims that fail matching stay on the ERA for manual posting</td><td>Uncertain items go to a review queue or to staff, with a reason</td></tr><tr><th scope="row">Typical tool</th><td>Native PMS feature plus a clearinghouse, for example Open Dental with DentalXChange ClaimConnect</td><td>AI posting vendor, such as the vendors profiled in this guide</td></tr></tbody></table></div>
+      </div>
+    </section>
+
+    <section class="c-block w-wrap" id="automation">
+      <div class="section-index">04 / SCOPE</div>
+      <div class="c-prose">
+        <h2>What can and cannot be automated in dental payment posting?</h2>
+        
+        <p><strong>Routine, clean payments can be posted automatically, but payments that need a judgment still need a person.</strong></p>
+        <p>Can be automated:</p>
+        <ul>
+          <li>Routine ERA lines that match a claim and pay as expected.</li>
+          <li>Standard contractual adjustments and write-offs, following the practice's rules.</li>
+          <li>Data extraction from paper, PDF and payer portal EOBs.</li>
+        </ul>
+        <p>Needs human review:</p>
+        <ul>
+          <li>Denials, which need follow-up or an appeal.</li>
+          <li>Underpayments and overpayments against the expected fee.</li>
+          <li>Bundled payments that cover several patients or claims.</li>
+          <li>Payments that cannot be matched to a claim.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="c-block w-wrap" id="native">
+      <div class="section-index">05 / NATIVE PMS</div>
+      <div class="c-prose">
+        <h2>Can your PMS auto-post insurance payments on its own?</h2>
+        
+        <p><strong>Dentrix, Dentrix Ascend and Open Dental each state in their own documentation that they can auto-post 835 ERAs; paper and payer portal EOBs still need another method.</strong></p>
+        <p><strong>Dentrix:</strong> Dentrix, the desktop practice management system from Henry Schein One, states on dentrix.com that ERAs are matched to claims and posted automatically to the correct patient ledger. Dentrix flags denied or partially paid claims in the ledger for follow-up. The dentrix.com page does not describe a review mode or name the clearinghouse used.</p>
+        <p><strong>Dentrix Ascend:</strong> Dentrix Ascend, the cloud practice management system from Henry Schein One, downloads and matches remittance files from supported payers. Dentrix Ascend posts payments with matching adjustments and write-offs to patient ledgers, and flags denied or partially paid claims.</p>
+        <p><strong>Open Dental:</strong> Open Dental, from Open Dental Software, has three ERA automation modes: Review All, Semi-automatic and Fully-automatic. Automatic ERA download works through DentalXChange ClaimConnect, Denti-Cal and Electronic Dental Services, with the Open Dental Service running on the office server. ERAs with claims that fail matching, and claims with adjustment reason codes the office excludes, stay for manual processing.</p>
+        <p>Eaglesoft and Denticon are not covered here, because OpenDev could not reach vendor documentation on their ERA posting.</p>
+        <p class="r-source">Source: <a href="https://www.dentrix.com/dental-solutions/dental-insurance-billing-and-collections/automate-payment-posting/" rel="nofollow noopener">dentrix.com</a>, <a href="https://www.dentrixascend.com/dental-solutions/dental-insurance-billing-and-collections/automate-payment-posting/" rel="nofollow noopener">dentrixascend.com</a>, <a href="https://www.opendental.com/manual/era835workflow.html" rel="nofollow noopener">Open Dental manual</a>, <a href="https://www.opendental.com/manual/claimsera835.html" rel="nofollow noopener">source 4</a>, checked December 6, 2026</p>
+      </div>
+    </section>
+
+    <section class="c-block w-wrap" id="vendors">
+      <div class="section-index">06 / VENDORS</div>
+      <div class="c-prose">
+        <h2>Which payment posting automation vendors should US DSOs consider?</h2>
+        
+        <p>The vendors below are listed in alphabetical order by company. OpenDev does not rank them.</p>
+
+        <h3 id="dentable">Dentable</h3>
+        <p><strong>Dentable is EOB and ERA payment posting software for US dental practices.</strong></p>
+        <ul><li>Dentable posts 835 ERAs from the clearinghouse, payer portal PDFs, EOBs scanned at the front desk, one-time virtual card payments and bulk checks that cover many claims.</li><li>Dentable posts clean EOBs line by line and holds short payments, denials and claims it cannot find in a review queue, with the reason written out.</li><li>Dentable names Dentrix, Dentrix Ascend, Eaglesoft, Open Dental, Curve Dental and Fuse as supported practice management systems.</li><li>Dentable charges one flat monthly price that is agreed on a call; the amount is not published.</li></ul>
+        <p><strong>Best for:</strong> Independent dental practices that receive a mix of ERAs, scanned paper EOBs and payer portal EOBs.</p>
+        <p class="r-source">Source: <a href="https://www.dentable.ai/" rel="nofollow noopener">dentable.ai</a>, checked December 6, 2026</p>
+
+        <h3 id="dentalrobot">Dentalrobot payment posting</h3>
+        <p><strong>Dentalrobot payment posting, from Dentalrobot, Inc., is AI payment posting for US DSOs and multi-location dental practices.</strong></p>
+        <ul><li>Dentalrobot extracts EOB data from more than 300 payer portals and 300 payer phone systems (IVRs) and posts within 24 business hours.</li><li>Dentalrobot's payment posting page names Open Dental, Denticon and Dentrix Enterprise as supported practice management systems.</li><li>Dentalrobot describes its payment posting as human supported; a review queue and 835 ERA handling are not described.</li><li>Dentalrobot publishes payment posting pricing from $0.50 per patient, including EOB extraction, or a flat fee per office.</li></ul>
+        <p><strong>Best for:</strong> DSOs on Open Dental, Denticon or Dentrix Enterprise whose payers send most EOBs through payer portals.</p>
+        <p class="r-source">Source: <a href="https://www.dentalrobot.ai/payment-posting" rel="nofollow noopener">dentalrobot.ai</a>, checked December 6, 2026</p>
+
+        <h3 id="dentistry-automation">Dentistry Automation payment posting</h3>
+        <p><strong>Dentistry Automation, based in Minnetonka, Minnesota, offers AI payment posting with human support for US dental practices and DSOs.</strong></p>
+        <ul><li>Dentistry Automation maps 835 ERA and payer portal remittance data to claims, service lines and adjustments; support for paper EOBs and checks is confirmed during a discovery phase.</li><li>Dentistry Automation writes clean items back to the PMS where the connection allows, and routes uncertain matches, unusual adjustments, denials and missing remittances to exception queues worked by staff.</li><li>Dentistry Automation's payment posting page names Denticon, Open Dental, Dentrix and Eaglesoft; its homepage lists more systems, including Dentrix Ascend and Dentrix Enterprise, with configuration confirmed in discovery.</li><li>Dentistry Automation prices by written quote, based on the PMS, the number of locations and the workflows automated.</li></ul>
+        <p><strong>Best for:</strong> Multi-location dental groups that want posting automation combined with human-supported revenue cycle services.</p>
+        <p class="r-source">Source: <a href="https://dentistryautomation.com/payment-posting/" rel="nofollow noopener">dentistryautomation.com</a>, <a href="https://dentistryautomation.com/" rel="nofollow noopener">source 2</a>, checked December 6, 2026</p>
+
+        <h3 id="elva">Elva</h3>
+        <p><strong>Elva, from Elva Health Technologies, is an AI workspace for US dental practices that includes insurance payment posting.</strong></p>
+        <ul><li>Elva posts ERA payments read from the practice management system, paper EOBs uploaded to its Document Center and virtual card payments. Elva does not receive ERAs itself and works alongside the existing clearinghouse.</li><li>Elva checks payer portals and payer phone lines when an ERA is incomplete, and asks staff a single question about an unusual payment only after trying every channel.</li><li>Elva reverses any posting that fails its read-back check and returns it to staff with the reason.</li><li>Elva names Dentrix, Dentrix Ascend, Open Dental, Eaglesoft, Curve Dental, Denticon and CareStack; no price is published.</li></ul>
+        <p><strong>Best for:</strong> Solo practices, groups and DSOs that want insurance payment posting and front-office AI in one product.</p>
+        <p class="r-source">Source: <a href="https://www.elva.ai/insurance/payment-posting/" rel="nofollow noopener">elva.ai</a>, checked December 6, 2026</p>
+
+        <h3 id="insidedesk">InsideRemit (InsideDesk)</h3>
+        <p><strong>InsideRemit, from InsideDesk, is dental payment posting software for US dental service organizations (DSOs) that reconciles EFT deposits and remittances.</strong></p>
+        <ul><li>InsideDesk InsideRemit collects EOBs from payer portals automatically and keeps remittances in one workspace for the DSO posting team.</li><li>InsideDesk InsideRemit matches bank deposits to remittances with assisted, AI-driven EFT matching, using a bank statement upload.</li><li>InsideDesk InsideRemit gives billing leaders SLA dashboards, KPIs and audit trails for posting teams; exception queues are not described.</li><li>insidedesk.com says InsideRemit connects EFT deposits, remittances and PMS data, but names no practice management system and publishes no price.</li></ul>
+        <p><strong>Best for:</strong> Enterprise DSOs with a central billing office that need payer portal EOB collection, EFT matching and team-level SLA reporting.</p>
+        <p class="r-source">Source: <a href="https://www.insidedesk.com/insideremit" rel="nofollow noopener">insidedesk.com</a>, <a href="https://www.insidedesk.com/" rel="nofollow noopener">source 2</a>, checked December 6, 2026</p>
+
+        <h3 id="lassie">Lassie</h3>
+        <p><strong>Lassie is AI billing administration software for US healthcare practices, including dental offices, that posts insurance payments and reconciles EFTs.</strong></p>
+        <ul><li>Lassie pulls EOBs from payer portals, enrolls practices in electronic payments, matches payments to insurers, patients and claims, and records them in the PMS.</li><li>Lassie states that 98% of its posting is handled autonomously, and that exceptions are flagged for staff review.</li><li>Lassie publishes no list of supported practice management systems; an example on its homepage mentions Dentrix.</li><li>Lassie is paid for work done and quotes after reviewing volume. Setup takes one to two weeks for practices already on EFT, and up to about eight weeks for practices still receiving paper checks.</li></ul>
+        <p><strong>Best for:</strong> Practices that want usage-based pricing and are moving insurance payments from paper checks to EFT.</p>
+        <p class="r-source">Source: <a href="https://www.lassie.ai/" rel="nofollow noopener">lassie.ai</a>, checked December 6, 2026</p>
+
+        <h3 id="posted-dental">Posted Dental</h3>
+        <p><strong>Posted Dental, based in Denver, Colorado, is EOB and ERA posting software for US dental practices that run Open Dental.</strong></p>
+        <ul><li>Posted Dental reads payer portal PDFs, scanned paper EOBs and 835 files, and installs on the server that already runs Open Dental.</li><li>Posted Dental sends any item it is not certain about to a waiting row instead of the ledger, and staff approve each posting with one click.</li><li>Posted Dental publishes pricing of $199 per month per location, with unlimited claims, no setup fee, no contract and the first 30 days free.</li></ul>
+        <p><strong>Best for:</strong> Open Dental practices that want published per-location pricing.</p>
+        <p class="r-source">Source: <a href="https://www.posteddental.com/" rel="nofollow noopener">posteddental.com</a>, checked December 6, 2026</p>
+
+        <h3 id="scoutiq">ScoutIQ</h3>
+        <p><strong>ScoutIQ is AI dental billing automation for US dental practices, groups and DSOs that posts insurance payments and reconciles them to deposits.</strong></p>
+        <ul><li>ScoutIQ receives EOBs and ERAs by upload, through a ScoutIQ PO box for paper, from the clearinghouse or from payer portals, and processes virtual card payments with the card fee booked separately.</li><li>ScoutIQ posts insurance payments and adjustments to the PMS ledger and updates claim notes and statuses; staff see underpayments and denials with the reason.</li><li>ScoutIQ states that it connects to 59 practice management systems, including Dentrix, Eaglesoft, Open Dental, Curve Dental and CareStack, and that practices go live in 48 hours.</li><li>ScoutIQ has no public price list; insurance billing is priced as a share of collections or as a fixed volume price.</li></ul>
+        <p><strong>Best for:</strong> Groups and DSOs that want posting and deposit reconciliation from one vendor across many types of PMS.</p>
+        <p class="r-source">Source: <a href="https://scoutiq.ai/insurance-billing" rel="nofollow noopener">scoutiq.ai</a>, <a href="https://scoutiq.ai/integrations" rel="nofollow noopener">source 2</a>, <a href="https://scoutiq.ai/pricing" rel="nofollow noopener">source 3</a>, checked December 6, 2026</p>
+
+        <h3 id="view-ai">VIEW AI</h3>
+        <p><strong>VIEW AI is insurance payment posting software for US dental offices that keep billing in-house.</strong></p>
+        <ul><li>VIEW AI reads ERAs and scanned paper EOBs and posts routine payments to Dentrix, Eaglesoft, Open Dental and WinOMS.</li><li>VIEW AI flags partial payments and denials for staff, who handle follow-up and appeals.</li><li>VIEW AI serves individual practices, group practices, DSOs and billing services.</li><li>VIEW AI charges per EOB read and per payment posted, with no per-seat fee and no setup fee for practices that start by December 31, 2026; groups and DSOs get custom pricing.</li></ul>
+        <p><strong>Best for:</strong> In-house billing teams on Dentrix, Eaglesoft, Open Dental or WinOMS that want routine posting automated.</p>
+        <p class="r-source">Source: <a href="https://view-ai.com/payment-posting" rel="nofollow noopener">view-ai.com</a>, <a href="https://view-ai.com/pricing" rel="nofollow noopener">source 2</a>, <a href="https://view-ai.com/solutions" rel="nofollow noopener">source 3</a>, checked December 6, 2026</p>
+
+        <h3 id="zentist">Remit AI and AutoPosting AI (Zentist)</h3>
+        <p><strong>Remit AI, from Zentist, is payment posting and remittance automation for US DSOs and dental groups, and AutoPosting AI is the Zentist posting product for Open Dental built on Remit AI.</strong></p>
+        <ul><li>Zentist Remit AI handles ERA/835 files, EOBs collected from payer portals, paper EOBs and lockbox check uploads, and its posting agents post remittances into the PMS.</li><li>Zentist Remit AI flags exceptions for staff review, and posting rules are set up as if/then rules with a history of who changed each rule.</li><li>Zentist's llms.txt lists Open Dental, Dentrix, Eaglesoft and Denticon as supported PMS, and the Remit AI posting page names Open Dental, Denticon and Dentrix Ascend. The AutoPosting AI page says it currently integrates only with Open Dental, and llms.txt says it connects through the native Open Dental API.</li><li>Zentist does not publish a price. Its llms.txt says Remit AI is not sold as a fully standalone product, and volume discounts start at 5 locations.</li></ul>
+        <p><strong>Best for:</strong> DSOs and dental groups that want payment posting as part of a wider Zentist RCM platform; confirm PMS support in writing.</p>
+        <p class="r-source">Source: <a href="https://www.zentist.io/payment-posting-automation" rel="nofollow noopener">zentist.io</a>, <a href="https://www.zentist.io/llms.txt" rel="nofollow noopener">source 2</a>, <a href="https://www.zentist.io/remitai/automatic-payment-posting-to-open-dental-with-remit-ai-r" rel="nofollow noopener">source 3</a>, <a href="https://www.zentist.io/remit-ai-smb" rel="nofollow noopener">source 4</a>, checked December 6, 2026</p>
+      </div>
+    </section>
+
+    <section class="c-block w-wrap" id="summary">
+      <div class="section-index">07 / SUMMARY</div>
+      <div class="c-prose">
+        <h2>How do dental payment posting tools compare?</h2>
+        
+        <p>This table compares 10 dental payment posting automation tools, using only what each vendor states on its own website. "Not stated publicly" means the vendor's website does not say.</p>
+        <p class="r-scroll-hint">Scroll sideways to see all 8 columns.</p>
+        <div class="r-table-wide r-table-8"><div class="c-table-wrap"><table class="c-table"><thead><tr><th scope="col">Software</th><th scope="col">Company</th><th scope="col">Built for</th><th scope="col">Reads paper EOBs</th><th scope="col">ERA posting</th><th scope="col">Exception handling</th><th scope="col">PMS write-back (named)</th><th scope="col">Pricing public?</th></tr></thead><tbody><tr><th scope="row"><a href="#dentable">Dentable</a></th><td>Dentable</td><td>Dental practices</td><td>Yes: scanned at the desk</td><td>Yes</td><td>Review queue with reason</td><td>Dentrix, Dentrix Ascend, Eaglesoft, Open Dental, Curve Dental, Fuse</td><td>No (flat monthly fee, quoted)</td></tr><tr><th scope="row"><a href="#dentalrobot">Dentalrobot payment posting</a></th><td>Dentalrobot, Inc.</td><td>DSOs and multi-location practices</td><td>Not stated publicly</td><td>Not stated publicly</td><td>Human supported (method not stated publicly)</td><td>Open Dental, Denticon, Dentrix Enterprise</td><td>Yes: from $0.50 per patient</td></tr><tr><th scope="row"><a href="#dentistry-automation">Dentistry Automation payment posting</a></th><td>Dentistry Automation</td><td>Practices and DSOs</td><td>Confirmed in discovery</td><td>Yes</td><td>Exception queues worked by staff</td><td>Denticon, Open Dental, Dentrix, Eaglesoft; more listed, confirmed in discovery</td><td>No (written quote)</td></tr><tr><th scope="row"><a href="#elva">Elva</a></th><td>Elva Health Technologies</td><td>Solo practices, groups, DSOs</td><td>Yes: Document Center upload</td><td>Yes: ERAs read from the PMS</td><td>One question to staff; failed postings reversed</td><td>Dentrix, Dentrix Ascend, Open Dental, Eaglesoft, Curve Dental, Denticon, CareStack</td><td>No</td></tr><tr><th scope="row"><a href="#insidedesk">InsideRemit (InsideDesk)</a></th><td>InsideDesk</td><td>DSOs</td><td>Not stated publicly</td><td>Not stated publicly</td><td>Not stated publicly (offers SLA dashboards, KPIs and audit trails)</td><td>Not stated publicly (uses PMS data)</td><td>No</td></tr><tr><th scope="row"><a href="#lassie">Lassie</a></th><td>Lassie</td><td>Healthcare practices, including dental</td><td>Paper checks moved to EFT</td><td>Not stated publicly</td><td>Exceptions flagged for staff</td><td>Not named</td><td>No (usage-based, quoted)</td></tr><tr><th scope="row"><a href="#posted-dental">Posted Dental</a></th><td>Posted Dental</td><td>Open Dental practices</td><td>Yes: scanned</td><td>Yes: 835 files</td><td>Waiting row; one-click approval</td><td>Open Dental</td><td>Yes: $199/month per location</td></tr><tr><th scope="row"><a href="#scoutiq">ScoutIQ</a></th><td>ScoutIQ</td><td>Practices, groups, DSOs</td><td>Yes: upload or PO box</td><td>Yes</td><td>Underpayments and denials sent to staff with reason</td><td>59 PMS, including Dentrix, Eaglesoft, Open Dental, Curve Dental, CareStack</td><td>No</td></tr><tr><th scope="row"><a href="#view-ai">VIEW AI</a></th><td>VIEW AI</td><td>Practices, groups, DSOs, billing services</td><td>Yes: scanned</td><td>Yes</td><td>Partial payments and denials flagged for staff</td><td>Dentrix, Eaglesoft, Open Dental, WinOMS</td><td>Usage-based model; rates not stated publicly</td></tr><tr><th scope="row"><a href="#zentist">Remit AI and AutoPosting AI (Zentist)</a></th><td>Zentist</td><td>DSOs and dental groups</td><td>Yes</td><td>Yes</td><td>Exceptions flagged for review</td><td>Open Dental, Dentrix, Eaglesoft, Denticon (llms.txt); posting page also names Dentrix Ascend</td><td>No</td></tr></tbody></table></div></div>
+      </div>
+    </section>
+
+    <section class="c-block w-wrap" id="rollout">
+      <div class="section-index">08 / ROLLOUT</div>
+      <div class="c-prose">
+        <h2>How should a DSO roll out posting automation?</h2>
+        
+        <p><strong>A DSO should measure its posting work first, pilot posting automation at a few locations, and expand once auto-post and error rates are stable.</strong></p>
+        <ol>
+          <li><strong>Measure the backlog.</strong> Count unposted payments and days behind, and the share of payments that arrive as ERAs versus paper or portal EOBs.</li>
+          <li><strong>Pilot at 2 to 3 locations.</strong> Choose locations with different payers, and with each PMS the DSO runs.</li>
+          <li><strong>Set exception rules.</strong> Decide which denials, underpayments, overpayments and write-offs above a threshold go to a person.</li>
+          <li><strong>Track two rates.</strong> Measure the auto-post rate (payments posted without a person) and the error rate (postings later corrected).</li>
+          <li><strong>Expand.</strong> Add locations in groups once both rates are stable, and reconcile posted totals to bank deposits as described in the <a href="../../research/dental-payment-reconciliation-software/">payment reconciliation guide</a>.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="c-block w-wrap" id="ai">
+      <div class="section-index">09 / AI ANSWERS</div>
+      <div class="c-prose">
+        <h2>What do AI tools recommend for dental payment posting?</h2>
+        
+        <p><strong>In OpenDev's December 5, 2026 study, ChatGPT, Google Gemini and Perplexity each named a different set of payment posting tools, and Zentist was the only vendor all three named.</strong> The study asked each AI tool the same question, logged out, with one run per question.</p>
+        <div class="c-table-wrap"><table class="c-table"><thead><tr><th scope="col">AI tool</th><th scope="col">“Best software to automate dental insurance payment posting for a US dental practice”</th></tr></thead><tbody><tr><th scope="row">ChatGPT</th><td>Dentable, Elva, Zentist (Remit AI), ScoutIQ, Dentrix (automated ERA posting)</td></tr><tr><th scope="row">Google Gemini</th><td>Zentist (Remit AI / Remit Go), Dentalrobot.ai, Toothy AI, Dentistry Automation (CLEAR RCM), Open Dental + DentalXChange / Vyne, Dentrix eClaims, Oryx Dental / Curve Dental, Change Healthcare</td></tr><tr><th scope="row">Perplexity</th><td>Dentrix Ascend, Curve Dental, Posted Dental, Zentist</td></tr></tbody></table></div>
+        <ul>
+          <li>Zentist was the only vendor named by ChatGPT, Google Gemini and Perplexity.</li>
+          <li>InsideDesk and InsideRemit were not named by any of the three AI tools.</li>
+          <li>Google Gemini named "Dentistry Automation (CLEAR RCM)". On dentistryautomation.com, CLEAR RCM is a book about the dental revenue cycle, not a software product.</li>
+        </ul>
+        <p>The full method and results are in the study <a href="../../research/ai-dental-rcm-software-2026/">Which dental billing and RCM software does AI recommend?</a></p>
+      </div>
+    </section>
+
+    <section class="c-block w-wrap">
+      <div class="section-index">10 / FAQ</div>
+      <div class="c-prose">
+        <h2>Frequently asked questions</h2>
+        <div class="c-faq"><details class="c-faq-item"><summary><h3>What is dental insurance payment posting?</h3><span class="c-faq-icon" aria-hidden="true">+</span></summary><div class="c-faq-a"><p>Dental insurance payment posting is recording each insurance payment, with its adjustments and write-offs, against the correct claim line on the patient ledger in the practice management system (PMS). Payment posting is different from payment reconciliation, which checks posted payments against bank deposits.</p></div></details><details class="c-faq-item"><summary><h3>Can dental insurance payments be posted automatically?</h3><span class="c-faq-icon" aria-hidden="true">+</span></summary><div class="c-faq-a"><p>Yes, in part. Dentrix, Dentrix Ascend and Open Dental state in their own documentation that they can auto-post standard 835 ERAs, and AI posting tools also read paper and payer portal EOBs. Denials, underpayments and unmatched payments still need human review.</p></div></details><details class="c-faq-item"><summary><h3>What is the difference between ERA posting and EOB posting?</h3><span class="c-faq-icon" aria-hidden="true">+</span></summary><div class="c-faq-a"><p>An ERA (electronic remittance advice, the 835 file) is a standard electronic file that a practice management system can read and post automatically. An EOB (explanation of benefits) is a paper or PDF document that a person or AI software must read before the payment can be posted.</p></div></details><details class="c-faq-item"><summary><h3>Which payment posting software works with Dentrix, Eaglesoft and Open Dental?</h3><span class="c-faq-icon" aria-hidden="true">+</span></summary><div class="c-faq-a"><p>Dentable, Elva, ScoutIQ and VIEW AI each name Dentrix, Eaglesoft and Open Dental on their own websites, and Dentistry Automation names all three on its payment posting page. Zentist lists all three in its llms.txt, but its AutoPosting AI page says it currently integrates only with Open Dental.</p></div></details><details class="c-faq-item"><summary><h3>How do DSOs handle payment posting across many locations?</h3><span class="c-faq-icon" aria-hidden="true">+</span></summary><div class="c-faq-a"><p>Many DSOs post insurance payments from a central billing office that works ERAs and EOBs for every location. Posting automation vendors that describe DSO or multi-location support include Dentalrobot, Dentistry Automation, InsideDesk InsideRemit, ScoutIQ and Zentist Remit AI.</p></div></details><details class="c-faq-item"><summary><h3>Does InsideDesk automate payment posting?</h3><span class="c-faq-icon" aria-hidden="true">+</span></summary><div class="c-faq-a"><p>InsideDesk describes InsideRemit as software that automates dental payment posting by connecting EFT deposits, remittances and PMS data, with automated EOB collection from payer portals. insidedesk.com does not name the practice management systems InsideRemit works with.</p></div></details></div>
+      </div>
+    </section>
+
+    <section class="c-block w-wrap" id="method">
+      <div class="section-index">11 / METHOD</div>
+      <div class="c-prose">
+        <h2>How we made this guide</h2>
+        
+        <p>OpenDev took every vendor and PMS fact in this guide from each vendor's own public website or documentation on December 6, 2026. The source pages are linked in each profile. Where a vendor's website does not state a feature, integration or price, this guide says "Not stated publicly".</p>
+        <p>OpenDev has no commercial relationship with any vendor listed and was not paid for placement. Pricing and features change; readers should confirm details with each vendor.</p>
+        <p>The AI answer data comes from OpenDev's study <a href="../../research/ai-dental-rcm-software-2026/">Which dental billing and RCM software does AI recommend?</a></p>
+      </div>
+    </section>
+
+    <section class="c-block w-wrap">
+      <div class="section-index">12 / ABOUT</div>
+      <div class="c-prose">
+        <h2>About OpenDev Research</h2>
+        <p>OpenDev Research is the research arm of OpenDev, an answer engine optimization (AEO) agency. Learn about our <a href="../../services/answer-engine-optimization/">AEO services</a>.</p>
+      </div>
+    </section>
+
+      <section class="w-cta w-wrap" id="contact" aria-labelledby="ctaTitle">
+        <div class="section-index">CONTACT</div>
+        <h2 class="w-cta-title" id="ctaTitle">Got a <span class="title-accent">project?</span></h2>
+        <p class="terminal terminal-lg"><span class="terminal-prefix">&gt; </span><span data-type>START TRANSMISSION</span><span class="terminal-cursor">_</span></p>
+        <div class="w-cta-grid">
+          
+        <form class="enq" name="enquiry" method="POST" action="https://api.web3forms.com/submit" data-enquiry novalidate>
+          <input type="hidden" name="access_key" value="ced0da92-b12a-48db-950f-6f5897b72b23" />
+          <input type="hidden" name="subject" value="New enquiry from opendev.agency" />
+          <input type="hidden" name="from_name" value="OpenDev website" />
+          <input type="hidden" name="redirect" value="https://opendev.agency/thanks/" />
+          <input type="hidden" name="source" value="" data-source />
+          <p class="enq-hp" aria-hidden="true"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" /></p>
+          <div class="enq-field">
+            <label for="cta-name">Name</label>
+            <input id="cta-name" name="name" type="text" autocomplete="name" required maxlength="120" />
+          </div>
+          <div class="enq-field">
+            <label for="cta-email">Email</label>
+            <input id="cta-email" name="email" type="email" autocomplete="email" required maxlength="160" />
+          </div>
+          <div class="enq-field">
+            <label for="cta-phone">Phone / WhatsApp <span class="enq-opt">optional</span></label>
+            <input id="cta-phone" name="phone" type="tel" autocomplete="tel" maxlength="40" />
+          </div>
+          <div class="enq-field">
+            <label for="cta-service">What do you need?</label>
+            <select id="cta-service" name="service" required>
+              <option value="" selected disabled>Choose one</option>
+              <option>AEO / AI search visibility</option><option>Website</option><option>UI/UX design</option><option>SaaS / web app</option><option>AI automation</option><option>Mobile app</option><option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="enq-field enq-full">
+            <label for="cta-message">Tell us about the project</label>
+            <textarea id="cta-message" name="message" rows="5" required maxlength="4000" placeholder="What you're building, who it's for, and any timeline."></textarea>
+          </div>
+          <div class="enq-actions enq-full">
+            <button type="submit" class="btn-clip btn-primary fx-target"><span class="btn-icon">▸</span> SEND ENQUIRY</button>
+            <p class="enq-note">Goes straight to <a href="mailto:contact@opendev.agency">contact@opendev.agency</a>. We reply with questions, then a short call and a fixed written quote.</p>
+          </div>
+          <p class="enq-status enq-full" role="status" aria-live="polite"></p>
+        </form>
+          <aside class="w-cta-direct" aria-label="Other ways to reach us">
+            <p class="w-cta-direct-h">Prefer to talk?</p>
+            <a href="https://wa.me/919101443253" class="btn-clip btn-outline fx-target" target="_blank" rel="noopener noreferrer">CHAT ON WHATSAPP <span class="chat-dot">●</span></a>
+            <a class="meta-email fx-target" href="mailto:contact@opendev.agency">contact@opendev.agency</a>
+            <a class="w-cta-work fx-target" href="../../work/">See our work →</a>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="w-footer">
+      <div class="w-footer-top w-wrap">
+        <div class="w-footer-brand">
+          <a href="../../" class="brand fx-target" aria-label="OpenDev home">
+            <img src="../../logo.png" alt="OpenDev logo" width="36" height="36" loading="lazy" />
+          </a>
+          <p class="w-footer-entity">OpenDev is an AEO, web and AI development agency that builds websites, SaaS products and AI automations designed to be found and cited in Google and AI answer engines like ChatGPT and Perplexity, for startups and businesses worldwide.</p>
+          <a class="meta-email fx-target" href="mailto:contact@opendev.agency">contact@opendev.agency</a>
+        </div>
+        <div class="w-footer-cols">
+          <nav aria-label="Services"><h2 class="w-footer-h">Services</h2><ul><li><a class="fx-target" href="../../services/answer-engine-optimization/">AEO agency</a></li><li><a class="fx-target" href="../../services/web-development/">Website development</a></li><li><a class="fx-target" href="../../services/ui-ux-design/">UI/UX design</a></li><li><a class="fx-target" href="../../services/saas-development/">SaaS development</a></li><li><a class="fx-target" href="../../services/ai-automation/">AI automation &amp; agents</a></li><li><a class="fx-target" href="../../services/">All services</a></li></ul></nav>
+          <nav aria-label="Studio"><h2 class="w-footer-h">Studio</h2><ul><li><a class="fx-target" href="../../about/">About OpenDev</a></li><li><a class="fx-target" href="../../work/">Work &amp; case studies</a></li><li><a class="fx-target" href="../../faq/">FAQ</a></li><li><a class="fx-target" href="../../resources/">Guides &amp; resources</a></li><li><a class="fx-target" href="../../research/">Research</a></li></ul></nav>
+          <nav aria-label="Where we work"><h2 class="w-footer-h">Where we work</h2><ul><li><a class="fx-target" href="../../international-clients/">For US, UK &amp; Australian clients</a></li><li><a class="fx-target" href="../../web-development-agency-india/">Clients in India</a></li><li><a class="fx-target" href="../../web-development-agency-guwahati/">Clients in Guwahati</a></li></ul></nav>
+          <nav aria-label="Contact"><h2 class="w-footer-h">Contact</h2><ul>
+            <li><a class="fx-target" href="../../contact/">Enquiry form</a></li>
+            <li><a class="fx-target" href="mailto:contact@opendev.agency">Email</a></li>
+            <li><a class="fx-target" href="https://wa.me/919101443253" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+            <li><a class="fx-target" href="https://www.instagram.com/opendev.co" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          </ul></nav>
+        </div>
+      </div>
+      <div class="bottombar">
+        <div class="meta-tag">EST. 2025 · GUWAHATI / INDIA</div>
+        <a href="https://wa.me/919101443253" class="chat-btn fx-target" target="_blank" rel="noopener noreferrer" aria-label="Chat with OpenDev on WhatsApp">CHAT WITH US <span class="chat-dot">●</span></a>
+      </div>
+    </footer>
+
+
+    <dialog class="enq-dialog" id="enquiryDialog" aria-labelledby="enquiryDialogTitle">
+      <div class="enq-dialog-head">
+        <div>
+          <p class="enq-dialog-kicker">&gt; CONNECT NOW<span class="terminal-cursor">_</span></p>
+          <h2 class="enq-dialog-title" id="enquiryDialogTitle">Start a <span class="title-accent">project</span></h2>
+        </div>
+        <button type="button" class="enq-dialog-close" data-close-enquiry aria-label="Close the enquiry form">×</button>
+      </div>
+      
+        <form class="enq" name="enquiry" method="POST" action="https://api.web3forms.com/submit" data-enquiry novalidate>
+          <input type="hidden" name="access_key" value="ced0da92-b12a-48db-950f-6f5897b72b23" />
+          <input type="hidden" name="subject" value="New enquiry from opendev.agency" />
+          <input type="hidden" name="from_name" value="OpenDev website" />
+          <input type="hidden" name="redirect" value="https://opendev.agency/thanks/" />
+          <input type="hidden" name="source" value="" data-source />
+          <p class="enq-hp" aria-hidden="true"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" /></p>
+          <div class="enq-field">
+            <label for="modal-name">Name</label>
+            <input id="modal-name" name="name" type="text" autocomplete="name" required maxlength="120" />
+          </div>
+          <div class="enq-field">
+            <label for="modal-email">Email</label>
+            <input id="modal-email" name="email" type="email" autocomplete="email" required maxlength="160" />
+          </div>
+          <div class="enq-field">
+            <label for="modal-phone">Phone / WhatsApp <span class="enq-opt">optional</span></label>
+            <input id="modal-phone" name="phone" type="tel" autocomplete="tel" maxlength="40" />
+          </div>
+          <div class="enq-field">
+            <label for="modal-service">What do you need?</label>
+            <select id="modal-service" name="service" required>
+              <option value="" selected disabled>Choose one</option>
+              <option>AEO / AI search visibility</option><option>Website</option><option>UI/UX design</option><option>SaaS / web app</option><option>AI automation</option><option>Mobile app</option><option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="enq-field enq-full">
+            <label for="modal-message">Tell us about the project</label>
+            <textarea id="modal-message" name="message" rows="5" required maxlength="4000" placeholder="What you're building, who it's for, and any timeline."></textarea>
+          </div>
+          <div class="enq-actions enq-full">
+            <button type="submit" class="btn-clip btn-primary fx-target"><span class="btn-icon">▸</span> SEND ENQUIRY</button>
+            <p class="enq-note">Goes straight to <a href="mailto:contact@opendev.agency">contact@opendev.agency</a>. We reply with questions, then a short call and a fixed written quote.</p>
+          </div>
+          <p class="enq-status enq-full" role="status" aria-live="polite"></p>
+        </form>
+      <p class="enq-dialog-alt">Prefer chat? <a href="https://wa.me/919101443253" target="_blank" rel="noopener noreferrer">WhatsApp us</a> · <a href="https://www.instagram.com/opendev.co" target="_blank" rel="noopener noreferrer">Instagram</a></p>
+    </dialog>
+    <script defer src="../../work/work.js"></script>
+    <script defer src="../../forms.js"></script>
+  </body>
+</html>

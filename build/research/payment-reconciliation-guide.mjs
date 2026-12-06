@@ -6,6 +6,7 @@ import { esc, block, faqHTML, faqNode, hero, cta, table, ORG_ID } from "../lib.m
 
 export const GUIDE = "research/dental-payment-reconciliation-software/";
 const STUDY_PATH = "research/ai-dental-rcm-software-2026/";
+const POSTING_PATH = "research/dental-insurance-payment-posting-automation/";
 const PUBLISHED = "2026-12-06";
 const REVIEWED = "2026-12-06";
 const REVIEWED_LABEL = "December 6, 2026";
@@ -215,14 +216,14 @@ const VENDORS = [
     sources: ["https://www.zentist.io/llms.txt", "https://www.zentist.io/remitai/automatic-payment-posting-to-open-dental-with-remit-ai-r", "https://www.zentist.io/remit-ai-smb"],
     summary: "Remit AI, from Zentist, is dental payment posting and reconciliation software for US DSOs and dental groups.",
     facts: [
-      "Zentist Remit AI collects EOBs from insurer portals, uploads lockbox payments with scans, and posts through AI agents into the PMS. The Remit AI payment posting page names Open Dental, Denticon and Dentrix Ascend; Zentist's llms.txt lists Open Dental, Dentrix, Eaglesoft and Denticon as supported PMS.",
+      "Zentist Remit AI collects EOBs from insurer portals, uploads lockbox payments with scans, and posts through AI agents into the PMS. Zentist's llms.txt lists Open Dental, Dentrix, Eaglesoft and Denticon as supported PMS, and the Remit AI payment posting page also names Dentrix Ascend.",
       "Zentist Remit AI matches each EFT to its remittance, tracks checks by number and deposit date, and sends only exceptions to staff.",
       "Zentist does not publish a price; volume discounts start at 5 locations.",
     ],
-    bestFor: "Multi-location DSOs on Open Dental, Denticon or Dentrix Ascend that want posting, reconciliation and wider RCM automation from one vendor.",
+    bestFor: "Multi-location DSOs on Open Dental, Dentrix, Eaglesoft or Denticon that want posting, reconciliation and wider RCM automation from one vendor.",
     consider: "you receive lockbox payments as well as portal EOBs.",
-    notIdeal: "you need automated posting into Dentrix or Eaglesoft confirmed before you buy: zentist.io lists both as supported PMS, but its payment posting page names only Open Dental, Denticon and Dentrix Ascend, and its Open Dental page says posting integrates only with Open Dental. Ask Zentist to confirm in writing.",
-    row: ["DSOs and dental groups", "Yes: insurer portals, lockbox", "Yes: EFT and check matching", "Yes: Open Dental, Denticon, Dentrix Ascend (posting page); Dentrix, Eaglesoft listed as supported PMS", "No"],
+    notIdeal: "you need posting into a specific PMS confirmed before you buy: zentist.io lists Open Dental, Dentrix, Eaglesoft and Denticon as supported PMS, but its AutoPosting AI page says posting currently integrates only with Open Dental. Ask Zentist to confirm in writing.",
+    row: ["DSOs and dental groups", "Yes: insurer portals, lockbox", "Yes: EFT and check matching", "Yes: Open Dental, Dentrix, Eaglesoft, Denticon (zentist.io); posting page also names Dentrix Ascend", "No"],
   },
 ];
 
@@ -244,7 +245,7 @@ const FAQS = [
   ["What is the best dental payment reconciliation software for DSOs?", "No single dental payment reconciliation product is best for every DSO. InsideDesk InsideRemit, Zentist Remit AI and ScoutIQ are each built for multi-location dental groups, and the right choice depends on how a DSO receives EOBs, which practice management system it runs and whether it needs bank-to-books reconciliation."],
   ["What is the difference between payment posting and payment reconciliation?", "Dental payment posting records an insurance payment and its adjustments on the patient ledger in the practice management system. Dental payment reconciliation checks that each posted payment matches the ERA or EOB and the money that actually arrived in the bank."],
   ["Can dental practice management software reconcile insurance payments on its own?", "Open Dental and Dentrix Ascend can download 835 ERAs and post them automatically, according to their own documentation. Neither vendor's ERA documentation describes matching insurance payments to bank deposits or collecting EOBs from payer portals."],
-  ["Which reconciliation tools work with Dentrix, Eaglesoft and Open Dental?", "Dentable, Elva, Fincura, ScoutIQ and VIEW AI each name Dentrix, Eaglesoft and Open Dental on their websites, and Dentistry Automation says it evaluates posting for all three. Zentist names Open Dental, Denticon and Dentrix Ascend on its Remit AI payment posting page, and lists Dentrix and Eaglesoft among supported PMS in its llms.txt."],
+  ["Which reconciliation tools work with Dentrix, Eaglesoft and Open Dental?", "Dentable, Elva, Fincura, ScoutIQ and VIEW AI each name Dentrix, Eaglesoft and Open Dental on their websites, and Dentistry Automation says it evaluates posting for all three. Zentist lists Open Dental, Dentrix, Eaglesoft and Denticon as supported PMS on zentist.io."],
   ["How do DSOs reconcile EFT deposits across multiple locations?", "DSOs match each EFT trace number and amount on the bank statement to the ERA or EOB it pays, then to the posting in each location's practice management system. Tools such as Elva, InsideDesk InsideRemit, ScoutIQ and Zentist Remit AI automate this matching and send unmatched deposits to a review queue."],
   ["Does InsideDesk do payment reconciliation?", "Yes. InsideDesk offers InsideRemit, which insidedesk.com describes as dental payment posting software that reconciles EFT deposits and remittances for DSOs, with automated EOB collection from payer portals."],
 ];
@@ -296,7 +297,8 @@ export function guidePage() {
   const sections = [
     S("what", "DEFINITION", "What is dental payment reconciliation?", `
         <p>Dental payment reconciliation is the process of matching every insurance payment a dental practice receives to the remittance that explains it, and to the money that reached the bank. Insurance payments arrive as EFTs, paper checks or virtual credit cards. Each payment is explained by an electronic remittance advice (ERA, the 835 file) or a paper or portal explanation of benefits (EOB). The payment is posted to the patient ledger in the practice management system (PMS), and the posted total is matched to the bank deposit.</p>
-        <p>Dental payment reconciliation is harder for dental service organizations (DSOs) than for single practices. A DSO has many locations, many payers, several tax IDs and several bank accounts. One EFT can cover patients at several locations, and some payers still send EOBs only on paper or through payer portals. Unmatched deposits and unposted payments are difficult to find without a dedicated reconciliation process.</p>`),
+        <p>Dental payment reconciliation is harder for dental service organizations (DSOs) than for single practices. A DSO has many locations, many payers, several tax IDs and several bank accounts. One EFT can cover patients at several locations, and some payers still send EOBs only on paper or through payer portals. Unmatched deposits and unposted payments are difficult to find without a dedicated reconciliation process.</p>
+        <p>How payments get onto the right claim line in the PMS is covered in OpenDev's <a href="${up}${POSTING_PATH}">guide to dental insurance payment posting automation</a>.</p>`),
     S("criteria", "CHECKLIST", "What should a DSO look for in payment reconciliation software?", `
         <ul>
           <li><strong>EOB and ERA collection:</strong> payer portals, paper mail and lockbox, or only 835 ERAs?</li>

@@ -4,6 +4,7 @@ import { SITE } from "../site.mjs";
 import { esc, block, answer, linkCards, table, faqHTML, faqNode, hero, cta, ORG_ID } from "../lib.mjs";
 import { STUDY, ANSWERS, VENDORS, count, groupTop } from "../research/dental-rcm-2026.mjs";
 import { guidePage, GUIDE } from "../research/payment-reconciliation-guide.mjs";
+import { postingPage, POSTING } from "../research/payment-posting-guide.mjs";
 
 const PUBLISHED = "2026-12-05";
 const MODIFIED = "2026-12-06";
@@ -102,6 +103,7 @@ function article() {
         <p>Payment posting answers were the most fragmented in the study. The 6 answers named 23 different vendors, including Elva, Fincura, Zeldent, Kato, Rectangle Health, Dentable, ScoutIQ, Dentalrobot.ai, Toothy AI, DentRec, PatientXpress and Posted Dental.</p>
         <p>ChatGPT and Google Gemini both named Zentist's Remit AI product when asked for software to automate dental insurance payment posting (question 7).</p>
         <p>For a vendor-by-vendor comparison, see our <a href="${up}${GUIDE}">guide to dental payment reconciliation software for DSOs</a>.</p>
+        <p>For how posting automation works and which vendors automate it, see our <a href="${up}${POSTING}">guide to dental insurance payment posting automation</a>.</p>
         <h3>Other tools built for this need that AI tools rarely named</h3>
         <p>InsideDesk offers InsideRemit, a dental payment posting and reconciliation product for DSOs. According to insidedesk.com, InsideRemit automates EOB collection from payer portals and matches EFT bank deposits to remittances, with SLA and KPI dashboards for posting teams. No AI tool named InsideDesk or InsideRemit for questions 6 or 7.</p>
         <!-- SCREENSHOT: Google Gemini answer to Q7 "Best software to automate dental insurance payment posting for a US dental practice" (December 5, 2026). Save as assets/research/dental-rcm-2026/gemini-q7.png -->`),
@@ -190,11 +192,12 @@ ${hero({ index: "RESEARCH", kicker: "OpenDev Research", h1: 'Original <span clas
 ${block(1, "STUDIES", "Studies", linkCards([
       { href: ART, name: "Which dental billing & RCM software does AI recommend? (December 2026)", desc: "We asked ChatGPT, Gemini and Perplexity 8 US dental billing questions. Zentist was named in 16 of 24 answers; payment posting answers named 23 different vendors." },
       { href: GUIDE, name: "Best dental payment reconciliation software for US DSOs (2026)", desc: "A buyer's guide to 12 dental payment reconciliation tools, compared on EOB/ERA collection, bank deposit matching and PMS posting, using facts from each vendor's own website." },
+      { href: POSTING, name: "Dental insurance payment posting automation for US DSOs (2026)", desc: "How ERA auto-posting and AI EOB posting work, what still needs a person, and 10 posting automation vendors compared using facts from each vendor's own website." },
     ], up))}
 ${cta(up)}`,
   };
 }
 
 export function researchPages() {
-  return [hub(), article(), guidePage()];
+  return [hub(), article(), guidePage(), postingPage()];
 }
