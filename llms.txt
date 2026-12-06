@@ -50,6 +50,7 @@ OpenDev was founded in December 2025 in Guwahati, India, and works remote-first 
 
 - [Research — How AI Recommends Software](https://opendev.agency/research/): OpenDev Research hub: studies of which software ChatGPT, Google Gemini and Perplexity recommend to buyers.
 - [Which Dental RCM Software Does AI Recommend? (2026 Study)](https://opendev.agency/research/ai-dental-rcm-software-2026/): December 2026 study of 24 AI answers to US dental billing and RCM questions: Zentist was named in 16 of 24 answers, Vyne Dental in 15 and DentalXChange in 14; AI-cited sources were mostly vendor websites.
+- [Best Dental Payment Reconciliation Software for DSOs (2026)](https://opendev.agency/research/dental-payment-reconciliation-software/): December 2026 buyer's guide comparing 12 dental payment reconciliation tools for US DSOs (EOB/ERA collection, bank deposit matching, PMS posting, pricing), with facts taken from each vendor's own website.
 
 ## Company
 

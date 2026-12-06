@@ -72,6 +72,11 @@ Sitemap: ${SITE}/sitemap.xml
 `]);
 
   // ---------- llms.txt ----------
+  const RESEARCH_LINES = {
+    "research/": "OpenDev Research hub: studies of which software ChatGPT, Google Gemini and Perplexity recommend to buyers.",
+    "research/ai-dental-rcm-software-2026/": "December 2026 study of 24 AI answers to US dental billing and RCM questions: Zentist was named in 16 of 24 answers, Vyne Dental in 15 and DentalXChange in 14; AI-cited sources were mostly vendor websites.",
+    "research/dental-payment-reconciliation-software/": "December 2026 buyer's guide comparing 12 dental payment reconciliation tools for US DSOs (EOB/ERA collection, bank deposit matching, PMS posting, pricing), with facts taken from each vendor's own website.",
+  };
   const byPath = (prefix) => pages.filter((p) => p.path.startsWith(prefix));
   const line = (p, desc) => `- [${p.title.replace(/ — OpenDev$| \| OpenDev$/, "")}](${SITE}/${p.path}): ${desc || p.description}`;
   const profiles = [ORG.instagram, ...Object.values(ORG.profiles)].filter(Boolean);
@@ -107,7 +112,7 @@ ${byPath("resources/").filter((p) => p.path !== "resources/").map((p) => line(p)
 
 ## Research
 
-${byPath("research/").map((p) => line(p, p.path === "research/" ? "OpenDev Research hub: studies of which software ChatGPT, Google Gemini and Perplexity recommend to buyers." : "December 2026 study of 24 AI answers to US dental billing and RCM questions: Zentist was named in 16 of 24 answers, Vyne Dental in 15 and DentalXChange in 14; AI-cited sources were mostly vendor websites.")).join("\n")}
+${byPath("research/").map((p) => line(p, RESEARCH_LINES[p.path])).join("\n")}
 
 ## Company
 
@@ -124,7 +129,7 @@ ${["about/", "faq/", "work/", "services/"].map((path) => { const p = pages.find(
   const homeHtml = readFileSync(new URL("index.html", ROOT), "utf8");
   const homeAbout = (homeHtml.match(/<section class="section section-about"[\s\S]*?<\/section>/) || [""])[0];
   const homeVideo = (homeHtml.match(/<p id="introVideoDesc"[\s\S]*?<\/p>/) || [""])[0];
-  const order = ["services/", "services/answer-engine-optimization/", "resources/what-is-aeo/", "research/ai-dental-rcm-software-2026/", "research/", "services/web-development/", "services/ui-ux-design/", "services/saas-development/", "services/ai-automation/", "about/", "international-clients/", "faq/", "work/", "web-development-agency-india/", "web-development-agency-guwahati/"];
+  const order = ["services/", "services/answer-engine-optimization/", "resources/what-is-aeo/", "research/ai-dental-rcm-software-2026/", "research/dental-payment-reconciliation-software/", "research/", "services/web-development/", "services/ui-ux-design/", "services/saas-development/", "services/ai-automation/", "about/", "international-clients/", "faq/", "work/", "web-development-agency-india/", "web-development-agency-guwahati/"];
   const sorted = [...order.map((o) => pages.find((p) => p.path === o)).filter(Boolean), ...pages.filter((p) => !order.includes(p.path))];
 
   const full = [`# OpenDev — full site content
