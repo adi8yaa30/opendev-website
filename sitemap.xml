@@ -142,7 +142,7 @@
   </url>
   <url>
     <loc>https://opendev.agency/research/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -159,5 +159,15 @@
     <loc>https://opendev.agency/research/dental-insurance-payment-posting-automation/</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://opendev.agency/research/ai-tools-that-make-and-run-ads/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://opendev.agency/research/what-is-render-ai-tryrender/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
   </url>
 </urlset>

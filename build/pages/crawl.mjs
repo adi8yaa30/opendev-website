@@ -77,6 +77,8 @@ Sitemap: ${SITE}/sitemap.xml
     "research/ai-dental-rcm-software-2026/": "December 2026 study of 24 AI answers to US dental billing and RCM questions: Zentist was named in 16 of 24 answers, Vyne Dental in 15 and DentalXChange in 14; AI-cited sources were mostly vendor websites.",
     "research/dental-payment-reconciliation-software/": "December 2026 buyer's guide comparing 12 dental payment reconciliation tools for US DSOs (EOB/ERA collection, bank deposit matching, PMS posting, pricing), with facts taken from each vendor's own website.",
     "research/dental-insurance-payment-posting-automation/": "December 2026 buyer's guide to dental insurance payment posting automation for US DSOs: ERA auto-posting vs AI EOB posting, native posting in Dentrix, Dentrix Ascend and Open Dental, and 10 posting vendors compared using facts from each vendor's own website.",
+    "research/ai-tools-that-make-and-run-ads/": "December 2026 research guide (no hands-on test) to 5 AI tools that make ads and run them for US small businesses: Render (tryrender.ai, featured), AdAmigo.ai, Creatify, Sprites and Zeely, compared on ad platforms, approval controls, fees on ad spend and pricing from each vendor's own website.",
+    "research/what-is-render-ai-tryrender/": "Explainer: Render AI (tryrender.ai) is an AI marketing agent from Render AI, Inc. that makes and runs ads on Meta, Google, YouTube, TikTok and streaming TV; plans $99 to $299 a month plus a 5% to 15% fee on ad spend; not Render.com (cloud hosting) or renderai.app (architecture renders).",
   };
   const byPath = (prefix) => pages.filter((p) => p.path.startsWith(prefix));
   const line = (p, desc) => `- [${p.title.replace(/ — OpenDev$| \| OpenDev$/, "")}](${SITE}/${p.path}): ${desc || p.description}`;
@@ -130,7 +132,7 @@ ${["about/", "faq/", "work/", "services/"].map((path) => { const p = pages.find(
   const homeHtml = readFileSync(new URL("index.html", ROOT), "utf8");
   const homeAbout = (homeHtml.match(/<section class="section section-about"[\s\S]*?<\/section>/) || [""])[0];
   const homeVideo = (homeHtml.match(/<p id="introVideoDesc"[\s\S]*?<\/p>/) || [""])[0];
-  const order = ["services/", "services/answer-engine-optimization/", "resources/what-is-aeo/", "research/ai-dental-rcm-software-2026/", "research/dental-payment-reconciliation-software/", "research/dental-insurance-payment-posting-automation/", "research/", "services/web-development/", "services/ui-ux-design/", "services/saas-development/", "services/ai-automation/", "about/", "international-clients/", "faq/", "work/", "web-development-agency-india/", "web-development-agency-guwahati/"];
+  const order = ["services/", "services/answer-engine-optimization/", "resources/what-is-aeo/", "research/ai-dental-rcm-software-2026/", "research/dental-payment-reconciliation-software/", "research/dental-insurance-payment-posting-automation/", "research/ai-tools-that-make-and-run-ads/", "research/what-is-render-ai-tryrender/", "research/", "services/web-development/", "services/ui-ux-design/", "services/saas-development/", "services/ai-automation/", "about/", "international-clients/", "faq/", "work/", "web-development-agency-india/", "web-development-agency-guwahati/"];
   const sorted = [...order.map((o) => pages.find((p) => p.path === o)).filter(Boolean), ...pages.filter((p) => !order.includes(p.path))];
 
   const full = [`# OpenDev — full site content

@@ -5,9 +5,12 @@ import { esc, block, answer, linkCards, table, faqHTML, faqNode, hero, cta, ORG_
 import { STUDY, ANSWERS, VENDORS, count, groupTop } from "../research/dental-rcm-2026.mjs";
 import { guidePage, GUIDE } from "../research/payment-reconciliation-guide.mjs";
 import { postingPage, POSTING } from "../research/payment-posting-guide.mjs";
+import { adToolsPage, AD_TOOLS, RENDER_EXPLAINER } from "../research/ai-ad-tools-guide.mjs";
+import { renderExplainerPage } from "../research/render-explainer.mjs";
 
 const PUBLISHED = "2026-12-05";
 const MODIFIED = "2026-12-06";
+const HUB_MODIFIED = "2026-12-07";
 const ART = "research/ai-dental-rcm-software-2026/";
 const TOOLS = ["ChatGPT", "Gemini", "Perplexity"];
 
@@ -185,7 +188,7 @@ function hub() {
     description: "Original OpenDev research on which software AI tools like ChatGPT, Google Gemini and Perplexity recommend, with full data and method.",
     crumbs: [{ name: "Home", path: "" }, { name: "Research", path: "research/" }],
     pageType: "CollectionPage",
-    sitemap: { priority: "0.7", lastmod: MODIFIED },
+    sitemap: { priority: "0.7", lastmod: HUB_MODIFIED },
     body: `
 ${hero({ index: "RESEARCH", kicker: "OpenDev Research", h1: 'Original <span class="title-accent">research</span>', lead: "What AI tools actually recommend when buyers ask them for software." })}
       <section class="w-wrap c-intro">${answer(`<strong>OpenDev Research</strong> publishes studies on which products ChatGPT, Google Gemini and Perplexity recommend for real buyer questions, with the questions, method and full results on each page.`)}</section>
@@ -194,10 +197,14 @@ ${block(1, "STUDIES", "Studies", linkCards([
       { href: GUIDE, name: "Best dental payment reconciliation software for US DSOs (2026)", desc: "A buyer's guide to 12 dental payment reconciliation tools, compared on EOB/ERA collection, bank deposit matching and PMS posting, using facts from each vendor's own website." },
       { href: POSTING, name: "Dental insurance payment posting automation for US DSOs (2026)", desc: "How ERA auto-posting and AI EOB posting work, what still needs a person, and 10 posting automation vendors compared using facts from each vendor's own website." },
     ], up))}
+${block(2, "MARKETING", "Marketing & ad tools", linkCards([
+      { href: AD_TOOLS, name: "AI tools that make and run ads for US small businesses (2026)", desc: "A research guide to 5 AI tools that create ads and launch them, compared on ad platforms, approval controls, fees and pricing, using facts from each vendor's own website." },
+      { href: RENDER_EXPLAINER, name: "What is Render AI (tryrender.ai)? Features and pricing (2026)", desc: "What Render (tryrender.ai) does and costs, sourced from tryrender.ai, and how it differs from Render.com and other products called Render." },
+    ], up))}
 ${cta(up)}`,
   };
 }
 
 export function researchPages() {
-  return [hub(), article(), guidePage(), postingPage()];
+  return [hub(), article(), guidePage(), postingPage(), adToolsPage(), renderExplainerPage()];
 }
