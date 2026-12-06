@@ -228,6 +228,23 @@ ${hero({ index: "TRANSMISSION RECEIVED", kicker: "Enquiry sent", h1: 'Thanks —
     });
   }
 
+  // ---------------- 404 ----------------
+  // GitHub Pages serves /404.html for any missing URL, at any depth, so <base href="/"> keeps
+  // every relative link and asset pointing at the site root.
+  pages.push({
+    path: "",
+    file: "404.html",
+    url: SITE + "/404.html",
+    base: "/",
+    nav: "",
+    noindex: true,
+    title: "Page not found | OpenDev",
+    description: "This page doesn't exist. Head back to the OpenDev homepage, our work or our services.",
+    body: `
+${hero({ index: "404", kicker: "Page not found", h1: 'Page not <span class="title-accent">found</span>', lead: "The page you're looking for doesn't exist or has moved." })}
+      <section class="w-wrap c-intro">${answer(`Go back to the <a href="./">homepage</a>, or have a look at our <a href="work/">work</a> or <a href="services/">services</a>.`)}</section>`,
+  });
+
   // ---------------- FAQ ----------------
   const fq = (up) => {
     const F = FAQ(up);

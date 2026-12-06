@@ -1,7 +1,7 @@
 /* ============================================================
-   OpenDev — enquiry forms (Netlify Forms)
-   Submits every form[data-enquiry] in place. Without JavaScript the
-   form still posts normally and Netlify shows /thanks/.
+   OpenDev — enquiry forms (Web3Forms)
+   Submits every form[data-enquiry] in place as JSON. Without JavaScript
+   the form still posts normally and Web3Forms redirects to /thanks/.
    ============================================================ */
 (() => {
   // ---------- "+ CONNECT NOW" opens the pop-up form ----------
@@ -19,7 +19,7 @@
         document.body.classList.remove("nav-open");
         dialog.showModal();
         document.documentElement.classList.add("enq-open");
-        const first = dialog.querySelector("input:not([type=hidden]):not([name=bot-field])");
+        const first = dialog.querySelector("input:not([type=hidden]):not([name=botcheck])");
         if (first) setTimeout(() => first.focus(), 60);
       });
     });
@@ -99,18 +99,22 @@
 
       const data = new FormData(form);
       // honeypot filled = bot: pretend it worked, send nothing
-      if (data.get("bot-field")) return done(form, data);
+      if (data.get("botcheck")) return done(form, data);
 
       button.disabled = true;
       status.textContent = "Sending…";
       status.dataset.state = "sending";
       try {
-        const res = await fetch("/", {
+        const payload = Object.fromEntries(data);
+        delete payload.redirect; // only for the no-JavaScript fallback
+        delete payload.botcheck;
+        const res = await fetch(form.action, {
           method: "POST",
-          headers: { "Content-Type": "application/x-www-form-urlencoded" },
-          body: new URLSearchParams(data).toString(),
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(payload),
         });
-        if (!res.ok) throw new Error("HTTP " + res.status);
+        const json = await res.json().catch(() => ({}));
+        if (!res.ok || !json.success) throw new Error(json.message || "HTTP " + res.status);
         done(form, data);
       } catch (err) {
         console.error(err);

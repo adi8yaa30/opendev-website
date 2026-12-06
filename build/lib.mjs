@@ -168,7 +168,7 @@ function crumbsHTML(crumbs, up) {
 // ---------- Page shell ----------
 export function layout(p) {
   const up = "../".repeat(p.path.split("/").filter(Boolean).length);
-  const url = abs(p.path);
+  const url = p.url || abs(p.path);
   const ogImage = abs(p.ogImage || `assets/og/${(p.path.replace(/\/$/, "") || "home").replace(/\//g, "-")}.jpg`);
   const graph = [...(p.jsonld || [])];
   if (p.crumbs) graph.push(breadcrumbNode(p.crumbs, url));
@@ -194,7 +194,7 @@ export function layout(p) {
   return `<!doctype html>
 <html lang="en-IN" class="is-explorable">
   <head>
-    <meta charset="utf-8" />
+    <meta charset="utf-8" />${p.base ? `\n    <base href="${p.base}" />` : ""}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>${esc(p.title)}</title>
     <meta name="description" content="${esc(p.description)}" />
@@ -323,19 +323,23 @@ export function hero({ index, kicker, h1, lead, meta }) {
       </section>`;
 }
 
-// ---------- Enquiry form (Netlify Forms) ----------
-// One form name ("enquiry") everywhere, so every submission lands in the same Netlify inbox and
-// is emailed to the address set under Netlify → Forms → Form notifications. Static HTML so Netlify
-// detects it at deploy; forms.js submits it in place, and /thanks/ is the no-JavaScript fallback.
+// ---------- Enquiry form (Web3Forms) ----------
+// Every form posts to Web3Forms, which emails each submission to the address tied to the access key.
+// forms.js submits it in place as JSON; without JavaScript the form posts normally and Web3Forms
+// redirects to /thanks/.
+export const WEB3FORMS_KEY = "TODO_WEB3FORMS_KEY";
 export const SERVICE_OPTIONS = ["AEO / AI search visibility", "Website", "UI/UX design", "SaaS / web app", "AI automation", "Mobile app", "Not sure yet"];
 
 export function enquiryForm({ up, id = "enquiry", source = "", service = "" }) {
   const f = (name) => `${id}-${name}`;
   return `
-        <form class="enq" name="enquiry" method="POST" action="${up}thanks/" data-netlify="true" netlify-honeypot="bot-field" data-enquiry novalidate>
-          <input type="hidden" name="form-name" value="enquiry" />
+        <form class="enq" name="enquiry" method="POST" action="https://api.web3forms.com/submit" data-enquiry novalidate>
+          <input type="hidden" name="access_key" value="${WEB3FORMS_KEY}" />
+          <input type="hidden" name="subject" value="New enquiry from opendev.agency" />
+          <input type="hidden" name="from_name" value="OpenDev website" />
+          <input type="hidden" name="redirect" value="${SITE}/thanks/" />
           <input type="hidden" name="source" value="${esc(source)}" data-source />
-          <p class="enq-hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+          <p class="enq-hp" aria-hidden="true"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" /></p>
           <div class="enq-field">
             <label for="${f("name")}">Name</label>
             <input id="${f("name")}" name="name" type="text" autocomplete="name" required maxlength="120" />
@@ -367,7 +371,7 @@ export function enquiryForm({ up, id = "enquiry", source = "", service = "" }) {
         </form>`;
 }
 
-// Pop-up version of the form, opened by "+ CONNECT NOW" (forms.js). Same Netlify form name.
+// Pop-up version of the form, opened by "+ CONNECT NOW" (forms.js). Same form and fields.
 export function enquiryDialog(up) {
   return `
     <dialog class="enq-dialog" id="enquiryDialog" aria-labelledby="enquiryDialogTitle">

@@ -361,10 +361,13 @@
         <p class="terminal terminal-lg"><span class="terminal-prefix">&gt; </span><span data-type>START TRANSMISSION</span><span class="terminal-cursor">_</span></p>
         <div class="w-cta-grid">
           
-        <form class="enq" name="enquiry" method="POST" action="../thanks/" data-netlify="true" netlify-honeypot="bot-field" data-enquiry novalidate>
-          <input type="hidden" name="form-name" value="enquiry" />
+        <form class="enq" name="enquiry" method="POST" action="https://api.web3forms.com/submit" data-enquiry novalidate>
+          <input type="hidden" name="access_key" value="TODO_WEB3FORMS_KEY" />
+          <input type="hidden" name="subject" value="New enquiry from opendev.agency" />
+          <input type="hidden" name="from_name" value="OpenDev website" />
+          <input type="hidden" name="redirect" value="https://opendev.agency/thanks/" />
           <input type="hidden" name="source" value="" data-source />
-          <p class="enq-hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+          <p class="enq-hp" aria-hidden="true"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" /></p>
           <div class="enq-field">
             <label for="cta-name">Name</label>
             <input id="cta-name" name="name" type="text" autocomplete="name" required maxlength="120" />
@@ -444,10 +447,13 @@
         <button type="button" class="enq-dialog-close" data-close-enquiry aria-label="Close the enquiry form">×</button>
       </div>
       
-        <form class="enq" name="enquiry" method="POST" action="../thanks/" data-netlify="true" netlify-honeypot="bot-field" data-enquiry novalidate>
-          <input type="hidden" name="form-name" value="enquiry" />
+        <form class="enq" name="enquiry" method="POST" action="https://api.web3forms.com/submit" data-enquiry novalidate>
+          <input type="hidden" name="access_key" value="TODO_WEB3FORMS_KEY" />
+          <input type="hidden" name="subject" value="New enquiry from opendev.agency" />
+          <input type="hidden" name="from_name" value="OpenDev website" />
+          <input type="hidden" name="redirect" value="https://opendev.agency/thanks/" />
           <input type="hidden" name="source" value="" data-source />
-          <p class="enq-hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+          <p class="enq-hp" aria-hidden="true"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" /></p>
           <div class="enq-field">
             <label for="modal-name">Name</label>
             <input id="modal-name" name="name" type="text" autocomplete="name" required maxlength="120" />

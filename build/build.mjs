@@ -2,7 +2,7 @@
 //   node build/build.mjs
 // Writes pre-rendered HTML for every generated page (the homepage index.html is hand-written),
 // plus sitemap.xml, robots.txt, llms.txt and llms-full.txt. Generated files are committed, so
-// Netlify keeps deploying the repo as-is with no build step.
+// GitHub Pages deploys the repo as-is with no build step.
 import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -23,7 +23,7 @@ const pages = [workPage(), ...casePages(), ...extraPages()];
 for (const p of pages) {
   if (p.title.length > 60) console.warn(`! title over 60 chars (${p.title.length}): ${p.path}`);
   if (p.description.length > 155) console.warn(`! description over 155 chars (${p.description.length}): ${p.path}`);
-  write(p.path + "index.html", layout(p));
+  write(p.file || p.path + "index.html", layout(p));
 }
 
 for (const [rel, content] of extraFiles(pages)) write(rel, content);
