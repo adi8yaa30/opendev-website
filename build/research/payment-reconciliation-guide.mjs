@@ -331,7 +331,7 @@ ${native}`),
           <li>InsideDesk and InsideRemit were not named in any of the 6 answers, although InsideRemit is built for DSO payment posting and reconciliation.</li>
           <li>Google Gemini named "Dentistry Automation (CLEAR RCM)". On dentistryautomation.com, CLEAR RCM is a book about the dental revenue cycle, not a software product.</li>
         </ul>
-        <p>The full method and results are in the study <a href="${up}${STUDY_PATH}">Which dental billing and RCM software does AI recommend?</a></p>`),
+        <p>The full method and results are in the study <a href="${up}${STUDY_PATH}">Best Dental RCM Software in 2026</a></p>`),
     S("choose", "HOW TO CHOOSE", "How should a DSO choose dental payment reconciliation software?", `
         <ul>
           <li><strong>If your team mostly receives standard 835 ERAs and uses Open Dental or Dentrix Ascend</strong>, start with the built-in ERA posting before buying a separate tool.</li>
@@ -351,7 +351,7 @@ ${block(++n, "FAQ", "Frequently asked questions", faqHTML(FAQS))}
 ${block(++n, "METHOD", "How we made this guide", `
         <p>OpenDev took every vendor fact in this guide from each vendor's own public website on ${REVIEWED_LABEL}. The source page for each vendor is linked in its profile. Where a vendor's website does not state a feature, integration or price, this guide says "Not stated publicly".</p>
         <p>OpenDev has no commercial relationship with any vendor listed and was not paid for placement. Rectangle Health's main website could not be reached on ${REVIEWED_LABEL}, so the PayerSync profile uses Rectangle Health's official PayerSync page on get.rectanglehealth.com; Rectangle Health's Practice Management Bridge is not profiled because no product description could be reached. Pricing and features change; confirm details with each vendor.</p>
-        <p>The AI answer data comes from OpenDev's study <a href="${up}${STUDY_PATH}">Which dental billing and RCM software does AI recommend?</a></p>`, "method")}
+        <p>The AI answer data comes from OpenDev's study <a href="${up}${STUDY_PATH}">Best Dental RCM Software in 2026</a></p>`, "method")}
 ${block(++n, "ABOUT", "About OpenDev Research", `<p>OpenDev Research is the research arm of OpenDev, an answer engine optimization (AEO) agency. Learn about our <a href="${up}services/answer-engine-optimization/">AEO services</a>.</p>`)}
 ${cta(up)}`;
 

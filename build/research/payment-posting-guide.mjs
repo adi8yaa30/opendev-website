@@ -291,7 +291,7 @@ ${profiles}`),
           <li>InsideDesk and InsideRemit were not named by any of the three AI tools.</li>
           <li>Google Gemini named "Dentistry Automation (CLEAR RCM)". On dentistryautomation.com, CLEAR RCM is a book about the dental revenue cycle, not a software product.</li>
         </ul>
-        <p>The full method and results are in the study <a href="${up}${STUDY_PATH}">Which dental billing and RCM software does AI recommend?</a></p>`),
+        <p>The full method and results are in the study <a href="${up}${STUDY_PATH}">Best Dental RCM Software in 2026</a></p>`),
   ];
 
   let n = 0;
@@ -303,7 +303,7 @@ ${block(++n, "FAQ", "Frequently asked questions", faqHTML(FAQS))}
 ${block(++n, "METHOD", "How we made this guide", `
         <p>OpenDev took every vendor and PMS fact in this guide from each vendor's own public website or documentation on ${REVIEWED_LABEL}. The source pages are linked in each profile. Where a vendor's website does not state a feature, integration or price, this guide says "Not stated publicly".</p>
         <p>OpenDev has no commercial relationship with any vendor listed and was not paid for placement. Pricing and features change; readers should confirm details with each vendor.</p>
-        <p>The AI answer data comes from OpenDev's study <a href="${up}${STUDY_PATH}">Which dental billing and RCM software does AI recommend?</a></p>`, "method")}
+        <p>The AI answer data comes from OpenDev's study <a href="${up}${STUDY_PATH}">Best Dental RCM Software in 2026</a></p>`, "method")}
 ${block(++n, "ABOUT", "About OpenDev Research", `<p>OpenDev Research is the research arm of OpenDev, an answer engine optimization (AEO) agency. Learn about our <a href="${up}services/answer-engine-optimization/">AEO services</a>.</p>`)}
 ${cta(up)}`;
 

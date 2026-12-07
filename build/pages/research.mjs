@@ -9,7 +9,7 @@ import { adToolsPage, AD_TOOLS, RENDER_EXPLAINER } from "../research/ai-ad-tools
 import { renderExplainerPage } from "../research/render-explainer.mjs";
 
 const PUBLISHED = "2026-12-05";
-const MODIFIED = "2026-12-06";
+const MODIFIED = "2026-12-07";
 const HUB_MODIFIED = "2026-12-07";
 const ART = "research/ai-dental-rcm-software-2026/";
 const TOOLS = ["ChatGPT", "Gemini", "Perplexity"];
@@ -22,8 +22,8 @@ const topNames = (qs, min) => groupTop(qs).filter(([, n]) => n >= min).map(([v, 
 function article() {
   const up = "../../";
   const url = `${SITE}/${ART}`;
-  const headline = "Which Dental Billing & RCM Software Does AI Recommend? We Asked ChatGPT, Gemini and Perplexity 24 Buyer Questions (December 2026)";
-  const description = "We asked ChatGPT, Gemini and Perplexity 8 US dental billing and RCM questions. Zentist was named in 16 of 24 answers. Full results and method.";
+  const headline = "Best Dental RCM Software in 2026: What ChatGPT, Gemini and Perplexity Recommend";
+  const description = "We asked ChatGPT, Gemini and Perplexity 8 dental RCM buyer questions. Every vendor they named, how often, and the sources they cited.";
   const z = c("Zentist");
 
   const findings = [
@@ -142,7 +142,7 @@ function article() {
 
   let n = 0;
   const body = `
-${hero({ index: "RESEARCH / STUDY", kicker: "OpenDev Research · Published December 2026 · Data collected December 5, 2026", h1: 'Which Dental Billing &amp; RCM Software Does <span class="title-accent">AI Recommend?</span> We Asked ChatGPT, Gemini and Perplexity 24 Buyer Questions (December 2026)' })}
+${hero({ index: "RESEARCH / STUDY", kicker: "OpenDev Research · Published December 2026 · Data collected December 5, 2026", h1: 'Best Dental RCM Software in 2026: <span class="title-accent">What ChatGPT, Gemini and Perplexity Recommend</span>', lead: "An independent study by OpenDev (opendev.agency). No vendor paid to be included." })}
       <section class="w-wrap c-intro">
         <div class="r-findings" role="region" aria-labelledby="findingsTitle">
           <h2 id="findingsTitle">Key findings</h2>
@@ -157,10 +157,10 @@ ${cta(up)}`;
   return {
     path: ART,
     nav: "research",
-    title: "Which Dental RCM Software Does AI Recommend? (2026 Study) | OpenDev",
+    title: "Best Dental RCM Software in 2026: What ChatGPT, Gemini and Perplexity Recommend | OpenDev",
     description,
     ogType: "article",
-    crumbs: [{ name: "Home", path: "" }, { name: "Research", path: "research/" }, { name: "AI dental RCM software study (2026)", path: ART }],
+    crumbs: [{ name: "Home", path: "" }, { name: "Research", path: "research/" }, { name: "Best Dental RCM Software 2026 (AI study)", path: ART }],
     jsonld: [{
       "@type": "Article",
       "@id": `${url}#article`,
@@ -193,7 +193,7 @@ function hub() {
 ${hero({ index: "RESEARCH", kicker: "OpenDev Research", h1: 'Original <span class="title-accent">research</span>', lead: "What AI tools actually recommend when buyers ask them for software." })}
       <section class="w-wrap c-intro">${answer(`<strong>OpenDev Research</strong> publishes studies on which products ChatGPT, Google Gemini and Perplexity recommend for real buyer questions, with the questions, method and full results on each page.`)}</section>
 ${block(1, "STUDIES", "Studies", linkCards([
-      { href: ART, name: "Which dental billing & RCM software does AI recommend? (December 2026)", desc: "We asked ChatGPT, Gemini and Perplexity 8 US dental billing questions. Zentist was named in 16 of 24 answers; payment posting answers named 23 different vendors." },
+      { href: ART, name: "Best Dental RCM Software in 2026: What ChatGPT, Gemini and Perplexity Recommend", desc: "We asked ChatGPT, Gemini and Perplexity 8 US dental billing questions. Zentist was named in 16 of 24 answers; payment posting answers named 23 different vendors." },
       { href: GUIDE, name: "Best dental payment reconciliation software for US DSOs (2026)", desc: "A buyer's guide to 12 dental payment reconciliation tools, compared on EOB/ERA collection, bank deposit matching and PMS posting, using facts from each vendor's own website." },
       { href: POSTING, name: "Dental insurance payment posting automation for US DSOs (2026)", desc: "How ERA auto-posting and AI EOB posting work, what still needs a person, and 10 posting automation vendors compared using facts from each vendor's own website." },
     ], up))}
