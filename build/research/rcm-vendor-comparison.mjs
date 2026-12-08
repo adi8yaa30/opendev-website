@@ -167,7 +167,7 @@ export function vendorComparisonPage() {
         <p class="r-scroll-hint">Scroll → to see all 3 vendors.</p>
         <div class="r-table-wide r-table-vs">${compare}</div>`),
     S("vendors", "VENDORS", "What does each vendor offer?", `
-        <p>Vendors are listed in the same order as the table. OpenDev does not rank them.</p>
+        <p>Vendors are listed in the same order as the table. OpenDev does not rank them. For more vendors, including outsourced billing services, see the <a href="${up}research/dental-rcm-software-for-dsos/">guide to dental RCM software and services for DSOs</a>.</p>
 ${vendors}`),
     S("ai-tools", "WHAT AI TOOLS SAY", "How often do AI tools recommend Zentist, InsideDesk and Lassie?", `
         <p><strong>In OpenDev's ${study("December 2026 study")}, ChatGPT, Google Gemini and Perplexity named Zentist in ${z.total} of 24 answers, Lassie in ${las.total} of 24 and InsideDesk in ${ins.total} of 24.</strong></p>

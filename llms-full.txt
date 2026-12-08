@@ -88,6 +88,7 @@ AI automation means using AI models and workflow tools to handle repetitive work
 [All questions →](https://opendev.agency/faq/)
 ## Latest research
 
+- [Dental RCM software and services for DSOs (2026) 11 RCM software platforms and billing services for multi-location groups, compared on claims, AR, denials and posting.](https://opendev.agency/research/dental-rcm-software-for-dsos/)
 - [Zentist vs InsideDesk vs Lassie (2026) A neutral, sourced comparison of three dental RCM vendors on posting, reconciliation and AR follow-up.](https://opendev.agency/research/zentist-vs-insidedesk-vs-lassie/)
 - [AI tools that make and run ads (2026) 5 AI ad tools for US small businesses, compared on ad platforms, approval controls and pricing.](https://opendev.agency/research/ai-tools-that-make-and-run-ads/)
 - [What is Render AI (tryrender.ai)? What Render (tryrender.ai) does and costs, and how it differs from Render.com.](https://opendev.agency/research/what-is-render-ai-tryrender/)
@@ -469,6 +470,8 @@ ChatGPT once recommended "InsideDesk or CareStack" for large DSOs with 20 or mor
 InsideDesk describes itself on insidedesk.com as revenue cycle management software for DSOs. Its products include InsideAssist for claims and AR follow-up, InsideRemit for EOB collection and payment reconciliation, InsideDial for automated payer phone calls and InsideIQ for revenue cycle reporting.
 
 Comparing specific vendors? See [Zentist vs InsideDesk vs Lassie](https://opendev.agency/research/zentist-vs-insidedesk-vs-lassie/).
+
+For a vendor-by-vendor guide to RCM software and billing services for DSOs, see [Best Dental RCM Software and Services for US DSOs](https://opendev.agency/research/dental-rcm-software-for-dsos/).
 ## Which sources do AI tools rely on for dental software recommendations?
 
 Most sources cited by ChatGPT, Google Gemini and Perplexity for dental billing questions were published by companies that sell dental software or billing services. 22 of the 29 source domains ChatGPT showed belong to software vendors or billing service companies.
@@ -776,6 +779,8 @@ In OpenDev's December 5, 2026 study, ChatGPT, Google Gemini and Perplexity gave 
 The full method and results are in the study [Best Dental RCM Software in 2026](https://opendev.agency/research/ai-dental-rcm-software-2026/)
 
 Comparing specific vendors? See [Zentist vs InsideDesk vs Lassie](https://opendev.agency/research/zentist-vs-insidedesk-vs-lassie/).
+
+For RCM software and billing services beyond this step, see the [guide to dental RCM software and services for DSOs](https://opendev.agency/research/dental-rcm-software-for-dsos/).
 ## How should a DSO choose dental payment reconciliation software?
 
 - If your team mostly receives standard 835 ERAs and uses Open Dental or Dentrix Ascend , start with the built-in ERA posting before buying a separate tool.
@@ -1037,6 +1042,8 @@ In OpenDev's December 5, 2026 study, ChatGPT, Google Gemini and Perplexity each 
 The full method and results are in the study [Best Dental RCM Software in 2026](https://opendev.agency/research/ai-dental-rcm-software-2026/)
 
 Comparing specific vendors? See [Zentist vs InsideDesk vs Lassie](https://opendev.agency/research/zentist-vs-insidedesk-vs-lassie/).
+
+For RCM software and billing services beyond this step, see the [guide to dental RCM software and services for DSOs](https://opendev.agency/research/dental-rcm-software-for-dsos/).
 ## Frequently asked questions
 
 ### What is dental insurance payment posting?
@@ -1113,7 +1120,7 @@ Scroll → to see all 3 vendors.
 | Funding (from a press release) | Not published on the vendor's site (checked Dec 2026) | $12.6 million growth financing led by Pender Ventures, with Round13 Capital and Graphite Ventures, announced July 15, 2026 ([insidedesk.com press release, July 2026](https://www.insidedesk.com/press/insidedesk-secures-12-6-million-growth-financing-led-by-pender-ventures-to-accelerate-ai-powered-dental-revenue-cycle-management)) . | $35 million Series A led by Andreessen Horowitz, bringing total capital raised to $47 million, announced June 3, 2026 ([Lassie press release on Business Wire, June 2026](https://www.businesswire.com/news/home/20260603909717/en/Lassie-Raises-%2435M-Led-by-Andreessen-Horowitz-to-Build-AI-for-Small-Businesses-to-Run-Themselves)) . |
 ## What does each vendor offer?
 
-Vendors are listed in the same order as the table. OpenDev does not rank them.
+Vendors are listed in the same order as the table. OpenDev does not rank them. For more vendors, including outsourced billing services, see the [guide to dental RCM software and services for DSOs](https://opendev.agency/research/dental-rcm-software-for-dsos/).
 ### Zentist
 
 Products: Remit AI (with AutoPosting AI), Caviar (also called Cavi AR) for denials and AR, Remit Go for smaller practices, and Zentist Verify for eligibility ([zentist.io/llms.txt](https://www.zentist.io/llms.txt); [zentist.io/media-kit](https://www.zentist.io/media-kit)) .
@@ -1192,6 +1199,291 @@ Last checked: December 2026.
 OpenDev read each vendor's own website and its own press releases in December 2026, and every vendor fact on this page links to the page it came from. Where a vendor's site did not say something, the page says "Not published on the vendor's site (checked Dec 2026)". Where a vendor's own pages gave different figures, such as customer counts, OpenDev left the figure out. OpenDev did not use one vendor's description of another vendor as a source, and did not try any of the products itself.
 
 The AI answer counts come from OpenDev's [December 2026 study](https://opendev.agency/research/ai-dental-rcm-software-2026/). OpenDev has no commercial relationship with Zentist, InsideDesk or Lassie, and no vendor paid to be included or reviewed this page.
+## About OpenDev Research
+
+OpenDev Research is the research arm of OpenDev, an answer engine optimization (AEO) agency. Learn about our [AEO services](https://opendev.agency/services/answer-engine-optimization/).
+## Got a project?
+
+Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+
+Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
+
+Prefer to talk? [CHAT ON WHATSAPP ●](https://wa.me/919101443253) [contact@opendev.agency](mailto:contact@opendev.agency) [See our work →](https://opendev.agency/work/)
+
+---
+
+URL: https://opendev.agency/research/dental-rcm-software-for-dsos/
+
+OpenDev Research · Published December 2026 · Last reviewed December 8, 2026
+# Best Dental RCM Software and Services for US DSOs and Multi-Location Groups (2026)
+
+An independent guide by OpenDev (opendev.agency). No vendor paid to be included.
+## Quick answer
+
+A US dental service organization (DSO) has three ways to run its revenue cycle: use the RCM tools built into its practice management system (PMS), run an RCM software platform with its own billing team, or outsource billing to a dental billing service. Many DSOs combine them.
+- RCM built into the PMS: best for DSOs that run, or are moving every location onto, one practice management system and want eligibility, claims and posting in the same system.
+- RCM software platform: best for DSOs with a central billing office and several practice management systems that want automation and reporting across all locations.
+- Outsourced billing service: best for groups that do not want to hire and manage billing staff, or that need to clear an AR backlog quickly.
+
+This guide compares 11 vendors across all three options, in alphabetical order, using facts from each vendor's own website. OpenDev does not rank them.
+## What is dental revenue cycle management for a DSO?
+
+Dental revenue cycle management (RCM) is every step between booking a patient and collecting the full payment from the insurer and the patient.
+- Eligibility and benefits: confirming coverage, frequencies and remaining maximums before the visit.
+- Claims: coding the treatment and sending a clean claim to the payer.
+- Attachments: sending x-rays, perio charts and narratives that payers require.
+- AR follow-up: chasing claims that are unpaid, through payer portals and phone calls.
+- Denials: finding the reason, then correcting, resubmitting or appealing.
+- Payment posting: recording each insurance payment against the right claim line in the PMS.
+- Reconciliation: matching posted payments to the deposits that reached the bank.
+- Patient billing: statements, payment plans and collecting the patient's share.
+- Reporting: tracking collections, AR and denials over time.
+
+A DSO with 20 or more locations runs the same steps at a different scale. Work usually moves to a central billing office, so the software must separate work queues and reports by location. Payers pay each tax ID (TIN) separately, and many DSOs have several TINs. Leadership needs the same KPIs measured the same way at every location. Payer mix changes by region, so denial patterns differ between offices. Billing staff are hard to hire and keep, which is why many DSOs mix software with outsourced help.
+
+Payment posting and bank reconciliation are covered in depth in OpenDev's [payment posting automation guide](https://opendev.agency/research/dental-insurance-payment-posting-automation/) and [payment reconciliation software guide](https://opendev.agency/research/dental-payment-reconciliation-software/).
+## Software, service or built-in tools: which does a DSO need?
+
+The three options differ mainly in who does the daily work and how the DSO pays for it.
+| | Built into the PMS | RCM software platform | Outsourced billing service |
+| Who does the work | The DSO's own staff, inside the practice management system | The DSO's own billing team, with automation | The vendor's billing specialists |
+| Cost model | Included in or added to the PMS subscription | Software subscription; models vary by vendor | Monthly fee per location, a percentage of collections, or both |
+| Control | High: data and workflows stay in one system | High: the DSO sets rules and priorities | Shared: the vendor runs daily work and reports back |
+| Setup time | Tied to the PMS rollout at each location | Depends on PMS connections and payer enrollments | Depends on system access, enrollments and handover |
+| Best fit | DSOs standardized on one PMS | DSOs with a central billing office and mixed PMS | Groups short on billing staff or with an AR backlog |
+
+The options are not exclusive. A DSO can run RCM inside its PMS, add a software platform for posting or AR, and outsource one task, such as insurance verification, to a service.
+## What should a DSO look for in dental RCM software or services?
+
+A DSO should check that a vendor fits its systems and structure before comparing features.
+- Every PMS in use: written support for each practice management system and version the DSO runs, including mixed-PMS groups.
+- Multi-TIN support: work queues, payments and reports that can be split by tax ID.
+- Central work queues: one place for the billing office to work claims from every location.
+- AR prioritization: sorting unpaid claims by dollar value, age and payer.
+- Denial management: denial reasons captured, grouped and routed to the right person.
+- Payer portal and phone automation: fewer manual portal logins and hold times for claim status.
+- Posting and reconciliation: automatic posting into the PMS and matching to bank deposits; see the [posting guide](https://opendev.agency/research/dental-insurance-payment-posting-automation/) and the [reconciliation guide](https://opendev.agency/research/dental-payment-reconciliation-software/).
+- KPI dashboards by location: collections, AR and denial rates for each office and for the whole group.
+- Security: a signed HIPAA business associate agreement, and SOC 2 reports where the vendor states it has them.
+- Pricing model: per location, per claim, per payment or a share of collections, plus setup fees.
+## How do dental RCM vendors for DSOs compare?
+
+The 11 vendors differ most in type (software, service or both), which practice management systems they name and how much pricing they publish. Vendors are listed alphabetically. "Not published on the vendor's site (checked Dec 2026)" describes what the vendor publishes, not what the product can or cannot do. Sources for each row are in the vendor profiles below.
+
+Scroll → to see all 10 columns.
+| Vendor | Company | Type | Built for | Claims & AR | Denials | Posting & reconciliation | PMS named | Multi-location reporting | Pricing public? |
+| [CareStack](https://opendev.agency/#carestack) | Good Methods Global Inc. | Software + service | DSOs and groups (5 to 500+ locations), practices | Built-in claims; CareRevenue follow-up every 30 days | Denial resolution (CareRevenue) | ERA posting; CareRevenue posting and reconciliation | CareStack is the PMS | Unified enterprise reporting and dashboards | PMS plans from $829/month; CareRevenue: not published |
+| [Dental Claim Support (DCS)](https://opendev.agency/#dental-claim-support) | Dental Claim Support, Savannah, Georgia | Service | Private practices, oral surgery groups, DSOs | Claim submission and insurance A/R follow-up | Appeals for denied claims | Check and EFT posting; deposit reconciliation | Dentrix, Eaglesoft, Open Dental (for verification) | Daily deposit reporting; monthly metrics | Yes: from $1,400/month per location; groups and DSOs custom |
+| [DentalXChange](https://opendev.agency/#dentalxchange) | EDI Health Group, dba DentalXChange | Software + service | Practices, DSOs, partners, payers | Claims, attachments, claim status; billing team follow-up | Denial resolution (Dental Billing Services) | ERAs; daily posting (Dental Billing Services); Reconcile AI coming soon | Not published on the vendor's site (checked Dec 2026) | Not published on the vendor's site (checked Dec 2026) | Not published on the vendor's site (checked Dec 2026) |
+| [eAssist](https://opendev.agency/#eassist) | eAssist (dentalbilling.com) | Service | Dentists, groups, DSOs | Insurance billing service | Not published on the vendor's site (checked Dec 2026) | EFT reconciliation | Not published on the vendor's site (checked Dec 2026) | Not published on the vendor's site (checked Dec 2026) | Single-location pricing published; DSOs custom |
+| [iCoreConnect (iCore)](https://opendev.agency/#icoreconnect) | iCore | Software + service | Dental practices and multi-location groups | Claims automation, follow-ups | Denial workflows and appeals | Payment entry and reconciliations | Not published on the vendor's site (checked Dec 2026) | Single dashboard across locations | Not published on the vendor's site (checked Dec 2026) |
+| [InsideDesk](https://opendev.agency/#insidedesk) | InsideDesk Inc. | Software | Multi-location groups and DSOs | InsideAssist; InsideDial AI payer calls | Denial tracking (InsideAssist); trends (InsideIQ) | InsideRemit: EOB collection and EFT matching | Not published on the vendor's site (checked Dec 2026) | InsideIQ across all offices | Not published on the vendor's site (checked Dec 2026) |
+| [Medusind](https://opendev.agency/#medusind) | Medusind | Service | DSOs and dental groups | A/R follow-up service | Payment posting and denial management service | Payment posting service | PMS agnostic (70+ systems); none named | Visibility across locations (AI-enabled workflows) | Not published on the vendor's site (checked Dec 2026) |
+| [Planet DDS (Denticon)](https://opendev.agency/#planet-dds) | Planet DDS, Irvine, California | Software (built into the PMS) | DSOs and multi-location groups | AI-assisted claims; collections tracking | Denial prevention and management | 835 auto-posting | Denticon is the PMS (also Cloud 9 for orthodontics) | Enterprise dashboards across locations | Not published on the vendor's site (checked Dec 2026) |
+| [Ventus AI](https://opendev.agency/#ventus-ai) | Ventus AI, San Mateo, California | Software | DSOs, MSOs, specialty groups | AI agents submit claims and chase payment; payer calls | Resolves denials | Not published on the vendor's site (checked Dec 2026) | Dentrix, Open Dental, Denticon (partner); 90+ others | Not published on the vendor's site (checked Dec 2026) | Not published on the vendor's site (checked Dec 2026) |
+| [Vyne Dental (Vyne Trellis)](https://opendev.agency/#vyne-dental) | Vyne Dental, part of the Vyne family | Software | Dental practices | Unlimited electronic claims and attachments | Not published on the vendor's site (checked Dec 2026) | Not published on the vendor's site (checked Dec 2026) | Not published on the vendor's site (checked Dec 2026) | Not published on the vendor's site (checked Dec 2026) | Not published (FastAttach: flat subscription fee) |
+| [Zentist](https://opendev.agency/#zentist) | Avicennas Group, Inc. dba Zentist | Software | DSOs and dental groups; Remit Go for smaller practices | Caviar claim status and follow-up | AI denial categorization (Caviar) | Remit AI autoposting and EFT matching | Open Dental, Denticon, Dentrix Ascend; Dentrix and Eaglesoft in llms.txt | Executive Dashboard, office to organization | Not published (depends on size; volume discounts from 5 locations) |
+## Which dental RCM vendors serve DSOs and multi-location groups?
+
+Each profile opens with a one-sentence summary and links to the vendor pages it came from. Vendors are listed alphabetically, and OpenDev does not rank them. For a closer look at three of them, see [Zentist vs InsideDesk vs Lassie](https://opendev.agency/research/zentist-vs-insidedesk-vs-lassie/).
+### CareStack Software + service
+
+CareStack, from Good Methods Global Inc., is cloud dental practice management software with built-in revenue cycle tools, plus CareRevenue, an RCM service for dental practices and DSOs.
+- CareStack says it is built for "growth-stage DSOs with 5 to 500+ locations", with centralized billing, claim scrubbing, ERA posting and "unified enterprise reporting" with customizable dashboards ([carestack.com/who-we-serve/groups-dsos](https://carestack.com/who-we-serve/groups-dsos)) .
+- CareRevenue, CareStack's RCM service, covers eligibility and benefits verification, claims billing, follow-up every 30 days with denial resolution, and payment posting from EFTs or checks with reconciliation ([carestack.com/dental-software/carerevenue](https://carestack.com/dental-software/carerevenue)) .
+- CareStack publishes practice management plans starting at $829 a month (Essentials) and $1,299 a month (Intelligence); CareRevenue pricing is not published ([carestack.com/pricing](https://carestack.com/pricing)) .
+
+Best fit for: DSOs that want to move every location onto one cloud practice management system with RCM built in, with the option of an RCM service on top.
+
+Worth asking about: Which parts of the revenue cycle does CareRevenue staff handle, and which stay with our central billing team?
+
+Source: [carestack.com/who-we-serve/groups-dsos](https://carestack.com/who-we-serve/groups-dsos), [carestack.com/dental-software/carerevenue](https://carestack.com/dental-software/carerevenue), [carestack.com/pricing](https://carestack.com/pricing), [carestack.com](https://carestack.com/), checked December 8, 2026
+### Dental Claim Support (DCS) Service
+
+Dental Claim Support (DCS) is an outsourced dental insurance billing service for private practices, oral surgery groups and DSOs, founded in 2012 and based in Savannah, Georgia.
+- Its insurance billing service lists claim submission, check and EFT posting, insurance A/R follow-up, appeals for denied claims, daily deposit reporting and monthly insurance metrics ([dentalclaimsupport.com/dcs-pricing](https://www.dentalclaimsupport.com/dcs-pricing)) .
+- DCS publishes pricing: $1,400 a month per location for up to $40,000 of monthly insurance collections, then 3.5%, 3% or 2.5% by collections tier, a $399 one-time setup, and custom pricing for groups and DSOs ([dentalclaimsupport.com/dcs-pricing](https://www.dentalclaimsupport.com/dcs-pricing)) .
+- DCS says its insurance verification works with most PMS systems, including Dentrix, Eaglesoft and Open Dental ([dentalclaimsupport.com/about](https://www.dentalclaimsupport.com/about)) .
+
+Best fit for: Groups that want to outsource insurance billing, posting and A/R follow-up to a billing team, with a published price list to start from.
+
+Worth asking about: How is custom pricing for groups and DSOs calculated, and does it change as locations are added?
+
+Source: [dentalclaimsupport.com](https://www.dentalclaimsupport.com/), [dentalclaimsupport.com/dcs-pricing](https://www.dentalclaimsupport.com/dcs-pricing), [dentalclaimsupport.com/about](https://www.dentalclaimsupport.com/about), checked December 8, 2026
+### DentalXChange Software + service
+
+DentalXChange, from EDI Health Group, is a dental RCM and clearinghouse platform for practices, DSOs, partners and payers, with an optional Dental Billing Services team.
+- DentalXChange offers credentialing, eligibility and Eligibility AI, claims, attachments, claim status, ERAs and patient statements, and lists Reconcile AI as coming soon ([dentalxchange.com/solutions/dsos](https://www.dentalxchange.com/solutions/dsos)) .
+- For DSOs, DentalXChange describes itself as a "single connectivity hub" supporting revenue cycle processes across multiple locations ([dentalxchange.com/solutions/dsos](https://www.dentalxchange.com/solutions/dsos)) .
+- Its Dental Billing Services team handles benefit verification, claim submission, claim follow-up from 30 days until resolved, and daily payment posting with denial resolution ([dentalxchange.com/product/dental-billing-services](https://www.dentalxchange.com/product/dental-billing-services)) .
+
+Best fit for: DSOs that want one clearinghouse connection for claims, attachments and ERAs across locations, with the option to add a billing services team.
+
+Worth asking about: Which of our practice management systems does Dental Billing Services integrate with today, and how?
+
+Source: [dentalxchange.com/solutions/dsos](https://www.dentalxchange.com/solutions/dsos), [dentalxchange.com/product/dental-billing-services](https://www.dentalxchange.com/product/dental-billing-services), [dentalxchange.com/about-us](https://www.dentalxchange.com/about-us), checked December 8, 2026
+### eAssist Service
+
+eAssist is an outsourced dental billing service whose billing specialists handle insurance billing, patient billing and related work for dentists, groups and DSOs.
+- eAssist says it serves dentists, groups and DSOs, and offers DSOs customized solutions to help them collect what is due from dental insurance companies ([dentalbilling.com/who-we-serve](https://dentalbilling.com/who-we-serve/)) .
+- Its listed services are insurance billing, patient billing, insurance verification, bookkeeping, EFT reconciliation and credentialing ([dentalbilling.com/who-we-serve](https://dentalbilling.com/who-we-serve/); [dentalbilling.com/dental-accounting/eft-reconciliation](https://dentalbilling.com/dental-accounting/eft-reconciliation/)) .
+- eAssist publishes single-location pricing based on the amount collected from insurance, and DSOs receive custom pricing ([dentalbilling.com/pricing-dental-insurance-billing](https://dentalbilling.com/pricing-dental-insurance-billing/); [dentalbilling.com/pricing-patient-billing](https://dentalbilling.com/pricing-patient-billing/)) .
+
+Best fit for: Groups that want to hand insurance and patient billing to an outsourced team, including EFT reconciliation and bookkeeping.
+
+Worth asking about: How do you staff and report on billing for a DSO with many locations and several practice management systems?
+
+Source: [dentalbilling.com/who-we-serve](https://dentalbilling.com/who-we-serve/), [dentalbilling.com/dental-accounting/eft-reconciliation](https://dentalbilling.com/dental-accounting/eft-reconciliation/), [dentalbilling.com/pricing-dental-insurance-billing](https://dentalbilling.com/pricing-dental-insurance-billing/), [dentalbilling.com/pricing-patient-billing](https://dentalbilling.com/pricing-patient-billing/), checked December 8, 2026
+### iCoreConnect (iCore) Software + service
+
+iCoreConnect (iCore) offers dental revenue cycle software for verification, insurance billing and patient billing, supported by a dedicated revenue cycle team.
+- iCore says its billing automates claims, follow-ups and appeals, and that it integrates directly into the practice's practice management software ([icoreconnect.com/products/dental-insurance-billing](https://icoreconnect.com/products/dental-insurance-billing)) .
+- For DSOs, iCore says leadership can monitor the financial health of multiple locations from a single dashboard ([icoreconnect.com/solutions/dental-revenue-cycle-management](https://icoreconnect.com/solutions/dental-revenue-cycle-management)) .
+- Its billing service includes a dedicated revenue cycle manager, weekly strategy calls and executive reporting ([icoreconnect.com/products/dental-insurance-billing](https://icoreconnect.com/products/dental-insurance-billing)) .
+
+Best fit for: Groups that want verification and billing automation plus a named revenue cycle manager and executive reporting.
+
+Worth asking about: Which practice management systems do you write back to, and which tasks does your revenue cycle team do by hand?
+
+Source: [icoreconnect.com/solutions/dental-revenue-cycle-management](https://icoreconnect.com/solutions/dental-revenue-cycle-management), [icoreconnect.com/products/dental-insurance-billing](https://icoreconnect.com/products/dental-insurance-billing), [icoreconnect.com](https://icoreconnect.com/), checked December 8, 2026
+### InsideDesk Software
+
+InsideDesk, from InsideDesk Inc., is revenue cycle management software for multi-location dental organizations, sold as four products: InsideAssist, InsideRemit, InsideDial and InsideIQ.
+- InsideDesk says it serves "dental groups of all sizes, from emerging dental groups to large enterprise DSOs" ([insidedesk.com/lp-revenue-cycle-management-solution](https://www.insidedesk.com/lp-revenue-cycle-management-solution)) .
+- InsideAssist pulls new claims from the PMS and payer portals, retrieves EOBs and sorts claims by status, and InsideDial uses an AI voice assistant to call payers for claim status and denial codes ([insidedesk.com/insideassist](https://www.insidedesk.com/insideassist); [insidedesk.com/insidedial](https://www.insidedesk.com/insidedial)) .
+- InsideRemit automates EOB collection and matches EFT deposits to remittances with AI ([insidedesk.com/insideremit](https://www.insidedesk.com/insideremit)) .
+- InsideIQ tracks denial trends, AR aging and team productivity across all offices and integrates with Power BI ([insidedesk.com](https://www.insidedesk.com/)) .
+
+Best fit for: DSOs with a central billing team that want claims follow-up, payer calls, remittance matching and reporting as separate tools on one platform.
+
+Worth asking about: Which practice management systems does InsideAssist sync with, and does InsideRemit post payments into the PMS?
+
+Source: [insidedesk.com](https://www.insidedesk.com/), [insidedesk.com/lp-revenue-cycle-management-solution](https://www.insidedesk.com/lp-revenue-cycle-management-solution), [insidedesk.com/insideassist](https://www.insidedesk.com/insideassist), [insidedesk.com/insideremit](https://www.insidedesk.com/insideremit), [insidedesk.com/insidedial](https://www.insidedesk.com/insidedial), checked December 8, 2026
+### Medusind Service
+
+Medusind is an outsourced dental and medical revenue cycle management company that pairs dental-trained billing specialists with AI-enabled workflows for DSOs and dental groups.
+- Medusind says it combines "AI-enabled workflow intelligence with dental-trained specialists" and works with DSOs and dental groups across the US ([medusind.com/dental-rcm-solutions](https://www.medusind.com/dental-rcm-solutions)) .
+- Its dental services include billing, insurance verification, fee schedule maintenance, A/R follow-up, payment posting and denial management, credentialing and its Dental QuickVerify verification tool ([medusind.com](https://www.medusind.com/)) .
+- Medusind describes its RCM solutions as PMS agnostic, supporting more than 70 medical and dental practice management systems and EHRs ([medusind.com](https://www.medusind.com/)) .
+
+Best fit for: DSOs that want to outsource most of the revenue cycle to a large billing team that works inside the PMS systems they already use.
+
+Worth asking about: Which of our practice management systems have you worked in, and how do you report results by location?
+
+Source: [medusind.com/dental-rcm-solutions](https://www.medusind.com/dental-rcm-solutions), [medusind.com](https://www.medusind.com/), [medusind.com/about-medusind](https://www.medusind.com/about-medusind), checked December 8, 2026
+### Planet DDS (Denticon) Software (built into the PMS)
+
+Planet DDS makes Denticon, cloud practice management software for multi-location dental groups with revenue cycle management built in.
+- Planet DDS describes "revenue cycle management built into your practice management system", including AutoEligibility, AI-assisted claims with auto-attached documentation and scrubbing, denial prevention, and 835 auto-posting in Denticon ([planetdds.com/revenue-cycle-management](https://www.planetdds.com/revenue-cycle-management)) .
+- Its RCM Zero announcement names partners including AirPay, DentalXChange, Sunbit and Zentist for eligibility, auto-posting and clearinghouse integration ([planetdds.com/newsroom/planet-dds-announces-rcm-zero](https://www.planetdds.com/newsroom/planet-dds-announces-rcm-zero/)) .
+- Planet DDS states that every Planet DDS product is SOC 2 Type 2 certified ([planetdds.com/security-and-compliance](https://www.planetdds.com/security-and-compliance)) .
+
+Best fit for: DSOs that run, or plan to standardize on, Denticon and want RCM inside the practice management system.
+
+Worth asking about: Which RCM steps run natively in Denticon, and which depend on a partner product?
+
+Source: [planetdds.com/revenue-cycle-management](https://www.planetdds.com/revenue-cycle-management), [planetdds.com](https://www.planetdds.com/), [planetdds.com/security-and-compliance](https://www.planetdds.com/security-and-compliance), [planetdds.com/newsroom/planet-dds-announces-rcm-zero](https://www.planetdds.com/newsroom/planet-dds-announces-rcm-zero/), checked December 8, 2026
+### Ventus AI Software
+
+Ventus AI is AI agent software that verifies insurance, submits claims, follows up on payment and resolves denials for DSOs, MSOs and specialty groups.
+- Ventus AI says its AI agents "verify insurance, submit claims, chase payment and resolve denials", and that it also calls payers for what portals leave out ([ventus.ai](https://www.ventus.ai/)) .
+- Ventus AI says it is an official partner of Dentrix, Open Dental and Denticon and works with more than 90 other PMS and EHR systems ([ventus.ai](https://www.ventus.ai/)) .
+- Ventus AI was founded in 2023 in San Mateo, California ([ventus.ai/about](https://www.ventus.ai/about/)) , and states SOC 2 Type II and HIPAA ([ventus.ai](https://www.ventus.ai/)) .
+
+Best fit for: DSOs with an in-house RCM team that want AI agents to take on verification, claims and payer follow-up across several practice management systems.
+
+Worth asking about: Which tasks do your agents finish end to end, and which come back to our team as exceptions?
+
+Source: [ventus.ai](https://www.ventus.ai/), [ventus.ai/about](https://www.ventus.ai/about/), checked December 8, 2026
+### Vyne Dental (Vyne Trellis) Software
+
+Vyne Dental's Vyne Trellis is a revenue acceleration platform for dental practices, built on Vyne Dental's clearinghouse, covering claims, attachments, eligibility and patient payments.
+- Vyne Trellis offers unlimited electronic claims and attachments, batch and real-time eligibility verification, and patient payments and forms ([vynedental.com/vyne-trellis](https://vynedental.com/vyne-trellis/)) .
+- Vyne Dental describes a clearinghouse, revenue acceleration software and API offerings for providers, payers and partners ([vynedental.com](https://vynedental.com/)) .
+- FastAttach attachments are sold for "a flat subscription fee"; the amount is not published ([vynedental.com/vyne-trellis](https://vynedental.com/vyne-trellis/)) .
+
+Best fit for: Groups that want a clearinghouse-based platform for claims, attachments and eligibility alongside their existing practice management system.
+
+Worth asking about: What does Vyne Trellis offer for multi-location reporting and for insurance payment posting?
+
+Source: [vynedental.com/vyne-trellis](https://vynedental.com/vyne-trellis/), [vynedental.com](https://vynedental.com/), [vynedental.com/about-us](https://vynedental.com/about-us/), checked December 8, 2026
+### Zentist Software
+
+Zentist, from Avicennas Group, Inc., makes Remit AI, revenue cycle software for DSOs and dental groups that automates remittance collection, payment posting, reconciliation and denial follow-up.
+- Zentist says Remit AI is built for "Enterprise DSOs & Dental Groups", and its Caviar module tracks claim statuses and denials in a prioritized workflow ([zentist.io/media-kit](https://www.zentist.io/media-kit)) .
+- Remit AI's posting agents autopost remittances into the PMS and flag exceptions for review, and each EFT is matched to its remittance ([zentist.io/agentic-payment-posting-automation](https://www.zentist.io/agentic-payment-posting-automation); [zentist.io/remit-ai-smb](https://www.zentist.io/remit-ai-smb)) .
+- Zentist's pages describe PMS support differently: the posting page says it "works with Open Dental, Denticon, and Dentrix Ascend", llms.txt also names Dentrix and Eaglesoft, and the FAQ says Remit AI "operates independently of your practice management software" ([zentist.io/agentic-payment-posting-automation](https://www.zentist.io/agentic-payment-posting-automation); [zentist.io/llms.txt](https://www.zentist.io/llms.txt); [zentist.io/faq](https://www.zentist.io/faq)) .
+
+Best fit for: DSOs and dental groups whose main need is remittance collection, payment posting, reconciliation and denial follow-up across locations.
+
+Worth asking about: Which of our practice management systems does autoposting write into today, in writing?
+
+Source: [zentist.io](https://www.zentist.io/), [zentist.io/media-kit](https://www.zentist.io/media-kit), [zentist.io/agentic-payment-posting-automation](https://www.zentist.io/agentic-payment-posting-automation), [zentist.io/llms.txt](https://www.zentist.io/llms.txt), [zentist.io/faq](https://www.zentist.io/faq), [zentist.io/remit-ai-smb](https://www.zentist.io/remit-ai-smb), checked December 8, 2026
+## What do AI tools recommend for DSO revenue cycle management?
+
+In OpenDev's December 2026 study, Zentist was named in 8 of 9 AI answers to three DSO and multi-location questions, and eAssist in 7 of 9.
+
+The study asked ChatGPT, Google Gemini and Perplexity each question once, logged out, on December 5, 2026. The three questions used here are:
+- Question 1: "What is the best dental revenue cycle management software for US dental practices?"
+- Question 3: "Best RCM platform for US dental groups and DSOs"
+- Question 8: "What are the best dental billing companies or tools for a multi-location dental practice in the US?"
+
+Question 3 is the most DSO-specific of the three. InsideDesk was named in 2 of 9 answers, both by ChatGPT (questions 1 and 3).
+| Vendor | Answers that named it (of 9) | Which answers |
+| Zentist | 8 | Q1 ChatGPT, Q1 Gemini, Q1 Perplexity, Q3 ChatGPT, Q3 Perplexity, Q8 ChatGPT, Q8 Gemini, Q8 Perplexity |
+| Vyne Dental | 7 | Q1 ChatGPT, Q1 Gemini, Q1 Perplexity, Q3 ChatGPT, Q3 Gemini, Q8 ChatGPT, Q8 Gemini |
+| eAssist | 7 | Q1 ChatGPT, Q1 Perplexity, Q3 ChatGPT, Q3 Gemini, Q3 Perplexity, Q8 ChatGPT, Q8 Gemini |
+| CareStack | 6 | Q1 ChatGPT, Q1 Gemini, Q1 Perplexity, Q3 ChatGPT, Q8 ChatGPT, Q8 Gemini |
+| Planet DDS (Denticon) | 4 | Q1 ChatGPT, Q3 ChatGPT, Q3 Perplexity, Q8 ChatGPT |
+| Medusind | 4 | Q3 ChatGPT, Q3 Gemini, Q8 ChatGPT, Q8 Gemini |
+| DentalXChange | 3 | Q3 ChatGPT, Q3 Gemini, Q8 Perplexity |
+| iCoreConnect | 3 | Q1 ChatGPT, Q3 ChatGPT, Q8 ChatGPT |
+| Dental Claim Support | 3 | Q1 Perplexity, Q8 ChatGPT, Q8 Gemini |
+| InsideDesk | 2 | Q1 ChatGPT, Q3 ChatGPT |
+
+Google Gemini's answer to question 1 named "Ventus AI / Needletail AI" together, and Perplexity named Needletail AI in its answers to questions 3 and 8. The full questions, method and results are in OpenDev's study [Best Dental RCM Software in 2026](https://opendev.agency/research/ai-dental-rcm-software-2026/).
+## How should a DSO choose dental RCM software or a billing service?
+
+Five decision rules narrow the list quickly.
+- If the group runs more than one PMS, ask every vendor for written confirmation of support for each PMS and version before a demo.
+- If the group has several tax IDs, ask the vendor to show work queues, posting and reports split by TIN with the group's own data.
+- If the billing team is short-staffed or AR is backed up, price an outsourced service or a software-plus-service option next to software alone.
+- If the group is moving to one PMS, check that PMS's built-in RCM before adding a separate platform.
+- If pricing is not published, ask for a written quote per location and per claim, including setup fees and the cost of adding new locations.
+## Frequently asked questions
+
+### What is the best RCM software for dental DSOs?
+
+There is no single best option: the right fit depends on whether a DSO wants RCM built into its practice management system, a software platform its own billing team runs, or an outsourced billing service. OpenDev's guide compares 11 vendors across all three options without ranking them, using facts from each vendor's own website.
+
+### What is the difference between dental RCM software and an outsourced dental billing company?
+
+Dental RCM software automates tasks such as eligibility checks, claim status, payment posting and reconciliation, while the DSO's own staff run the revenue cycle. An outsourced dental billing company supplies the billing staff and does the work for the DSO, usually for a monthly fee or a share of collections.
+
+### How do DSOs manage revenue cycle across many locations?
+
+Most DSOs run the revenue cycle from a central billing office that works claims, AR, denials and payment posting for every location. They standardize workflows and KPIs across locations, and use software that can separate work and reporting by location and tax ID (TIN).
+
+### Which dental RCM tools work with Dentrix, Eaglesoft, Open Dental and Denticon?
+
+Of the vendors in OpenDev's guide, Ventus AI names Dentrix, Open Dental and Denticon as partners, Zentist names Open Dental, Denticon and Dentrix Ascend for autoposting and also lists Dentrix and Eaglesoft, and Dental Claim Support names Dentrix, Eaglesoft and Open Dental for verification. Several other vendors say they work with any PMS without naming systems, so a DSO should ask for written confirmation for each PMS it runs.
+
+### What does InsideDesk do?
+
+InsideDesk is revenue cycle management software for dental groups and DSOs, sold as InsideAssist (claims follow-up), InsideRemit (EOB collection and payment reconciliation), InsideDial (AI payer phone calls) and InsideIQ (revenue cycle reporting), according to insidedesk.com.
+
+### What KPIs should a DSO track in its revenue cycle?
+
+Common dental revenue cycle KPIs are days in AR, the share of insurance AR older than 90 days, clean claim rate, denial rate by payer and reason, net collection rate, unposted payments and time to post, each tracked by location and by tax ID (TIN).
+## How we made this guide
+
+OpenDev took every vendor fact in this guide from each vendor's own public website, documentation or press releases on December 8, 2026. The source pages are linked in each profile. Where a vendor's website does not state a feature, integration or price, the guide says "Not published on the vendor's site (checked Dec 2026)". Where a vendor's pages gave different customer or practice counts, OpenDev left the counts out.
+
+dentalbilling.com blocked automated access, so eAssist details were taken from its pages as indexed by search on December 8, 2026.
+
+Vendors dropped: Needletail AI, because OpenDev could not find a Needletail AI website (needletail.ai showed a parked page). Ventus AI is profiled from ventus.ai, which does not mention Needletail AI. Dental Intelligence, Autumn, Medix Dental and Zuub were not reviewed for this edition.
+
+OpenDev has no commercial relationship with any vendor listed and was not paid for placement. OpenDev did not try the products itself. Pricing and features change, so readers should confirm details with each vendor.
 ## About OpenDev Research
 
 OpenDev Research is the research arm of OpenDev, an answer engine optimization (AEO) agency. Learn about our [AEO services](https://opendev.agency/services/answer-engine-optimization/).
@@ -1491,6 +1783,7 @@ OpenDev Research publishes studies on which products ChatGPT, Google Gemini and 
 ## Studies
 
 - [Best Dental RCM Software in 2026: What ChatGPT, Gemini and Perplexity Recommend We asked ChatGPT, Gemini and Perplexity 8 US dental billing questions. Zentist was named in 16 of 24 answers; payment posting answers named 23 different vendors.](https://opendev.agency/research/ai-dental-rcm-software-2026/)
+- [Best Dental RCM Software and Services for US DSOs (2026) A vendor-by-vendor guide to 11 dental RCM software platforms and billing services for DSOs and multi-location groups, compared on claims, AR, denials, posting and reporting.](https://opendev.agency/research/dental-rcm-software-for-dsos/)
 - [Zentist vs InsideDesk vs Lassie: Dental RCM Software Compared (2026) A neutral, sourced comparison of Zentist, InsideDesk and Lassie on payment posting, reconciliation, AR follow-up, PMS integrations, pricing model and who each serves.](https://opendev.agency/research/zentist-vs-insidedesk-vs-lassie/)
 - [Best dental payment reconciliation software for US DSOs (2026) A buyer's guide to 12 dental payment reconciliation tools, compared on EOB/ERA collection, bank deposit matching and PMS posting, using facts from each vendor's own website.](https://opendev.agency/research/dental-payment-reconciliation-software/)
 - [Dental insurance payment posting automation for US DSOs (2026) How ERA auto-posting and AI EOB posting work, what still needs a person, and 10 posting automation vendors compared using facts from each vendor's own website.](https://opendev.agency/research/dental-insurance-payment-posting-automation/)

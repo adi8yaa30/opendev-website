@@ -292,7 +292,8 @@ ${profiles}`),
           <li>Google Gemini named "Dentistry Automation (CLEAR RCM)". On dentistryautomation.com, CLEAR RCM is a book about the dental revenue cycle, not a software product.</li>
         </ul>
         <p>The full method and results are in the study <a href="${up}${STUDY_PATH}">Best Dental RCM Software in 2026</a></p>
-        <p>Comparing specific vendors? See <a href="${up}research/zentist-vs-insidedesk-vs-lassie/">Zentist vs InsideDesk vs Lassie</a>.</p>`),
+        <p>Comparing specific vendors? See <a href="${up}research/zentist-vs-insidedesk-vs-lassie/">Zentist vs InsideDesk vs Lassie</a>.</p>
+        <p>For RCM software and billing services beyond this step, see the <a href="${up}research/dental-rcm-software-for-dsos/">guide to dental RCM software and services for DSOs</a>.</p>`),
   ];
 
   let n = 0;

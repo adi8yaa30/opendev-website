@@ -1119,3 +1119,17 @@ h2.section-index, h3.section-index { font-weight: 400; }
 .r-table-vs .c-table th:nth-child(2), .r-table-vs .c-table th:nth-child(3), .r-table-vs .c-table th:nth-child(4) { width: 28%; }
 .r-cite { font-size: 0.85em; color: var(--ink-faint); }
 .r-cite a { color: inherit; }
+
+/* DSO RCM guide (research/dental-rcm-software-for-dsos) */
+.r-table-10 .c-table { min-width: 1500px; }
+.r-table-10 .c-table th:nth-child(1) { width: 9%; }
+.r-table-10 .c-table th:nth-child(2) { width: 10%; }
+.r-table-10 .c-table th:nth-child(3) { width: 8%; }
+.r-table-10 .c-table th:nth-child(4) { width: 10%; }
+.r-table-10 .c-table th:nth-child(5) { width: 11%; }
+.r-table-10 .c-table th:nth-child(6) { width: 9%; }
+.r-table-10 .c-table th:nth-child(7) { width: 11%; }
+.r-table-10 .c-table th:nth-child(8) { width: 11%; }
+.r-table-10 .c-table th:nth-child(9) { width: 10%; }
+.r-table-10 .c-table th:nth-child(10) { width: 11%; }
+.r-type { display: inline-block; margin-left: 10px; padding: 2px 8px; border: 1px solid var(--accent); font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); vertical-align: middle; }
