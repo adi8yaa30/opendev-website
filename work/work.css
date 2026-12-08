@@ -1112,3 +1112,10 @@ h2.section-index, h3.section-index { font-weight: 400; }
   .r-bars li { grid-template-columns: 112px minmax(0, 1fr) 54px; gap: 8px; }
   .r-bar-name { font-size: 12px; }
 }
+
+/* Vendor-vs-vendor comparison table (research/zentist-vs-insidedesk-vs-lassie) */
+.r-table-vs .c-table { min-width: 860px; }
+.r-table-vs .c-table th:nth-child(1) { width: 16%; }
+.r-table-vs .c-table th:nth-child(2), .r-table-vs .c-table th:nth-child(3), .r-table-vs .c-table th:nth-child(4) { width: 28%; }
+.r-cite { font-size: 0.85em; color: var(--ink-faint); }
+.r-cite a { color: inherit; }

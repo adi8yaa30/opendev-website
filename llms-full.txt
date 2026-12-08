@@ -88,6 +88,7 @@ AI automation means using AI models and workflow tools to handle repetitive work
 [All questions →](https://opendev.agency/faq/)
 ## Latest research
 
+- [Zentist vs InsideDesk vs Lassie (2026) A neutral, sourced comparison of three dental RCM vendors on posting, reconciliation and AR follow-up.](https://opendev.agency/research/zentist-vs-insidedesk-vs-lassie/)
 - [AI tools that make and run ads (2026) 5 AI ad tools for US small businesses, compared on ad platforms, approval controls and pricing.](https://opendev.agency/research/ai-tools-that-make-and-run-ads/)
 - [What is Render AI (tryrender.ai)? What Render (tryrender.ai) does and costs, and how it differs from Render.com.](https://opendev.agency/research/what-is-render-ai-tryrender/)
 - [Dental insurance payment posting automation (2026) How ERA and EOB posting automation works for US DSOs, with 10 vendors compared.](https://opendev.agency/research/dental-insurance-payment-posting-automation/)
@@ -466,6 +467,8 @@ Several vendors named for multi-location practices are outsourced dental billing
 ChatGPT once recommended "InsideDesk or CareStack" for large DSOs with 20 or more locations, in its answer to question 1. ChatGPT also listed InsideDesk among other vendors worth including in an RFP for question 3. Google Gemini and Perplexity did not name InsideDesk.
 
 InsideDesk describes itself on insidedesk.com as revenue cycle management software for DSOs. Its products include InsideAssist for claims and AR follow-up, InsideRemit for EOB collection and payment reconciliation, InsideDial for automated payer phone calls and InsideIQ for revenue cycle reporting.
+
+Comparing specific vendors? See [Zentist vs InsideDesk vs Lassie](https://opendev.agency/research/zentist-vs-insidedesk-vs-lassie/).
 ## Which sources do AI tools rely on for dental software recommendations?
 
 Most sources cited by ChatGPT, Google Gemini and Perplexity for dental billing questions were published by companies that sell dental software or billing services. 22 of the 29 source domains ChatGPT showed belong to software vendors or billing service companies.
@@ -771,6 +774,8 @@ In OpenDev's December 5, 2026 study, ChatGPT, Google Gemini and Perplexity gave 
 - Google Gemini named "Dentistry Automation (CLEAR RCM)". On dentistryautomation.com, CLEAR RCM is a book about the dental revenue cycle, not a software product.
 
 The full method and results are in the study [Best Dental RCM Software in 2026](https://opendev.agency/research/ai-dental-rcm-software-2026/)
+
+Comparing specific vendors? See [Zentist vs InsideDesk vs Lassie](https://opendev.agency/research/zentist-vs-insidedesk-vs-lassie/).
 ## How should a DSO choose dental payment reconciliation software?
 
 - If your team mostly receives standard 835 ERAs and uses Open Dental or Dentrix Ascend , start with the built-in ERA posting before buying a separate tool.
@@ -1030,6 +1035,8 @@ In OpenDev's December 5, 2026 study, ChatGPT, Google Gemini and Perplexity each 
 - Google Gemini named "Dentistry Automation (CLEAR RCM)". On dentistryautomation.com, CLEAR RCM is a book about the dental revenue cycle, not a software product.
 
 The full method and results are in the study [Best Dental RCM Software in 2026](https://opendev.agency/research/ai-dental-rcm-software-2026/)
+
+Comparing specific vendors? See [Zentist vs InsideDesk vs Lassie](https://opendev.agency/research/zentist-vs-insidedesk-vs-lassie/).
 ## Frequently asked questions
 
 ### What is dental insurance payment posting?
@@ -1062,6 +1069,129 @@ OpenDev took every vendor and PMS fact in this guide from each vendor's own publ
 OpenDev has no commercial relationship with any vendor listed and was not paid for placement. Pricing and features change; readers should confirm details with each vendor.
 
 The AI answer data comes from OpenDev's study [Best Dental RCM Software in 2026](https://opendev.agency/research/ai-dental-rcm-software-2026/)
+## About OpenDev Research
+
+OpenDev Research is the research arm of OpenDev, an answer engine optimization (AEO) agency. Learn about our [AEO services](https://opendev.agency/services/answer-engine-optimization/).
+## Got a project?
+
+Name Email Phone / WhatsApp optional What do you need? Choose one AEO / AI search visibility Website UI/UX design SaaS / web app AI automation Mobile app Not sure yet Tell us about the project ▸ SEND ENQUIRY
+
+Goes straight to [contact@opendev.agency](mailto:contact@opendev.agency). We reply with questions, then a short call and a fixed written quote.
+
+Prefer to talk? [CHAT ON WHATSAPP ●](https://wa.me/919101443253) [contact@opendev.agency](mailto:contact@opendev.agency) [See our work →](https://opendev.agency/work/)
+
+---
+
+URL: https://opendev.agency/research/zentist-vs-insidedesk-vs-lassie/
+
+OpenDev Research · Published December 2026 · Last checked December 2026
+# Zentist vs InsideDesk vs Lassie: Dental RCM Software Compared (2026)
+
+An independent comparison by OpenDev (opendev.agency). No vendor paid to be included or reviewed this page.
+## Short answer
+
+Each line uses only who the vendor says it serves. OpenDev does not rank these vendors.
+- InsideDesk: best fit for large DSOs and multi-location groups that want separate tools for claims follow-up (InsideAssist), EOB collection and reconciliation (InsideRemit), AI payer calls (InsideDial) and reporting (InsideIQ) ([insidedesk.com/lp-revenue-cycle-management-solution](https://www.insidedesk.com/lp-revenue-cycle-management-solution); [insidedesk.com](https://www.insidedesk.com/)) .
+- Zentist: best fit for DSOs and dental groups using Remit AI, with Remit Go for smaller practices ([zentist.io/media-kit](https://www.zentist.io/media-kit)) .
+- Lassie: best fit for independent doctors' offices that want EFT enrollment, reconciliation and payment posting handled for them ([Lassie press release on Business Wire, June 2026](https://www.businesswire.com/news/home/20260603909717/en/Lassie-Raises-%2435M-Led-by-Andreessen-Horowitz-to-Build-AI-for-Small-Businesses-to-Run-Themselves); [lassie.ai](https://www.lassie.ai/)) .
+## How do Zentist, InsideDesk and Lassie compare?
+
+All three automate parts of dental insurance payment work; they differ in who they say they serve, which PMS systems they name and how much they publish. Each cell links to the vendor page it came from. "Not published on the vendor's site (checked Dec 2026)" describes what the vendor publishes, not what the product can or cannot do.
+
+Scroll → to see all 3 vendors.
+| | Zentist | InsideDesk | Lassie |
+| Company / founded / HQ | Avicennas Group, Inc. dba Zentist ([zentist.io/faq](https://www.zentist.io/faq)) . Founded in 2015 ([zentist.io/media-kit](https://www.zentist.io/media-kit)) . San Francisco, CA ([zentist.io](https://www.zentist.io/)) . | InsideDesk Inc. ([insidedesk.com](https://www.insidedesk.com/)) . Founding year: Not published on the vendor's site (checked Dec 2026); a May 2023 InsideDesk release says it was "founded four years ago" ([insidedesk.com press release, May 2023](https://www.insidedesk.com/press/innovative-dental-rcm-company-insidedesk-secures-funding-to-streamline-processes-enhance-patient-financial-experience)) . Toronto, Ontario, per its press release dateline, with a fully distributed team ([insidedesk.com press release, July 2026](https://www.insidedesk.com/press/insidedesk-secures-12-6-million-growth-financing-led-by-pender-ventures-to-accelerate-ai-powered-dental-revenue-cycle-management); [insidedesk.com/about](https://www.insidedesk.com/about)) . | Lassie, founded by Steijn Pelle and Frédéric Renken ([Lassie press release on Business Wire, June 2026](https://www.businesswire.com/news/home/20260603909717/en/Lassie-Raises-%2435M-Led-by-Andreessen-Horowitz-to-Build-AI-for-Small-Businesses-to-Run-Themselves)) . Founding year: Not published on the vendor's site (checked Dec 2026). San Francisco, per its press release dateline ([Lassie press release on Business Wire, June 2026](https://www.businesswire.com/news/home/20260603909717/en/Lassie-Raises-%2435M-Led-by-Andreessen-Horowitz-to-Build-AI-for-Small-Businesses-to-Run-Themselves)) . |
+| Who it's built for | Remit AI for "Enterprise DSOs & Dental Groups"; Remit Go for "SMBs & Practices" ([zentist.io/media-kit](https://www.zentist.io/media-kit)) . | "Multi-location dental organizations", "from emerging dental groups to large enterprise DSOs" ([insidedesk.com/lp-revenue-cycle-management-solution](https://www.insidedesk.com/lp-revenue-cycle-management-solution)) . | Doctors' offices: Lassie says it helps "small businesses run themselves", starting with doctor's offices ([Lassie press release on Business Wire, June 2026](https://www.businesswire.com/news/home/20260603909717/en/Lassie-Raises-%2435M-Led-by-Andreessen-Horowitz-to-Build-AI-for-Small-Businesses-to-Run-Themselves); [lassie.ai/company](https://www.lassie.ai/company)) . |
+| Payment posting (ERA/EOB) | AI parsing of EOBs and automated EOB/ERA delivery ([zentist.io](https://www.zentist.io/)) . Posting agents autopost remittances into the PMS and flag exceptions for review ([zentist.io/agentic-payment-posting-automation](https://www.zentist.io/agentic-payment-posting-automation)) . | InsideRemit automates EOB collection and "simplifies dental payment posting by reconciling EFT deposits and remittances" ([insidedesk.com/insideremit](https://www.insidedesk.com/insideremit)) . Automatic posting into the PMS: Not published on the vendor's site (checked Dec 2026). | Takes reconciled payment information and records it in the practice's PMS ([lassie.ai](https://www.lassie.ai/)) . |
+| Deposit / EFT reconciliation | Each EFT matched to its remittance; checks tracked by number and deposit date; missing or mismatched payments flagged ([zentist.io/remit-ai-smb](https://www.zentist.io/remit-ai-smb)) . Uses read-only bank access, or emailed bank reports ([zentist.io/faq](https://www.zentist.io/faq)) . | AI-driven matching of bank deposits to remittances, plus bank statement upload ([insidedesk.com/insideremit](https://www.insidedesk.com/insideremit)) . | Matches payments to insurers, patients and claims ([lassie.ai](https://www.lassie.ai/)) . |
+| AR follow-up and payer calls | Caviar tracks claim status, identifies denials and organises follow-up into a prioritised workflow ([zentist.io/media-kit](https://www.zentist.io/media-kit)) . Claim updates can be requested without calling payers ([zentist.io/remit-ai-smb](https://www.zentist.io/remit-ai-smb)) . Automated payer phone calls: Not published on the vendor's site (checked Dec 2026). | InsideAssist automates claim status checks, EOB retrieval and denial tracking ([insidedesk.com/insideassist](https://www.insidedesk.com/insideassist)) . InsideDial uses an AI voice assistant to call payers and returns results in 48–72 business hours ([insidedesk.com/insidedial](https://www.insidedesk.com/insidedial)) . | Lists appeals, reporting and follow-up work among the tasks it automates ([lassie.ai](https://www.lassie.ai/)) . Automated payer phone calls: Not published on the vendor's site (checked Dec 2026). |
+| Eligibility / verification | Zentist Verify: automated dental insurance eligibility verification ([zentist.io/llms.txt](https://www.zentist.io/llms.txt)) . | Not published on the vendor's site (checked Dec 2026) | Not published on the vendor's site (checked Dec 2026) |
+| Claims submission | Zentist is not a clearinghouse; claims are still submitted through the practice's PMS ([zentist.io/faq](https://www.zentist.io/faq)) . | Not published on the vendor's site (checked Dec 2026) | Not published on the vendor's site (checked Dec 2026) |
+| PMS integrations named | Autoposting "works with Open Dental, Denticon, and Dentrix Ascend" ([zentist.io/agentic-payment-posting-automation](https://www.zentist.io/agentic-payment-posting-automation)) . Zentist also names Dentrix and Eaglesoft ([zentist.io/llms.txt](https://www.zentist.io/llms.txt)) . | No PMS named. InsideDesk says it "works seamlessly with your existing PMS" ([insidedesk.com/insideassist](https://www.insidedesk.com/insideassist)) . Named PMS list: Not published on the vendor's site (checked Dec 2026). | No PMS named. Lassie says practices do not need to change their existing systems ([lassie.ai](https://www.lassie.ai/)) . Named PMS list: Not published on the vendor's site (checked Dec 2026). |
+| Automated software vs staffed service | Software using "smart RPA and early-stage Agentic AI" ([zentist.io/media-kit](https://www.zentist.io/media-kit)) , with a dedicated account manager during onboarding ([zentist.io/faq](https://www.zentist.io/faq)) . | Software "powered by AI and RPA technologies", with Customer Success, Service and Product teams ([insidedesk.com](https://www.insidedesk.com/)) . | AI software that does the admin work and flags exceptions for the practice's team to review ([lassie.ai](https://www.lassie.ai/)) . |
+| Pricing model | Prices: Not published on the vendor's site (checked Dec 2026). Zentist says pricing depends on practice size, with volume discounts from 5 locations ([zentist.io/remit-ai-smb](https://www.zentist.io/remit-ai-smb)) . | Not published on the vendor's site (checked Dec 2026) | Prices: Not published on the vendor's site (checked Dec 2026). Lassie says it "gets paid when it does work for your office" and quotes after reviewing volume and workflows ([lassie.ai](https://www.lassie.ai/)) . |
+| Funding (from a press release) | Not published on the vendor's site (checked Dec 2026) | $12.6 million growth financing led by Pender Ventures, with Round13 Capital and Graphite Ventures, announced July 15, 2026 ([insidedesk.com press release, July 2026](https://www.insidedesk.com/press/insidedesk-secures-12-6-million-growth-financing-led-by-pender-ventures-to-accelerate-ai-powered-dental-revenue-cycle-management)) . | $35 million Series A led by Andreessen Horowitz, bringing total capital raised to $47 million, announced June 3, 2026 ([Lassie press release on Business Wire, June 2026](https://www.businesswire.com/news/home/20260603909717/en/Lassie-Raises-%2435M-Led-by-Andreessen-Horowitz-to-Build-AI-for-Small-Businesses-to-Run-Themselves)) . |
+## What does each vendor offer?
+
+Vendors are listed in the same order as the table. OpenDev does not rank them.
+### Zentist
+
+Products: Remit AI (with AutoPosting AI), Caviar (also called Cavi AR) for denials and AR, Remit Go for smaller practices, and Zentist Verify for eligibility ([zentist.io/llms.txt](https://www.zentist.io/llms.txt); [zentist.io/media-kit](https://www.zentist.io/media-kit)) .
+- Remit AI: automated EOB/ERA delivery and reconciliation, AI parsing of EOBs and payment posting automation ([zentist.io](https://www.zentist.io/)) .
+- Autoposting: posting agents autopost remittances into the PMS, flag exceptions for review, and follow posting rules ("Skills") the practice can see and change ([zentist.io/agentic-payment-posting-automation](https://www.zentist.io/agentic-payment-posting-automation)) .
+- Caviar: tracks claim statuses, identifies denials and organises them into a prioritised workflow ([zentist.io/media-kit](https://www.zentist.io/media-kit)) .
+- Bank reconciliation: every EFT is matched to its remittance, using read-only bank access or emailed bank reports ([zentist.io/remit-ai-smb](https://www.zentist.io/remit-ai-smb); [zentist.io/faq](https://www.zentist.io/faq)) .
+- Onboarding: implementation typically takes 2–4 weeks, single-location pilots are supported, and ERA/EFT enrollment is included with Remit AI ([zentist.io/faq](https://www.zentist.io/faq)) .
+
+Zentist also publishes a blog post comparing itself with other RCM vendors, including InsideDesk and Lassie ([zentist.io blog](https://www.zentist.io/blog/best-dental-rcm-software-2026)). That comparison is vendor-written, and OpenDev did not use it as a source for any other vendor.
+
+Website: [zentist.io](https://www.zentist.io/). Sources: [zentist.io](https://www.zentist.io/), [zentist.io/llms.txt](https://www.zentist.io/llms.txt), [zentist.io/faq](https://www.zentist.io/faq), [zentist.io/agentic-payment-posting-automation](https://www.zentist.io/agentic-payment-posting-automation), [zentist.io/remit-ai-smb](https://www.zentist.io/remit-ai-smb), [zentist.io/media-kit](https://www.zentist.io/media-kit), checked December 2026
+### InsideDesk
+
+Products: InsideAssist, InsideRemit, InsideDial and InsideIQ ([insidedesk.com](https://www.insidedesk.com/)) .
+- InsideAssist: pulls new claims from the PMS and payer portals, retrieves EOBs and sorts claims by status (denied, pending, paid or underpaid) ([insidedesk.com/insideassist](https://www.insidedesk.com/insideassist)) .
+- InsideRemit: automates EOB collection and matches EFT deposits to remittances with AI, with a bank statement upload option ([insidedesk.com/insideremit](https://www.insidedesk.com/insideremit)) .
+- InsideDial: an AI voice assistant calls payers for claim status and denial codes, and returns results in 48–72 business hours ([insidedesk.com/insidedial](https://www.insidedesk.com/insidedial)) .
+- InsideIQ: tracks denial trends, claim yield, AR aging and team productivity, and integrates with Power BI ([insidedesk.com](https://www.insidedesk.com/)) .
+- Who it serves: "dental groups of all sizes, from emerging dental groups to large enterprise DSOs" ([insidedesk.com/lp-revenue-cycle-management-solution](https://www.insidedesk.com/lp-revenue-cycle-management-solution)) .
+
+Website: [insidedesk.com](https://www.insidedesk.com/). Sources: [insidedesk.com](https://www.insidedesk.com/), [insidedesk.com/lp-revenue-cycle-management-solution](https://www.insidedesk.com/lp-revenue-cycle-management-solution), [insidedesk.com/insideremit](https://www.insidedesk.com/insideremit), [insidedesk.com/insideassist](https://www.insidedesk.com/insideassist), [insidedesk.com/insidedial](https://www.insidedesk.com/insidedial), [insidedesk.com/about](https://www.insidedesk.com/about), [insidedesk.com press release, July 2026](https://www.insidedesk.com/press/insidedesk-secures-12-6-million-growth-financing-led-by-pender-ventures-to-accelerate-ai-powered-dental-revenue-cycle-management), [insidedesk.com press release, May 2023](https://www.insidedesk.com/press/innovative-dental-rcm-company-insidedesk-secures-funding-to-streamline-processes-enhance-patient-financial-experience), checked December 2026
+### Lassie
+
+Products: Lassie does not list separate product names; it describes one service that handles practice admin work ([lassie.ai](https://www.lassie.ai/)) .
+- Enrollment: sets up and manages electronic payment (EFT) enrollments ([lassie.ai](https://www.lassie.ai/)) .
+- Reconciliation: matches payments to insurers, patients and claims ([lassie.ai](https://www.lassie.ai/)) .
+- Posting: records reconciled payments in the practice's PMS, and flags exceptions when something needs review ([lassie.ai](https://www.lassie.ai/)) .
+- Onboarding: usually one to two weeks for offices already on EFT, and up to about eight weeks for full auto-posting with paper checks ([lassie.ai](https://www.lassie.ai/)) .
+- Security: Lassie says it enters into HIPAA business associate agreements ([lassie.ai](https://www.lassie.ai/)) .
+
+Website: [lassie.ai](https://www.lassie.ai/). Sources: [lassie.ai](https://www.lassie.ai/), [lassie.ai/company](https://www.lassie.ai/company), [Lassie press release on Business Wire, June 2026](https://www.businesswire.com/news/home/20260603909717/en/Lassie-Raises-%2435M-Led-by-Andreessen-Horowitz-to-Build-AI-for-Small-Businesses-to-Run-Themselves), checked December 2026
+## How often do AI tools recommend Zentist, InsideDesk and Lassie?
+
+In OpenDev's [December 2026 study](https://opendev.agency/research/ai-dental-rcm-software-2026/), ChatGPT, Google Gemini and Perplexity named Zentist in 16 of 24 answers, Lassie in 4 of 24 and InsideDesk in 2 of 24.
+| Vendor | Answers that named it (of 24) | ChatGPT | Gemini | Perplexity |
+| Zentist | 16 | 5 | 5 | 6 |
+| Lassie | 4 | 2 | 1 | 1 |
+| InsideDesk | 2 | 2 | 0 | 0 |
+
+The study asked 8 US dental billing and RCM buyer questions once each, logged out, on December 5, 2026. AI answers change over time, so these counts are a single snapshot. The questions, method and full results are in the [study](https://opendev.agency/research/ai-dental-rcm-software-2026/).
+## What should a DSO ask any dental RCM vendor?
+
+Ask every vendor the same questions, and ask for answers in writing.
+- PMS support: Which practice management systems and versions do you support today, and do you post payments directly into them?
+- Multi-location reconciliation: How do you match deposits to remittances across several locations, TINs and bank accounts?
+- Posting accuracy: How do you measure posting accuracy, and can we see it for practices on our PMS?
+- Human review: Which payments go to an exception queue, and who reviews them: our team or yours?
+- Pricing: Is pricing per location, per claim, per payment or a share of collections, and are there setup fees?
+- Implementation time: How long does onboarding take for a group our size, and what do you need from us?
+## Frequently asked questions
+
+### Is Zentist or InsideDesk better for DSOs?
+
+OpenDev does not rank them; both say they serve DSOs. Zentist builds Remit AI for "Enterprise DSOs & Dental Groups" ([zentist.io/media-kit](https://www.zentist.io/media-kit)) , and InsideDesk says it serves "emerging dental groups to large enterprise DSOs" ([insidedesk.com/lp-revenue-cycle-management-solution](https://www.insidedesk.com/lp-revenue-cycle-management-solution)) . Zentist names the PMS systems its autoposting works with (Open Dental, Denticon and Dentrix Ascend) ([zentist.io/agentic-payment-posting-automation](https://www.zentist.io/agentic-payment-posting-automation)) , while InsideDesk does not name PMS systems on its site. InsideDesk offers AI payer phone calls through InsideDial ([insidedesk.com/insidedial](https://www.insidedesk.com/insidedial)) . A DSO can ask both vendors the questions in "How to choose" on this page.
+
+### What is the difference between Zentist and Lassie?
+
+Zentist says Remit AI is built for DSOs and dental groups and Remit Go for smaller practices ([zentist.io/media-kit](https://www.zentist.io/media-kit)) , and it also offers eligibility verification through Zentist Verify ([zentist.io/llms.txt](https://www.zentist.io/llms.txt)) . Lassie says it handles the admin work of doctors' offices: enrolling electronic payments, reconciling EFTs and posting payments into the PMS ([lassie.ai](https://www.lassie.ai/)) . On pricing, Zentist says it depends on practice size ([zentist.io/remit-ai-smb](https://www.zentist.io/remit-ai-smb)) , and Lassie says it gets paid when it does work for the office ([lassie.ai](https://www.lassie.ai/)) ; neither publishes prices.
+
+### Does InsideDesk do payment reconciliation?
+
+Yes. InsideDesk's InsideRemit automates EOB collection and matches bank deposits to remittances using AI, with a bank statement upload option ([insidedesk.com/insideremit](https://www.insidedesk.com/insideremit)) .
+
+### Which dental RCM software works with Open Dental?
+
+Of these three vendors, Zentist names Open Dental on its site: its autoposting "works with Open Dental, Denticon, and Dentrix Ascend" ([zentist.io/agentic-payment-posting-automation](https://www.zentist.io/agentic-payment-posting-automation)) . InsideDesk and Lassie do not name specific PMS systems on their sites; InsideDesk says it works with your existing PMS ([insidedesk.com/insideassist](https://www.insidedesk.com/insideassist)) and Lassie says practices do not need to change existing systems ([lassie.ai](https://www.lassie.ai/)) . Ask each vendor to confirm support for your PMS version.
+
+### Are there alternatives to Zentist?
+
+Yes. InsideDesk and Lassie, compared on this page, both offer EOB collection and payment reconciliation ([insidedesk.com/insideremit](https://www.insidedesk.com/insideremit); [lassie.ai](https://www.lassie.ai/)) . In OpenDev's [study of 24 AI answers](https://opendev.agency/research/ai-dental-rcm-software-2026/), AI tools also often named Vyne Dental (15 of 24 answers) and DentalXChange (14 of 24). OpenDev's [reconciliation guide](https://opendev.agency/research/dental-payment-reconciliation-software/) compares 12 tools and its [payment posting guide](https://opendev.agency/research/dental-insurance-payment-posting-automation/) compares 10 vendors.
+## How we made this page
+
+Last checked: December 2026.
+
+OpenDev read each vendor's own website and its own press releases in December 2026, and every vendor fact on this page links to the page it came from. Where a vendor's site did not say something, the page says "Not published on the vendor's site (checked Dec 2026)". Where a vendor's own pages gave different figures, such as customer counts, OpenDev left the figure out. OpenDev did not use one vendor's description of another vendor as a source, and did not try any of the products itself.
+
+The AI answer counts come from OpenDev's [December 2026 study](https://opendev.agency/research/ai-dental-rcm-software-2026/). OpenDev has no commercial relationship with Zentist, InsideDesk or Lassie, and no vendor paid to be included or reviewed this page.
 ## About OpenDev Research
 
 OpenDev Research is the research arm of OpenDev, an answer engine optimization (AEO) agency. Learn about our [AEO services](https://opendev.agency/services/answer-engine-optimization/).
@@ -1361,6 +1491,7 @@ OpenDev Research publishes studies on which products ChatGPT, Google Gemini and 
 ## Studies
 
 - [Best Dental RCM Software in 2026: What ChatGPT, Gemini and Perplexity Recommend We asked ChatGPT, Gemini and Perplexity 8 US dental billing questions. Zentist was named in 16 of 24 answers; payment posting answers named 23 different vendors.](https://opendev.agency/research/ai-dental-rcm-software-2026/)
+- [Zentist vs InsideDesk vs Lassie: Dental RCM Software Compared (2026) A neutral, sourced comparison of Zentist, InsideDesk and Lassie on payment posting, reconciliation, AR follow-up, PMS integrations, pricing model and who each serves.](https://opendev.agency/research/zentist-vs-insidedesk-vs-lassie/)
 - [Best dental payment reconciliation software for US DSOs (2026) A buyer's guide to 12 dental payment reconciliation tools, compared on EOB/ERA collection, bank deposit matching and PMS posting, using facts from each vendor's own website.](https://opendev.agency/research/dental-payment-reconciliation-software/)
 - [Dental insurance payment posting automation for US DSOs (2026) How ERA auto-posting and AI EOB posting work, what still needs a person, and 10 posting automation vendors compared using facts from each vendor's own website.](https://opendev.agency/research/dental-insurance-payment-posting-automation/)
 ## Marketing & ad tools

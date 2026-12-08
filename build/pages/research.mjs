@@ -7,10 +7,11 @@ import { guidePage, GUIDE } from "../research/payment-reconciliation-guide.mjs";
 import { postingPage, POSTING } from "../research/payment-posting-guide.mjs";
 import { adToolsPage, AD_TOOLS, RENDER_EXPLAINER } from "../research/ai-ad-tools-guide.mjs";
 import { renderExplainerPage } from "../research/render-explainer.mjs";
+import { vendorComparisonPage, VS } from "../research/rcm-vendor-comparison.mjs";
 
 const PUBLISHED = "2026-12-05";
 const MODIFIED = "2026-12-07";
-const HUB_MODIFIED = "2026-12-07";
+const HUB_MODIFIED = "2026-12-08";
 const ART = "research/ai-dental-rcm-software-2026/";
 const TOOLS = ["ChatGPT", "Gemini", "Perplexity"];
 
@@ -115,6 +116,7 @@ function article() {
         <p>Several vendors named for multi-location practices are outsourced dental billing companies rather than software. Medusind and Dental Claim Support (DCS), which both describe themselves as dental billing and RCM providers, were named for question 8.</p>
         <p>ChatGPT once recommended "InsideDesk or CareStack" for large DSOs with 20 or more locations, in its answer to question 1. ChatGPT also listed InsideDesk among other vendors worth including in an RFP for question 3. Google Gemini and Perplexity did not name InsideDesk.</p>
         <p>InsideDesk describes itself on insidedesk.com as revenue cycle management software for DSOs. Its products include InsideAssist for claims and AR follow-up, InsideRemit for EOB collection and payment reconciliation, InsideDial for automated payer phone calls and InsideIQ for revenue cycle reporting.</p>
+        <p>Comparing specific vendors? See <a href="${up}${VS}">Zentist vs InsideDesk vs Lassie</a>.</p>
         <!-- SCREENSHOT: ChatGPT answer to Q3 "Best RCM platform for US dental groups and DSOs" (December 5, 2026). Save as assets/research/dental-rcm-2026/chatgpt-q3.png -->`),
     S("sources", "SOURCES", "Which sources do AI tools rely on for dental software recommendations?", `
         <p>Most sources cited by ChatGPT, Google Gemini and Perplexity for dental billing questions were published by companies that sell dental software or billing services. 22 of the 29 source domains ChatGPT showed belong to software vendors or billing service companies.</p>
@@ -194,6 +196,7 @@ ${hero({ index: "RESEARCH", kicker: "OpenDev Research", h1: 'Original <span clas
       <section class="w-wrap c-intro">${answer(`<strong>OpenDev Research</strong> publishes studies on which products ChatGPT, Google Gemini and Perplexity recommend for real buyer questions, with the questions, method and full results on each page.`)}</section>
 ${block(1, "STUDIES", "Studies", linkCards([
       { href: ART, name: "Best Dental RCM Software in 2026: What ChatGPT, Gemini and Perplexity Recommend", desc: "We asked ChatGPT, Gemini and Perplexity 8 US dental billing questions. Zentist was named in 16 of 24 answers; payment posting answers named 23 different vendors." },
+      { href: VS, name: "Zentist vs InsideDesk vs Lassie: Dental RCM Software Compared (2026)", desc: "A neutral, sourced comparison of Zentist, InsideDesk and Lassie on payment posting, reconciliation, AR follow-up, PMS integrations, pricing model and who each serves." },
       { href: GUIDE, name: "Best dental payment reconciliation software for US DSOs (2026)", desc: "A buyer's guide to 12 dental payment reconciliation tools, compared on EOB/ERA collection, bank deposit matching and PMS posting, using facts from each vendor's own website." },
       { href: POSTING, name: "Dental insurance payment posting automation for US DSOs (2026)", desc: "How ERA auto-posting and AI EOB posting work, what still needs a person, and 10 posting automation vendors compared using facts from each vendor's own website." },
     ], up))}
@@ -206,5 +209,5 @@ ${cta(up)}`,
 }
 
 export function researchPages() {
-  return [hub(), article(), guidePage(), postingPage(), adToolsPage(), renderExplainerPage()];
+  return [hub(), article(), guidePage(), postingPage(), adToolsPage(), renderExplainerPage(), vendorComparisonPage()];
 }

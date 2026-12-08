@@ -291,7 +291,8 @@ ${profiles}`),
           <li>InsideDesk and InsideRemit were not named by any of the three AI tools.</li>
           <li>Google Gemini named "Dentistry Automation (CLEAR RCM)". On dentistryautomation.com, CLEAR RCM is a book about the dental revenue cycle, not a software product.</li>
         </ul>
-        <p>The full method and results are in the study <a href="${up}${STUDY_PATH}">Best Dental RCM Software in 2026</a></p>`),
+        <p>The full method and results are in the study <a href="${up}${STUDY_PATH}">Best Dental RCM Software in 2026</a></p>
+        <p>Comparing specific vendors? See <a href="${up}research/zentist-vs-insidedesk-vs-lassie/">Zentist vs InsideDesk vs Lassie</a>.</p>`),
   ];
 
   let n = 0;
