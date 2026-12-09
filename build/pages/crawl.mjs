@@ -74,7 +74,7 @@ Sitemap: ${SITE}/sitemap.xml
   // ---------- llms.txt ----------
   const RESEARCH_LINES = {
     "research/": "OpenDev Research hub: studies of which software ChatGPT, Google Gemini and Perplexity recommend to buyers.",
-    "research/ai-dental-rcm-software-2026/": "December 2026 study of 24 AI answers to US dental billing and RCM questions: Zentist was named in 16 of 24 answers, Vyne Dental in 15 and DentalXChange in 14; AI-cited sources were mostly vendor websites.",
+    "research/ai-dental-rcm-software-2026/": "December 2026 study of 32 AI answers (ChatGPT, Gemini, Perplexity and Google AI Overviews) to US dental billing and RCM questions: Zentist and CareStack were each named in 21 of 32 answers, Vyne Dental in 20, and DentalXChange and Dentrix in 19; AI-cited sources were mostly vendor websites and \"best of\" lists.",
     "research/dental-payment-reconciliation-software/": "December 2026 buyer's guide comparing 12 dental payment reconciliation tools for US DSOs (EOB/ERA collection, bank deposit matching, PMS posting, pricing), with facts taken from each vendor's own website.",
     "research/dental-insurance-payment-posting-automation/": "December 2026 buyer's guide to dental insurance payment posting automation for US DSOs: ERA auto-posting vs AI EOB posting, native posting in Dentrix, Dentrix Ascend and Open Dental, and 10 posting vendors compared using facts from each vendor's own website.",
     "research/ai-tools-that-make-and-run-ads/": "December 2026 research guide (no hands-on test) to 5 AI tools that make ads and run them for US small businesses: Render (tryrender.ai, featured), AdAmigo.ai, Creatify, Sprites and Zeely, compared on ad platforms, approval controls, fees on ad spend and pricing from each vendor's own website.",

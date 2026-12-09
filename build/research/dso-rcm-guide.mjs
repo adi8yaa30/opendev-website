@@ -6,7 +6,7 @@
 // AI answer counts are computed from the study dataset, not typed in.
 import { SITE } from "../site.mjs";
 import { esc, block, faqHTML, faqNode, hero, cta, table, ORG_ID } from "../lib.mjs";
-import { STUDY, ANSWERS } from "./dental-rcm-2026.mjs";
+import { STUDY, ANSWERS, TOOL_LABEL } from "./dental-rcm-2026.mjs";
 import { GUIDE as RECON } from "./payment-reconciliation-guide.mjs";
 import { POSTING } from "./payment-posting-guide.mjs";
 import { VS } from "./rcm-vendor-comparison.mjs";
@@ -16,6 +16,7 @@ const STUDY_PATH = "research/ai-dental-rcm-software-2026/";
 const PUBLISHED = "2026-12-08";
 const REVIEWED = "2026-12-08";
 const REVIEWED_LABEL = "December 8, 2026";
+const MODIFIED = "2026-12-09"; // AI counts updated with Google AI Overviews
 const NP = "Not published on the vendor's site (checked Dec 2026)";
 
 const ext = (href, text) => `<a href="${href}" rel="nofollow noopener">${text}</a>`;
@@ -213,9 +214,9 @@ const AI_ROWS = [
 ];
 const aiCount = (re) => {
   const rows = ANSWERS.filter((a) => QS.includes(a.q) && re.test(a.vendors));
-  return { total: rows.length, list: rows.map((a) => `Q${a.q} ${a.tool}`) };
+  return { total: rows.length, list: rows.map((a) => `Q${a.q} ${a.tool === "Google" ? TOOL_LABEL.Google : a.tool}`) };
 };
-const NINE = ANSWERS.filter((a) => QS.includes(a.q)).length;
+const N_AI = ANSWERS.filter((a) => QS.includes(a.q)).length;
 
 const FAQS = [
   ["What is the best RCM software for dental DSOs?", `There is no single best option: the right fit depends on whether a DSO wants RCM built into its practice management system, a software platform its own billing team runs, or an outsourced billing service. OpenDev's guide compares 11 vendors across all three options without ranking them, using facts from each vendor's own website.`],
@@ -268,8 +269,9 @@ export function dsoGuidePage() {
         <p><strong>Worth asking about:</strong> ${esc(v.ask)}</p>
         <p class="r-source">Source: ${v.sources.map((s) => ext(s, esc(short(s)))).join(", ")}, checked ${REVIEWED_LABEL}</p>`).join("\n");
 
-  const aiTable = table(["Vendor", `Answers that named it (of ${NINE})`, "Which answers"],
-    AI_ROWS.map(([name, re]) => { const c = aiCount(re); return [esc(name), String(c.total), esc(c.list.join(", "))]; }));
+  const aiTable = table(["Vendor", `Answers that named it (of ${N_AI})`, "Which answers"],
+    AI_ROWS.map(([name, re]) => [name, aiCount(re)]).sort((x, y) => y[1].total - x[1].total)
+      .map(([name, c]) => [esc(name), String(c.total), esc(c.list.join(", "))]));
 
   const S = (id, label, heading, inner) => ({ id, label, heading, inner });
   const sections = [
@@ -314,14 +316,14 @@ export function dsoGuidePage() {
         <p>Each profile opens with a one-sentence summary and links to the vendor pages it came from. Vendors are listed alphabetically, and OpenDev does not rank them. For a closer look at three of them, see ${link(VS, "Zentist vs InsideDesk vs Lassie")}.</p>
 ${profiles}`),
     S("ai", "WHAT AI TOOLS SAY", "What do AI tools recommend for DSO revenue cycle management?", `
-        <p><strong>In OpenDev's December 2026 study, Zentist was named in ${z.total} of ${NINE} AI answers to three DSO and multi-location questions, and eAssist in ${ea.total} of ${NINE}.</strong></p>
-        <p>The study asked ChatGPT, Google Gemini and Perplexity each question once, logged out, on December 5, 2026. The three questions used here are:</p>
+        <p><strong>In OpenDev's December 2026 study, Zentist was named in ${z.total} of ${N_AI} AI answers to three DSO and multi-location questions, and eAssist in ${ea.total} of ${N_AI}.</strong></p>
+        <p>The study asked ChatGPT, Google Gemini and Perplexity each question once, logged out, on December 5, 2026, and checked Google AI Overviews for the same questions on December 9, 2026. The three questions used here are:</p>
         <ul>
           <li>Question 1: "${esc(STUDY.questions[0])}"</li>
           <li>Question 3: "${esc(STUDY.questions[2])}"</li>
           <li>Question 8: "${esc(STUDY.questions[7])}"</li>
         </ul>
-        <p>Question 3 is the most DSO-specific of the three. InsideDesk was named in ${ins.total} of ${NINE} answers, both by ChatGPT (questions 1 and 3).</p>
+        <p>Question 3 is the most DSO-specific of the three. InsideDesk was named in ${ins.total} of ${N_AI} answers, both by ChatGPT (questions 1 and 3).</p>
         ${aiTable}
         <p>Google Gemini's answer to question 1 named "Ventus AI / Needletail AI" together, and Perplexity named Needletail AI in its answers to questions 3 and 8. The full questions, method and results are in OpenDev's study ${link(STUDY_PATH, "Best Dental RCM Software in 2026")}.</p>`),
     S("choose", "HOW TO CHOOSE", "How should a DSO choose dental RCM software or a billing service?", `
@@ -352,7 +354,7 @@ ${cta(up)}`;
   return {
     path: DSO_GUIDE,
     nav: "research",
-    title: "Best Dental RCM Software for DSOs and Multi-Location Groups (2026) | OpenDev",
+    title: "Best Dental RCM Software for DSOs (2026) | OpenDev",
     description,
     ogType: "article",
     crumbs: [{ name: "Home", path: "" }, { name: "Research", path: "research/" }, { name: "Dental RCM software for DSOs (2026)", path: DSO_GUIDE }],
@@ -364,7 +366,7 @@ ${cta(up)}`;
       author: { "@type": "Organization", "@id": ORG_ID, name: "OpenDev", url: `${SITE}/` },
       publisher: { "@type": "Organization", "@id": ORG_ID, name: "OpenDev", url: `${SITE}/` },
       datePublished: PUBLISHED,
-      dateModified: REVIEWED,
+      dateModified: MODIFIED,
       mainEntityOfPage: url,
       image: `${SITE}/assets/og/${DSO_GUIDE.replace(/\/$/, "").replace(/\//g, "-")}.jpg`,
       inLanguage: "en",
@@ -376,7 +378,7 @@ ${cta(up)}`;
       numberOfItems: VENDORS.length,
       itemListElement: VENDORS.map((v, i) => ({ "@type": "ListItem", position: i + 1, name: v.name, url: `${url}#${v.id}` })),
     }],
-    sitemap: { priority: "0.8", lastmod: REVIEWED },
+    sitemap: { priority: "0.8", lastmod: MODIFIED },
     body,
   };
 }

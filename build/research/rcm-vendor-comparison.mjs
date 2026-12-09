@@ -14,6 +14,7 @@ export const VS = "research/zentist-vs-insidedesk-vs-lassie/";
 const STUDY = "research/ai-dental-rcm-software-2026/";
 const PUBLISHED = "2026-12-08";
 const REVIEWED = "2026-12-08";
+const MODIFIED = "2026-12-09"; // AI counts updated with Google AI Overviews
 const NP = "Not published on the vendor's site (checked Dec 2026)";
 
 // ---------- Sources (vendor sites and vendor press releases only) ----------
@@ -114,7 +115,7 @@ export function vendorComparisonPage() {
     ["What is the difference between Zentist and Lassie?", `Zentist says Remit AI is built for DSOs and dental groups and Remit Go for smaller practices${src(Z.media)}, and it also offers eligibility verification through Zentist Verify${src(Z.llms)}. Lassie says it handles the admin work of doctors' offices: enrolling electronic payments, reconciling EFTs and posting payments into the PMS${src(L.home)}. On pricing, Zentist says it depends on practice size${src(Z.smb)}, and Lassie says it gets paid when it does work for the office${src(L.home)}; neither publishes prices.`],
     ["Does InsideDesk do payment reconciliation?", `Yes. InsideDesk's InsideRemit automates EOB collection and matches bank deposits to remittances using AI, with a bank statement upload option${src(I.remit)}.`],
     ["Which dental RCM software works with Open Dental?", `Of these three vendors, Zentist names Open Dental on its site: its autoposting "works with Open Dental, Denticon, and Dentrix Ascend"${src(Z.posting)}. InsideDesk and Lassie do not name specific PMS systems on their sites; InsideDesk says it works with your existing PMS${src(I.assist)} and Lassie says practices do not need to change existing systems${src(L.home)}. Ask each vendor to confirm support for your PMS version.`],
-    ["Are there alternatives to Zentist?", `Yes. InsideDesk and Lassie, compared on this page, both offer EOB collection and payment reconciliation${src(I.remit, L.home)}. In OpenDev's ${study("study of 24 AI answers")}, AI tools also often named Vyne Dental (${vyne.total} of 24 answers) and DentalXChange (${dxc.total} of 24). OpenDev's <a href="${up}${RECON}">reconciliation guide</a> compares 12 tools and its <a href="${up}${POSTING}">payment posting guide</a> compares 10 vendors.`],
+    ["Are there alternatives to Zentist?", `Yes. InsideDesk and Lassie, compared on this page, both offer EOB collection and payment reconciliation${src(I.remit, L.home)}. In OpenDev's ${study("study of 32 AI answers")}, AI tools also often named Vyne Dental (${vyne.total} of 32 answers) and DentalXChange (${dxc.total} of 32). OpenDev's <a href="${up}${RECON}">reconciliation guide</a> compares 12 tools and its <a href="${up}${POSTING}">payment posting guide</a> compares 10 vendors.`],
   ];
 
   const compare = table(["", "Zentist", "InsideDesk", "Lassie"], ROWS.map(([row, ...cells]) => [esc(row), ...cells]));
@@ -170,13 +171,13 @@ export function vendorComparisonPage() {
         <p>Vendors are listed in the same order as the table. OpenDev does not rank them. For more vendors, including outsourced billing services, see the <a href="${up}research/dental-rcm-software-for-dsos/">guide to dental RCM software and services for DSOs</a>.</p>
 ${vendors}`),
     S("ai-tools", "WHAT AI TOOLS SAY", "How often do AI tools recommend Zentist, InsideDesk and Lassie?", `
-        <p><strong>In OpenDev's ${study("December 2026 study")}, ChatGPT, Google Gemini and Perplexity named Zentist in ${z.total} of 24 answers, Lassie in ${las.total} of 24 and InsideDesk in ${ins.total} of 24.</strong></p>
-        ${table(["Vendor", "Answers that named it (of 24)", "ChatGPT", "Gemini", "Perplexity"], [
-          ["Zentist", String(z.total), String(z.ChatGPT), String(z.Gemini), String(z.Perplexity)],
-          ["Lassie", String(las.total), String(las.ChatGPT), String(las.Gemini), String(las.Perplexity)],
-          ["InsideDesk", String(ins.total), String(ins.ChatGPT), String(ins.Gemini), String(ins.Perplexity)],
+        <p><strong>In OpenDev's ${study("December 2026 study")}, ChatGPT, Google Gemini, Perplexity and Google AI Overviews named Zentist in ${z.total} of 32 answers, Lassie in ${las.total} of 32 and InsideDesk in ${ins.total} of 32.</strong></p>
+        ${table(["Vendor", "Answers that named it (of 32)", "ChatGPT", "Gemini", "Perplexity", "Google AI Overviews"], [
+          ["Zentist", String(z.total), String(z.ChatGPT), String(z.Gemini), String(z.Perplexity), String(z.Google)],
+          ["Lassie", String(las.total), String(las.ChatGPT), String(las.Gemini), String(las.Perplexity), String(las.Google)],
+          ["InsideDesk", String(ins.total), String(ins.ChatGPT), String(ins.Gemini), String(ins.Perplexity), String(ins.Google)],
         ])}
-        <p>The study asked 8 US dental billing and RCM buyer questions once each, logged out, on December 5, 2026. AI answers change over time, so these counts are a single snapshot. The questions, method and full results are in the ${study("study")}.</p>`),
+        <p>The study asked 8 US dental billing and RCM buyer questions once each, logged out: ChatGPT, Google Gemini and Perplexity on December 5, 2026, and Google AI Overviews on December 9, 2026. AI answers change over time, so these counts are a snapshot. The questions, method and full results are in the ${study("study")}.</p>`),
     S("choose", "HOW TO CHOOSE", "What should a DSO ask any dental RCM vendor?", `
         <p><strong>Ask every vendor the same questions, and ask for answers in writing.</strong></p>
         <ol>
@@ -219,7 +220,7 @@ ${cta(up)}`;
   return {
     path: VS,
     nav: "research",
-    title: "Zentist vs InsideDesk vs Lassie: Dental RCM Software Compared (2026) | OpenDev",
+    title: "Zentist vs InsideDesk vs Lassie: Dental RCM Compared | OpenDev",
     description,
     ogType: "article",
     crumbs: [{ name: "Home", path: "" }, { name: "Research", path: "research/" }, { name: "Zentist vs InsideDesk vs Lassie", path: VS }],
@@ -232,12 +233,12 @@ ${cta(up)}`;
       author: { "@type": "Organization", "@id": ORG_ID, name: "OpenDev", url: `${SITE}/` },
       publisher: { "@type": "Organization", "@id": ORG_ID, name: "OpenDev", url: `${SITE}/` },
       datePublished: PUBLISHED,
-      dateModified: REVIEWED,
+      dateModified: MODIFIED,
       mainEntityOfPage: url,
       image: `${SITE}/assets/og/${VS.replace(/\/$/, "").replace(/\//g, "-")}.jpg`,
       inLanguage: "en",
     }, faqNode(FAQS, url)],
-    sitemap: { priority: "0.7", lastmod: REVIEWED },
+    sitemap: { priority: "0.7", lastmod: MODIFIED },
     body,
   };
 }

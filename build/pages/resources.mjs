@@ -268,7 +268,7 @@ ${block(1, "GUIDES", "Guides", linkCards([
       { href: "resources/agency-vs-freelancer-vs-in-house/", name: "Agency vs freelancer vs in-house", desc: "An honest comparison, including when not to hire an agency." },
     ], up))}
 ${block(2, "RESEARCH", "Original research", linkCards([
-      { href: "research/ai-dental-rcm-software-2026/", name: "Best Dental RCM Software in 2026", desc: "24 answers from ChatGPT, Gemini and Perplexity to US dental billing questions (December 2026)." },
+      { href: "research/ai-dental-rcm-software-2026/", name: "Best Dental RCM Software in 2026", desc: "32 answers from ChatGPT, Gemini, Perplexity and Google AI Overviews to US dental billing questions (December 2026)." },
     ], up))}
 ${cta(up)}`,
   });

@@ -14,5 +14,5 @@ export const RESEARCH_LIST = [
   { href: RENDER_EXPLAINER, name: "What is Render AI (tryrender.ai)?", line: "What Render (tryrender.ai) does and costs, and how it differs from Render.com." },
   { href: POSTING, name: "Dental insurance payment posting automation (2026)", line: "How ERA and EOB posting automation works for US DSOs, with 10 vendors compared." },
   { href: GUIDE, name: "Dental payment reconciliation software (2026)", line: "12 reconciliation tools for US DSOs, compared using each vendor's own website." },
-  { href: STUDY, name: "Best Dental RCM Software in 2026", line: "24 answers from ChatGPT, Gemini and Perplexity to US dental billing questions." },
+  { href: STUDY, name: "Best Dental RCM Software in 2026", line: "32 answers from ChatGPT, Gemini, Perplexity and Google AI Overviews to US dental billing questions." },
 ];

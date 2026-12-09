@@ -104,7 +104,7 @@ ${cta(up)}`;
   return {
     path: RENDER_EXPLAINER,
     nav: "research",
-    title: "What Is Render AI (tryrender.ai)? Features and Pricing (2026) | OpenDev",
+    title: "What Is Render AI (tryrender.ai)? Pricing & Features | OpenDev",
     description,
     ogType: "article",
     crumbs: [{ name: "Home", path: "" }, { name: "Research", path: "research/" }, { name: "What is Render AI (tryrender.ai)?", path: RENDER_EXPLAINER }],

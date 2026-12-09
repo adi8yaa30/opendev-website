@@ -1133,3 +1133,6 @@ h2.section-index, h3.section-index { font-weight: 400; }
 .r-table-10 .c-table th:nth-child(9) { width: 10%; }
 .r-table-10 .c-table th:nth-child(10) { width: 11%; }
 .r-type { display: inline-block; margin-left: 10px; padding: 2px 8px; border: 1px solid var(--accent); font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); vertical-align: middle; }
+
+/* Study results table: 6 columns (vendor, total, 4 AI tools) fit the prose column with tighter cell padding */
+.r-table-6 .c-table th, .r-table-6 .c-table td { padding-left: 10px; padding-right: 10px; }
