@@ -24,8 +24,8 @@ const topNames = (qs, min) => groupTop(qs).filter(([, n]) => n >= min).map(([v, 
 function article() {
   const up = "../../";
   const url = `${SITE}/${ART}`;
-  const headline = "Best Dental RCM Software in 2026: What ChatGPT, Gemini and Perplexity Recommend";
-  const description = "We asked ChatGPT, Gemini and Perplexity 8 dental RCM buyer questions. Every vendor they named, how often, and the sources they cited.";
+  const headline = "Best Dental RCM Software in 2026: What ChatGPT, Gemini, Perplexity and Google AI Recommend";
+  const description = "We asked ChatGPT, Gemini, Perplexity and Google AI Overviews 8 dental RCM buyer questions. Every vendor they named, how often, and the sources they cited.";
   const z = c("Zentist"), cs = c("CareStack");
 
   const pp = (v) => ANSWERS.filter((a) => [6, 7].includes(a.q) && VENDORS[v].re.test(a.vendors)).length;
@@ -154,7 +154,7 @@ function article() {
 
   let n = 0;
   const body = `
-${hero({ index: "RESEARCH / STUDY", kicker: "OpenDev Research · Published December 2026 · Data collected December 5 and 9, 2026", h1: 'Best Dental RCM Software in 2026: <span class="title-accent">What ChatGPT, Gemini and Perplexity Recommend</span>', lead: "An independent study by OpenDev (opendev.agency). No vendor paid to be included.<br>Updated December 9, 2026: added Google AI Overviews." })}
+${hero({ index: "RESEARCH / STUDY", kicker: "OpenDev Research · Published December 2026 · Data collected December 5 and 9, 2026", h1: 'Best Dental RCM Software in 2026: <span class="title-accent">What ChatGPT, Gemini, Perplexity and Google AI Recommend</span>', lead: "An independent study by OpenDev (opendev.agency). No vendor paid to be included.<br>Updated December 9, 2026: added Google AI Overviews." })}
       <section class="w-wrap c-intro">
         <div class="r-findings" role="region" aria-labelledby="findingsTitle">
           <h2 id="findingsTitle">Key findings</h2>
@@ -170,6 +170,7 @@ ${cta(up)}`;
     path: ART,
     nav: "research",
     title: "Best Dental RCM Software 2026: What AI Tools Recommend | OpenDev",
+    ogTitle: headline,
     description,
     ogType: "article",
     crumbs: [{ name: "Home", path: "" }, { name: "Research", path: "research/" }, { name: "Best Dental RCM Software 2026 (AI study)", path: ART }],
