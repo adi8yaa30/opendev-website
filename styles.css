@@ -847,6 +847,21 @@ body.is-playing-intro * {
   color: var(--ink);
 }
 
+/* Scroll cue is a link: clickable, with a 44px tap target */
+a.scroll-hint {
+  pointer-events: auto;
+  min-height: 44px;
+  padding: 0 12px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+a.scroll-hint:hover,
+a.scroll-hint:focus-visible {
+  color: var(--ink);
+}
+
 .scroll-chev {
   color: var(--accent);
   animation: bounce 1.8s ease-in-out infinite;
@@ -1802,3 +1817,5 @@ html.enq-open { overflow: hidden; }
 .enq-dialog-alt { margin-top: 16px; font-size: 14px; color: var(--ink-faint); }
 .enq-dialog-alt a { color: var(--ink-dim); }
 .enq-dialog-alt a:hover { color: var(--accent); }
+
+@media (prefers-reduced-motion: reduce) { .scroll-chev { animation: none; } }
